@@ -1,0 +1,8 @@
+import {
+  "Zhou-0420/moontexture" @mt,
+  "moonbitstack/moongltf" @gltf,
+  "moonbitstack/moonjson" @j,
+  "moonbitlang/core/json",
+}
+
+supported_targets = "js + native + wasm + wasm-gc"

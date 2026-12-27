@@ -1,0 +1,283 @@
+[
+  {
+    "name": "StainedGlassLamp",
+    "geometry": "7873a6f30835589b3b6fc3b0d749b8fe80f1ea29f4f170fba6d8ac11083d9397",
+    "meshes": 8,
+    "materials": [
+      {
+        "material": 0,
+        "texture": 3,
+        "image": 3,
+        "uri": "StainedGlassLamp_grill_basecolor-alpha.ktx2"
+      },
+      {
+        "material": 4,
+        "texture": 8,
+        "image": 8,
+        "uri": "StainedGlassLamp_hardware_basecolor.ktx2"
+      },
+      {
+        "material": 5,
+        "texture": 12,
+        "image": 12,
+        "uri": "StainedGlassLamp_base_basecolor.ktx2"
+      },
+      {
+        "material": 6,
+        "texture": 17,
+        "image": 17,
+        "uri": "StainedGlassLamp_glass_basecolor-alpha.ktx2"
+      },
+      {
+        "material": 8,
+        "texture": 3,
+        "image": 3,
+        "uri": "StainedGlassLamp_grill_basecolor-alpha.ktx2"
+      },
+      {
+        "material": 9,
+        "texture": 8,
+        "image": 8,
+        "uri": "StainedGlassLamp_hardware_basecolor.ktx2"
+      },
+      {
+        "material": 10,
+        "texture": 12,
+        "image": 12,
+        "uri": "StainedGlassLamp_base_basecolor.ktx2"
+      },
+      {
+        "material": 11,
+        "texture": 17,
+        "image": 17,
+        "uri": "StainedGlassLamp_glass_basecolor-alpha.ktx2"
+      }
+    ],
+    "images": {
+      "StainedGlassLamp_grill_basecolor-alpha.ktx2": {
+        "sha256": "1ad2e5f610b99ea673ea332818d4a43413808253966266436cbfba810c62dd42",
+        "levels": [
+          {
+            "level": 3,
+            "width": 128,
+            "height": 128,
+            "sha256": "ecc8076dc3c1763f510269970f1137026c6130b37e42da06eabafede697045e6"
+          },
+          {
+            "level": 0,
+            "width": 1024,
+            "height": 1024,
+            "sha256": "3f908d88e4ba72946886514d6ec73418ca0eceee6f7b6a9b93e48bbe3eb4df48"
+          }
+        ]
+      },
+      "StainedGlassLamp_hardware_basecolor.ktx2": {
+        "sha256": "f96c1526e96abd9c19bba3667cc08aeec529f73e0fccfb9d5cb37be41c791c2f",
+        "levels": [
+          {
+            "level": 2,
+            "width": 128,
+            "height": 128,
+            "sha256": "0e44223d79abe02e0f39881af78fe6e5145994016da4238066fc4c07683e4574"
+          },
+          {
+            "level": 0,
+            "width": 512,
+            "height": 512,
+            "sha256": "eba13c23427c99bded40c3c8e66110a0fb53ec77c832ae2064863c7fdc493965"
+          }
+        ]
+      },
+      "StainedGlassLamp_base_basecolor.ktx2": {
+        "sha256": "0b8d3376f0f1dc58b804756256a3b38ae6279b6aeb22ba24475ee9eaeb867daa",
+        "levels": [
+          {
+            "level": 4,
+            "width": 128,
+            "height": 128,
+            "sha256": "00bb676aa98a34170e656308f22cb40084fcfcf4c1e623ea7f538dc3c0e0796e"
+          },
+          {
+            "level": 0,
+            "width": 2048,
+            "height": 2048,
+            "sha256": "22a7f1d0258a4ba2bc08b2f15c527ffd5d868b1b22654ca994e762f3edee1215"
+          }
+        ]
+      },
+      "StainedGlassLamp_glass_basecolor-alpha.ktx2": {
+        "sha256": "c29e86278b417f34d9221f509cb21b30348364905f875db7914fed102f64cdc8",
+        "levels": [
+          {
+            "level": 4,
+            "width": 128,
+            "height": 64,
+            "sha256": "09af9490038e15de8343adf520f2135e679568c8891b9817fc2ebe1af44f6432"
+          },
+          {
+            "level": 0,
+            "width": 2048,
+            "height": 1024,
+            "sha256": "f8ef753f5483f435c860410a90ab82d4f78ee020ed50fb047d30eb62bf82553d"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "AnisotropyBarnLamp",
+    "geometry": "50f196f7613c3cf40886c0058c8f4a51f6118d5654879f41bb2fcdb5ba989871",
+    "meshes": 3,
+    "materials": [
+      {
+        "material": 0,
+        "texture": 2,
+        "image": 2,
+        "uri": "AnisotropyBarnLamp_basecolor.ktx2"
+      }
+    ],
+    "images": {
+      "AnisotropyBarnLamp_basecolor.ktx2": {
+        "sha256": "9887c98d487f2415f9221f37c14f185edfded7c9438e83ce75a753ae27a4ae53",
+        "levels": [
+          {
+            "level": 0,
+            "width": 2048,
+            "height": 2048,
+            "sha256": "5a0d82865484f3b0f70fb488ef7c005bbebb6094583bf54399f8483f80a9baff"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "FlightHelmet",
+    "geometry": "3d93548c0fee7d3695015e86171edaffe8cbb6d090459c54370d7acc6dc7999a",
+    "meshes": 6,
+    "materials": [
+      {
+        "material": 0,
+        "texture": 0,
+        "image": 2,
+        "uri": "FlightHelmet_Materials_RubberWoodMat_BaseColor.ktx2"
+      },
+      {
+        "material": 1,
+        "texture": 0,
+        "image": 2,
+        "uri": "FlightHelmet_Materials_RubberWoodMat_BaseColor.ktx2"
+      },
+      {
+        "material": 2,
+        "texture": 3,
+        "image": 5,
+        "uri": "FlightHelmet_Materials_GlassPlasticMat_BaseColor.ktx2"
+      },
+      {
+        "material": 3,
+        "texture": 6,
+        "image": 8,
+        "uri": "FlightHelmet_Materials_MetalPartsMat_BaseColor.ktx2"
+      },
+      {
+        "material": 4,
+        "texture": 9,
+        "image": 11,
+        "uri": "FlightHelmet_Materials_LeatherPartsMat_BaseColor.ktx2"
+      },
+      {
+        "material": 5,
+        "texture": 12,
+        "image": 14,
+        "uri": "FlightHelmet_Materials_LensesMat_BaseColor.ktx2"
+      }
+    ],
+    "images": {
+      "FlightHelmet_Materials_RubberWoodMat_BaseColor.ktx2": {
+        "sha256": "78ec356c80127ae0e0c4d2d518835ee87aacc4433a33916e494ed218333af98b",
+        "levels": [
+          {
+            "level": 4,
+            "width": 128,
+            "height": 128,
+            "sha256": "84be4ff0c21d24752d047649d313f348cb57bdd884c038e188cb8b727590f31e"
+          },
+          {
+            "level": 0,
+            "width": 2048,
+            "height": 2048,
+            "sha256": "4cf7844e0d93ed05f38517c5e1a619f53bbff70d47973d102c79984b1e66c456"
+          }
+        ]
+      },
+      "FlightHelmet_Materials_GlassPlasticMat_BaseColor.ktx2": {
+        "sha256": "6ed2e12a1f2674bfd0b744feb3581b7527eb711c9e6a03ce6b0ef58431a9668a",
+        "levels": [
+          {
+            "level": 4,
+            "width": 128,
+            "height": 128,
+            "sha256": "590f959e8d52bd2e2d1c68abe939c0376eff16e391b71017b8f7853e104f3b81"
+          },
+          {
+            "level": 0,
+            "width": 2048,
+            "height": 2048,
+            "sha256": "e114ae3effc2c0026d5d7551629de38fb79cd30486ebe74b707150472bcb0d5f"
+          }
+        ]
+      },
+      "FlightHelmet_Materials_MetalPartsMat_BaseColor.ktx2": {
+        "sha256": "a449314ab2bb48dee6beb7ab0fff70821b0f60f0c6d7713e94928c84b799c429",
+        "levels": [
+          {
+            "level": 4,
+            "width": 128,
+            "height": 128,
+            "sha256": "47f6b8ccf94594b5bdc93bc1a79960e610f2ff1c188debb3c93de8caaa016ff3"
+          },
+          {
+            "level": 0,
+            "width": 2048,
+            "height": 2048,
+            "sha256": "d61a0fc13a40ea9d1612ad01dc02c663241f203d3e22f559ada65fd261de1910"
+          }
+        ]
+      },
+      "FlightHelmet_Materials_LeatherPartsMat_BaseColor.ktx2": {
+        "sha256": "a2e9a07e50a86550421cb69efdbae096a0530a491a18d072da96bf14e43991e8",
+        "levels": [
+          {
+            "level": 4,
+            "width": 128,
+            "height": 128,
+            "sha256": "42fc2022ed4a05125f3bd1c12e4fd79ab7cc4d4ab9a34f8bba71c734e26ed794"
+          },
+          {
+            "level": 0,
+            "width": 2048,
+            "height": 2048,
+            "sha256": "886a26fd11b106e64058beb2dbd70f285d6192b91dce5291ef1cf18909ddf8c0"
+          }
+        ]
+      },
+      "FlightHelmet_Materials_LensesMat_BaseColor.ktx2": {
+        "sha256": "f9f709a21f50974ec7fb3f3098f0968954822e1cde0d35a375bc23acbcd8e5f7",
+        "levels": [
+          {
+            "level": 3,
+            "width": 128,
+            "height": 128,
+            "sha256": "ca9af4e2035544f6b56346e52a1a03890f0043674471100e6f4c40ba275d4c4a"
+          },
+          {
+            "level": 0,
+            "width": 1024,
+            "height": 1024,
+            "sha256": "adcedb19840e410421215cacf41ab6b6608d39bf4edb317993c66eeb042737eb"
+          }
+        ]
+      }
+    }
+  }
+]
