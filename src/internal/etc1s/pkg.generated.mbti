@@ -1,0 +1,24 @@
+// Generated file, DON'T EDIT IT
+package "Zhou-0420/moontexture/internal/etc1s"
+
+import {
+  "JQ-ai-nb/miprelay/standard",
+}
+
+// Values
+pub fn prepare(@standard.Container, BytesView) -> Decoder raise Fault
+
+// Errors
+pub suberror Fault {
+  Bad(String)
+  Unsupported(String)
+  Limit(String)
+}
+
+// Types and methods
+type Decoder
+pub fn Decoder::pixels(Self, Int32, BytesView) -> Bytes raise Fault
+
+// Type aliases
+
+// Traits

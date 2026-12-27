@@ -1,0 +1,5 @@
+import {
+  "JQ-ai-nb/miprelay/standard",
+}
+
+supported_targets = "js + wasm + wasm-gc + native"

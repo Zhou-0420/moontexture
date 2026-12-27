@@ -1,0 +1,20 @@
+// Generated file, DON'T EDIT IT
+package "Zhou-0420/moontexture/uastc"
+
+// Values
+pub fn decode(Bytes, Int32, Int32) -> Bytes raise BlockError
+
+pub fn unpack(Bytes, Int32, Int32) -> Bytes
+
+// Errors
+pub suberror BlockError {
+  Dimensions(Int32, Int32)
+  ByteCount(Int32, Int32)
+  InvalidBlock(Int32, Int32)
+}
+
+// Types and methods
+
+// Type aliases
+
+// Traits

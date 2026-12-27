@@ -1,0 +1,80 @@
+// Generated file, DON'T EDIT IT
+package "Zhou-0420/moontexture"
+
+import {
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn decode(Bytes, Int32, max_bytes? : Int32) -> Image raise TextureError
+
+pub fn inspect(Bytes) -> Texture raise TextureError
+
+pub fn open_prefix(BytesView, UInt64) -> Texture raise TextureError
+
+pub fn prefix_size(BytesView, UInt64) -> Int32 raise TextureError
+
+pub fn read_blocks(Bytes, Int32) -> Bytes raise TextureError
+
+// Errors
+pub(all) suberror TextureError {
+  InvalidContainer(String)
+  Unsupported(String)
+  Limit(String)
+  InvalidLevel(Int32)
+  ByteCount(Int32, Int32)
+  Compression(String)
+  InvalidBlock(Int32, Int32, Int32)
+}
+
+// Types and methods
+#derive(Eq, @json.ToJson)
+pub(all) enum Compression {
+  Raw
+  Zstd
+  Zlib
+  BasisLZ
+}
+
+pub struct Image {
+  width : Int32
+  height : Int32
+  pixels : Bytes
+}
+
+#derive(@json.ToJson)
+pub struct Info {
+  codec : String
+  alpha : Bool
+  width : Int32
+  height : Int32
+  levels : Int32
+  compression : Compression
+  transfer : UInt32
+  primaries : UInt32
+  flags : UInt32
+  channel : UInt32
+  prefix_bytes : Int32
+}
+
+pub struct Level {
+  index : Int32
+  width : Int32
+  height : Int32
+  offset : UInt64
+  length : Int32
+  rgba_bytes : Int32
+}
+
+pub struct Texture {
+  info : Info
+  // private fields
+}
+pub fn Texture::decode_level(Self, Int32, BytesView, max_bytes? : Int32) -> Image raise TextureError
+pub fn Texture::level(Self, Int32) -> Level raise TextureError
+pub fn Texture::prefetch_size(Self, Int32, max_bytes? : Int32, max_extra? : Int32) -> Int32 raise TextureError
+pub fn Texture::preview(Self, Int32) -> Level raise TextureError
+
+// Type aliases
+
+// Traits

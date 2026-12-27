@@ -1,0 +1,43 @@
+// Generated file, DON'T EDIT IT
+package "Zhou-0420/moontexture/residency"
+
+import {
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn plan(Array[Demand], max_bytes~ : Int32, max_level_bytes? : Int32, hysteresis? : Int32) -> Plan raise PlanError
+
+pub fn projected(Double, Double, Double, density? : Double) -> Int32 raise PlanError
+
+// Errors
+pub(all) suberror PlanError {
+  InvalidOptions
+  InvalidDemand(Int32)
+  InvalidProjection
+}
+
+// Types and methods
+#derive(@json.FromJson)
+pub(all) struct Demand {
+  width : Int32
+  height : Int32
+  levels : Int32
+  pixels : Int32
+  current : Int32
+  priority : Int32
+}
+
+#derive(@json.ToJson)
+pub struct Plan {
+  indices : Array[Int32]
+  desired : Array[Int32]
+  bytes : Int32
+  skipped : Int32
+  limited : Int32
+  changed : Int32
+}
+
+// Type aliases
+
+// Traits

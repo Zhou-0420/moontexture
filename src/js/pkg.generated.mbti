@@ -1,0 +1,82 @@
+// Generated file, DON'T EDIT IT
+package "Zhou-0420/moontexture/js"
+
+import {
+  "Zhou-0420/moontexture",
+  "Zhou-0420/moontexture/cache",
+}
+
+// Values
+pub fn blocks(Bytes, Int32) -> Bytes
+
+pub fn cache(Int32, Int32, Int32) -> @cache.Cache
+
+pub fn clear(@cache.Cache) -> Unit
+
+pub fn contains(@cache.Cache, String, String, Int32, Int32) -> Bool
+
+pub fn decode(Bytes, Int32) -> Bytes
+
+pub fn decode_level(Ticket, Int32, Bytes, Int32) -> ResultImage
+
+pub fn describe(Bytes) -> String
+
+pub fn failure(ResultImage) -> String
+
+pub fn file_info(Handle) -> String
+
+pub fn fill(@cache.Cache, Handle, Int32, Bytes, Int32) -> ResultImage
+
+pub fn find(@cache.Cache, String, String, Int32) -> Handle
+
+pub fn info(Ticket) -> String
+
+pub fn invalidate(@cache.Cache, String) -> Unit
+
+pub fn lookup(@cache.Cache, String, String, Int32, Int32, Int32) -> ResultImage
+
+pub fn lru_cache(Int32, Int32, Int32) -> @cache.Cache
+
+pub fn pixels(ResultImage) -> Bytes
+
+pub fn plan_residency(FixedArray[Int32], Int32, Int32, Int32) -> FixedArray[Int32]
+
+pub fn prefetch_size(Ticket, Int32, Int32, Int32) -> Int32
+
+pub fn prepare(Bytes, Int32) -> Ticket
+
+pub fn register(@cache.Cache, String, String, Int32, Bytes) -> Handle
+
+pub fn resize(@cache.Cache, Int32) -> Unit
+
+pub fn resize_encoded(@cache.Cache, Int32) -> Unit
+
+pub fn restore(@cache.Cache, Handle, Int32, Int32) -> ResultImage
+
+pub fn size(Bytes, Int32) -> Int32
+
+pub fn stats(@cache.Cache) -> String
+
+pub fn unpack(Bytes, Int32, Int32) -> Bytes
+
+// Errors
+
+// Types and methods
+pub struct Handle {
+  file : @cache.File?
+  error : String
+}
+
+pub struct ResultImage {
+  pixels : Bytes
+  error : String
+}
+
+pub struct Ticket {
+  plan : @moontexture.Texture?
+  error : String
+}
+
+// Type aliases
+
+// Traits

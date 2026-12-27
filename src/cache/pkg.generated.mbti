@@ -1,0 +1,72 @@
+// Generated file, DON'T EDIT IT
+package "Zhou-0420/moontexture/cache"
+
+import {
+  "Zhou-0420/moontexture",
+  "moonbitlang/core/json",
+}
+
+// Values
+
+// Errors
+
+// Types and methods
+#derive(Eq, Hash)
+pub(all) struct Asset {
+  id : String
+  revision : String
+  size : UInt64
+}
+
+type Cache
+pub fn Cache::clear(Self) -> Unit
+pub fn Cache::contains(Self, Asset, Int32) -> Bool
+pub fn Cache::fill(Self, File, Int32, BytesView, max_bytes? : Int32) -> @moontexture.Image raise @moontexture.TextureError
+pub fn Cache::find(Self, Asset) -> File?
+pub fn Cache::get(Self, Asset, Int32, max_bytes? : Int32) -> @moontexture.Image? raise @moontexture.TextureError
+pub fn Cache::invalidate(Self, String) -> Unit
+pub fn Cache::load(Self, Asset, Int32, (UInt64, Int32) -> Bytes raise @moontexture.TextureError, max_bytes? : Int32) -> @moontexture.Image raise @moontexture.TextureError
+pub fn Cache::new(max_bytes? : Int32, max_images? : Int32, max_plans? : Int32, policy? : Policy, max_encoded_bytes? : Int32) -> Self
+pub fn Cache::prepare(Self, Asset, BytesView) -> File raise @moontexture.TextureError
+pub fn Cache::preview(Self, Asset, Int32, (UInt64, Int32) -> Bytes raise @moontexture.TextureError, max_bytes? : Int32) -> @moontexture.Image raise @moontexture.TextureError
+pub fn Cache::resize(Self, Int32) -> Unit
+pub fn Cache::resize_encoded(Self, Int32) -> Unit
+pub fn Cache::restore(Self, File, Int32, max_bytes? : Int32) -> @moontexture.Image? raise @moontexture.TextureError
+pub fn Cache::stats(Self) -> Stats
+
+pub struct File {
+  asset : Asset
+  texture : @moontexture.Texture
+}
+
+#derive(Eq)
+pub(all) enum Policy {
+  Reuse
+  Lru
+}
+
+#derive(@json.ToJson)
+pub struct Stats {
+  capacity : Int32
+  bytes : Int32
+  images : Int32
+  plans : Int32
+  hits : Int32
+  misses : Int32
+  evictions : Int32
+  bypasses : Int32
+  decodes : Int32
+  protected_images : Int32
+  history : Int32
+  frequent_bytes : Int32
+  admission_skips : Int32
+  encoded_capacity : Int32
+  encoded_bytes : Int32
+  encoded_levels : Int32
+  encoded_hits : Int32
+  encoded_evictions : Int32
+}
+
+// Type aliases
+
+// Traits

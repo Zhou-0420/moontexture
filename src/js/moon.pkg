@@ -1,0 +1,15 @@
+import {
+  "moonbitlang/core/json",
+  "Zhou-0420/moontexture" @texture,
+  "Zhou-0420/moontexture/uastc",
+  "Zhou-0420/moontexture/cache",
+  "Zhou-0420/moontexture/residency",
+}
+
+supported_targets = "js"
+
+pkgtype(kind: "foreign_library")
+
+options(
+  link: { "js": { "format": "esm" } },
+)

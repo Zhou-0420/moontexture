@@ -1,0 +1,24 @@
+param([switch]$WithJS)
+$ErrorActionPreference='Stop'
+Push-Location -LiteralPath $PSScriptRoot
+try {
+  if (!$env:MOON_REGISTRY_API){$env:MOON_REGISTRY_API='1'}
+  & moon check --target js --deny-warn
+  if ($LASTEXITCODE){throw 'Dependency check failed'}
+  & moon fmt --check
+  if ($LASTEXITCODE){throw 'Formatting check failed'}
+  foreach ($t in 'js','wasm','wasm-gc','native'){
+    & moon test --target $t --frozen --deny-warn
+    if ($LASTEXITCODE){throw "Failed on $t"}
+  }
+  & moon build --target js --release --frozen --deny-warn
+  if ($LASTEXITCODE){throw 'JS build failed'}
+  if ($WithJS) {
+    & node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs
+    if ($LASTEXITCODE){throw 'Async loader tests failed'}
+  }
+  & moon info --frozen
+  if ($LASTEXITCODE){throw 'Could not generate interface'}
+  & moon package --frozen --list
+  if ($LASTEXITCODE){throw 'Source package failed'}
+} finally { Pop-Location }

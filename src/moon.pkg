@@ -1,0 +1,8 @@
+import {
+  "Zhou-0420/moontexture/internal/etc1s",
+  "Zhou-0420/moontexture/uastc",
+  "JQ-ai-nb/miprelay/standard",
+  "JQ-ai-nb/miprelay/transform",
+}
+
+supported_targets = "js + native + wasm + wasm-gc"

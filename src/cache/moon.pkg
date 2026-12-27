@@ -1,0 +1,5 @@
+import {
+  "Zhou-0420/moontexture" @mt,
+}
+
+supported_targets = "js + native + wasm + wasm-gc"
