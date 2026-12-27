@@ -15,7 +15,7 @@ export function webglStore(gl, { exclusive = false } = {}) {
     const old = table.get(e.id)
     const bound = exclusive ? null : gl.getParameter(gl.TEXTURE_BINDING_2D)
     const pbo = exclusive ? null : gl.getParameter(gl.PIXEL_UNPACK_BUFFER_BINDING)
-    const unpack = exclusive ? [] : [ 
+    const unpack = exclusive ? [] : [
       [gl.UNPACK_ALIGNMENT, 4], [gl.UNPACK_ROW_LENGTH, 0],
       [gl.UNPACK_SKIP_ROWS, 0], [gl.UNPACK_SKIP_PIXELS, 0],
       [gl.UNPACK_FLIP_Y_WEBGL, false], [gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false]
