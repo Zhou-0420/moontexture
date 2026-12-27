@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoonTexture · Preview lab</title>
+<link rel="stylesheet" href="lab.css">
+<header><strong>MoonTexture</strong><span>Local texture viewer</span></header>
+<main>
+  <figure>
+    <div id="art"><canvas id="view" width="1" height="1" aria-label="Decoded pixels at the selected mip level"></canvas></div>
+    <figcaption><span id="name">Stained glass lamp</span><span id="size"></span></figcaption>
+  </figure>
+  <section>
+    <h1>How much detail<br>do you need?</h1>
+    <p>Pick a resolution, then load it again. The counters show the work for that request.</p>
+    <div class="label"><label for="level">Resolution</label><output id="which" for="level"></output></div>
+    <input type="range" min="0" max="10" value="7" id="level" disabled>
+    <div class="ends"><span>Smallest</span><span>Original</span></div>
+    <div class="controls"><button id="repeat" disabled>Load again</button><button id="cold" disabled>Clear cache &amp; load</button></div>
+    <dl aria-live="polite">
+      <dt>Source reads</dt><dd id="reads">—</dd>
+      <dt>Source bytes</dt><dd id="bytes">—</dd>
+      <dt>Decoded RGBA8</dt><dd id="rgba">—</dd>
+      <dt>Read and decode</dt><dd id="time">—</dd>
+    </dl>
+    <p role="status" id="status">Opening the sample…</p>
+    <div class="controls" id="files">
+      <button id="open">Open my KTX2</button><input type="file" accept=".ktx2,image/ktx2" id="file" hidden>
+      <button id="sample">Glass · UASTC</button>
+      <button id="grille">Grille · ETC1S</button>
+    </div>
+    <small>Files stay in your browser. Up to 128 MiB per file. The viewer uses 1 MiB for pixels and 1 MiB for encoded levels. It displays raw channels without color conversion.</small>
+  </section>
+</main>
+<footer>StainedGlassLamp by Eric Chadwick · © 2021 Wayfair, LLC · <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a> · <a href="/credits">Sources and licenses</a></footer>
+<script type="module" src="lab.mjs"></script>
+</html>

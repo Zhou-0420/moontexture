@@ -1,0 +1,11 @@
+# Exclude VCS metadata and repository-only examples from the Mooncakes module.
+.git/
+.github/
+.mooncakes/
+_build/
+target/
+node_modules/
+examples/
+showcase/
+*.log
+*.zip
