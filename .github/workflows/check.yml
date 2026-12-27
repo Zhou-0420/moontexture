@@ -1,0 +1,53 @@
+name: Check MoonTexture
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Library and downstream examples
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      MOON_REGISTRY_API: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+          package-manager-cache: false
+      - uses: moonbit-community/setup-moonbit@04293a8a813bfd4b6c2fce22701b52ae1050d100
+        with:
+          version: latest
+      - name: Report toolchain and check formatting
+        run: |
+          moon version --all
+          node --version
+          moon check --target js --deny-warn
+          moon fmt --check
+      - name: Exercise all compiler targets
+        run: |
+          for target in js wasm wasm-gc native; do
+            moon test --target "$target" --frozen --deny-warn
+            moon run src/cmd/preview --target "$target" --frozen --deny-warn
+          done
+      - name: Build and exercise the browser adapters
+        run: |
+          moon build --target js --release --frozen --deny-warn
+          node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs
+          node examples/lab/replay.mjs
+      - name: Check an independent consumer of the published glTF loader
+        run: node examples/moongltf/check.mjs
+      - name: Check generated interfaces and source archive
+        run: |
+          moon info --frozen
+          git diff --exit-code -- src
+          test -z "$(git ls-files --others --exclude-standard -- src)"
+          moon package --frozen --list

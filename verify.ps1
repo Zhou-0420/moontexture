@@ -10,12 +10,22 @@ try {
   foreach ($t in 'js','wasm','wasm-gc','native'){
     & moon test --target $t --frozen --deny-warn
     if ($LASTEXITCODE){throw "Failed on $t"}
+    & moon run src/cmd/preview --target $t --frozen --deny-warn
+    if ($LASTEXITCODE){throw "Preview failed on $t"}
   }
   & moon build --target js --release --frozen --deny-warn
   if ($LASTEXITCODE){throw 'JS build failed'}
   if ($WithJS) {
     & node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs
     if ($LASTEXITCODE){throw 'Async loader tests failed'}
+    if (Test-Path -LiteralPath 'examples/lab/replay.mjs') {
+      & node examples/lab/replay.mjs
+      if ($LASTEXITCODE){throw 'Pixel comparison failed'}
+    }
+    if (Test-Path -LiteralPath 'examples/moongltf/check.mjs') {
+      & node examples/moongltf/check.mjs
+      if ($LASTEXITCODE){throw 'Downstream glTF check failed'}
+    }
   }
   & moon info --frozen
   if ($LASTEXITCODE){throw 'Could not generate interface'}
