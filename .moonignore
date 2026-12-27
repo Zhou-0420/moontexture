@@ -9,3 +9,8 @@ examples/
 showcase/
 *.log
 *.zip
+
+# The Git landing page refers to screenshots and examples omitted here.
+/README.md
+/CONTRIBUTING.md
+/SECURITY.md

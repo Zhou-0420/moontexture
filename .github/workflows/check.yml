@@ -52,3 +52,4 @@ jobs:
           git diff --exit-code -- src
           test -z "$(git ls-files --others --exclude-standard -- src)"
           moon package --frozen --list
+          python3 examples/package_check.py

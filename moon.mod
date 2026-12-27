@@ -6,7 +6,7 @@ description = "Pure MoonBit KTX2 loader with ETC1S, UASTC LDR, bounded read-ahea
 
 license = "MIT"
 
-readme = "README.md"
+readme = "PACKAGE.md"
 
 keywords = [ "ktx2", "uastc", "etc1s", "texture", "gltf", "rgba8" ]
 

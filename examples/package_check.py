@@ -1,0 +1,108 @@
+"""Verify the module ZIP through the published documentation. Run after moon package."""
+import re
+import subprocess
+import tempfile
+import zipfile
+from pathlib import Path, PurePosixPath
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def snippets(path):
+    return re.findall(r'\x60{3}moonbit\n([\s\S]*?)\x60{3}', path.read_text('utf-8'))
+
+
+def extract(archive, library):
+    required = {'moon.mod', 'PACKAGE.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md',
+                'src/js/bridge.mbt', 'js/worker.mjs', 'docs/en/GUIDE.md'}
+    seen = set()
+    with zipfile.ZipFile(archive) as z:
+        for item in z.infolist():
+            name = PurePosixPath(item.filename.replace('\\', '/'))
+            if name.is_absolute() or '..' in name.parts or name in seen:
+                raise ValueError(str(name))
+            if set(name.parts) & {'.git', '.github', '.mooncakes', '_build', 'examples', 'showcase', 'node_modules'}:
+                raise ValueError('Unexpected package entry ' + str(name))
+            seen.add(name)
+            dest = (library / name).resolve()
+            if not dest.is_relative_to(library):
+                raise ValueError(str(dest))
+            if not item.is_dir():
+                data = z.read(item)
+                assert data == (ROOT / name).read_bytes(), str(name)
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(data)
+    assert not required.difference(map(str, seen))
+    assert PurePosixPath('README.md') not in seen
+    assert 'readme = "PACKAGE.md"' in (library / 'moon.mod').read_text('utf-8')
+    for path in library.rglob('*.md'):
+        for ref in re.findall(r'\]\(([^)]+)\)', path.read_text('utf-8')):
+            url = ref.split('#', 1)[0]
+            if url and not url.startswith(('https://', 'http://')):
+                assert (path.parent / url).is_file(), (path.name, url)
+
+
+def exercise(folder):
+    app = folder / 'app'
+    lib = folder / 'MoonTexture'
+    app.mkdir()
+    version = re.search(r'^version\s*=\s*"([^"]+)"', (ROOT / 'moon.mod').read_text('utf-8'), re.M)[1]
+    extract(ROOT / '_build' / 'publish' / ('Zhou-0420-moontexture-' + version + '.zip'), lib)
+    doc = snippets(lib / 'PACKAGE.md')
+    assert doc == snippets(lib / 'README.zh-CN.md')
+    mod, pkg, main = doc
+    parts = snippets(lib / 'docs/en/GUIDE.md')
+    assert parts == [snippets(lib / 'docs' / (name + '.md'))[0]
+                     for name in ['API', 'NETWORK', 'CACHE', 'RESIDENCY']]
+    pkg = pkg.replace('import {', 'import {\n  "Zhou-0420/moontexture/residency",')
+    sample = re.search(r'let sample : Bytes = (b".*")', (lib / 'src/cmd/preview/main.mbt').read_text('utf-8'))[1]
+    (folder / 'moon.work').write_text('members = ["./app", "./MoonTexture"]\n', encoding='utf-8')
+    (app / 'moon.mod').write_text(mod, encoding='utf-8')
+    (app / 'moon.pkg').write_text(pkg, encoding='utf-8')
+    (app / 'main.mbt').write_text('\n///|\n'.join([main, *parts]), encoding='utf-8')
+    (app / 'consumer_wbtest.mbt').write_text('''///|
+test "read the preview using the documented public API" {
+  let file = ''' + sample + '''
+  let plan = choose_texture()
+  assert_eq(plan.indices[0], 2)
+  assert_eq(plan.bytes, 262144)
+  assert_eq(plan.skipped, 0)
+  assert_eq(first_read(file), 622)
+  let full = preview(file)
+  let sliced = fetch_preview(622UL, (o, n) => {
+    let off = o.to_int()
+    file[off:off+n].to_owned()
+  })
+  assert_eq(full.width, 32)
+  assert_true(full.pixels == sliced.pixels)
+  let key : @cache.Asset = { id: "fixture", revision: "v1", size: 622UL }
+  let compact = @cache.Cache::new(max_bytes=0, max_encoded_bytes=2048)
+  let first = load_original(compact, key, (o, n) => {
+    let off = o.to_int()
+    file[off:off+n].to_owned()
+  })
+  let repeat = load_original(compact, key, (_, _) => b"")
+  assert_true(first.pixels == repeat.pixels && repeat.pixels == full.pixels)
+  assert_eq(compact.stats().encoded_hits, 1)
+  compact.resize_encoded(0)
+  assert_eq(compact.stats().encoded_bytes, 0)
+  let shared = @cache.Cache::new()
+  let out = cached_preview(shared, "fixture", "v1", file)
+  let hot = load_original(shared, key, (_, _) => b"")
+  assert_true(out.pixels == full.pixels && out.pixels == hot.pixels)
+  assert_eq(shared.stats().hits, 1)
+  assert_eq(shared.stats().decodes, 1)
+  assert_true(@mt.decode(file, 5).pixels == b"\\x80\\x82\\xfa\\xff")
+}
+''', encoding='utf-8')
+    for target in ('js', 'wasm', 'wasm-gc', 'native'):
+        options = [] if target == 'js' else ['--frozen']
+        print('Documentation consumer on ' + target, flush=True)
+        subprocess.run(['moon', 'test', 'app', '--target', target, '--deny-warn', *options], cwd=folder, check=True)
+
+
+if __name__ == '__main__':
+    if not __debug__:
+        raise RuntimeError('Run without -O to keep assertions enabled')
+    with tempfile.TemporaryDirectory(prefix='moontexture-') as temp:
+        exercise(Path(temp).resolve())
