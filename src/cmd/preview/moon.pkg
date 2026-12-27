@@ -1,0 +1,8 @@
+import {
+  "Zhou-0420/moontexture" @mt,
+  "Zhou-0420/moontexture/cache",
+}
+
+supported_targets = "js + native + wasm + wasm-gc"
+
+pkgtype(kind: "executable")

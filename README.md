@@ -8,6 +8,10 @@ MoonTexture is a MoonBit library for reading ETC1S and UASTC LDR textures from K
 
 如果文件带有预先生成的低分辨率图层，可以先显示小图，再按镜头需要补齐细节。只有一层的文件仍能读取，但无法仅靠运行时选层节省这一层的解码开销。
 
+## 先运行一个例子
+
+在仓库或解压的源码包根目录执行 `moon run src/cmd/preview --target js`。示例从 622 字节的真实 KTX2 纹理读取 8 × 8 预览图，三次共读取 378 字节。相同版本第二次读取命中像素缓存，额外读取 0 字节。源数据已经内嵌，计数来自分段读取回调。首次构建需要解析依赖。
+
 ## 从本地工程使用
 
 把解压后的模块放入 `MoonTexture` 目录，在同级创建 `app`，父目录放一个 `moon.work`。
