@@ -18,6 +18,8 @@ try {
   if ($WithJS) {
     & node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs
     if ($LASTEXITCODE){throw 'Async loader tests failed'}
+    & node docs/results/check.mjs
+    if ($LASTEXITCODE){throw 'Measurement check failed'}
     if (Test-Path -LiteralPath 'examples/lab/replay.mjs') {
       & node examples/lab/replay.mjs
       if ($LASTEXITCODE){throw 'Pixel comparison failed'}

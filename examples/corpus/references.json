@@ -1,0 +1,5314 @@
+[
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_grill_basecolor-alpha.ktx2",
+    "sha256": "1ad2e5f610b99ea673ea332818d4a43413808253966266436cbfba810c62dd42",
+    "codec": "ETC1S",
+    "alpha": true,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 85396,
+        "length": 131724,
+        "sha256": "3f908d88e4ba72946886514d6ec73418ca0eceee6f7b6a9b93e48bbe3eb4df48"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 41696,
+        "length": 43700,
+        "sha256": "88c152c51788eaaf6bda3867e335cadc3c540aa2835dcd561e9f47d1d8c9be21"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 28499,
+        "length": 13197,
+        "sha256": "58f52ab0789669706629a11cd5059eda238a578cf74be886ab5340eed7685253"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 24568,
+        "length": 3931,
+        "sha256": "ecc8076dc3c1763f510269970f1137026c6130b37e42da06eabafede697045e6"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 23438,
+        "length": 1130,
+        "sha256": "c259f0167c92e68b632e79777d3b522134f6ad9ab5ff66b0e5930decdaa30e56"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 23173,
+        "length": 265,
+        "sha256": "d2854a4f735a109c855b520fd12bc5f4e4d7d042444135363b504bfbdd309495"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 23097,
+        "length": 76,
+        "sha256": "77b40ab770eef5659fc4fe9f25dc36480587249f5f0d49191a5f865f420b1850"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 23074,
+        "length": 23,
+        "sha256": "6fbe0e04ca5bea655465f85cadd27dd6eaf138767ba92ca29ebf92a17bbe8193"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 23066,
+        "length": 8,
+        "sha256": "8141e4a8e61247fb572a35e2150262dcdf6169614550757acd33b7330e286a5d"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 23058,
+        "length": 8,
+        "sha256": "9687dc068a2ebc8fd3979b21354af4734c27db5e5a3273a358e81f106c86ba26"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 23050,
+        "length": 8,
+        "sha256": "471b6d542335a999b9b9a2633ad83e4809e745fe19e212ee4b7c76f90702d1bd"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_hardware_basecolor.ktx2",
+    "sha256": "f96c1526e96abd9c19bba3667cc08aeec529f73e0fccfb9d5cb37be41c791c2f",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 512,
+        "offset": 6693,
+        "length": 10531,
+        "sha256": "eba13c23427c99bded40c3c8e66110a0fb53ec77c832ae2064863c7fdc493965"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 256,
+        "offset": 3804,
+        "length": 2889,
+        "sha256": "7618a759c6aa6c6b3a2ea9a18d6d51776079f1766cd520b0b53389e941bd22c3"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 128,
+        "offset": 3069,
+        "length": 735,
+        "sha256": "0e44223d79abe02e0f39881af78fe6e5145994016da4238066fc4c07683e4574"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 64,
+        "offset": 2874,
+        "length": 195,
+        "sha256": "33528d572d95e8200a90b927621d1b28644172f61b8941ea21e6c490a26a0f7e"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 32,
+        "offset": 2830,
+        "length": 44,
+        "sha256": "5935413479ad4307b78dbce128d3cd37279df8fac061e16958e81f9ea6909171"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 16,
+        "offset": 2813,
+        "length": 17,
+        "sha256": "b32ec6a360feaa64511c91ae7ef1089eaff285414ec4c1cb12a809760d454c86"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 8,
+        "offset": 2806,
+        "length": 7,
+        "sha256": "2eb4da52bdd19c1db8aeafd7a87f88cb1d6a575d4c4f492ace44265574a1f48e"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 4,
+        "offset": 2803,
+        "length": 3,
+        "sha256": "f3eff35bc55de885cdf9d22779f2225615d95c7cb730b36c61896fd608fc1764"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 2,
+        "offset": 2800,
+        "length": 3,
+        "sha256": "7fdbfa518e7c172d3fb98823bb7f81c9f882f17ff6c10708161eb2aa5c92ae64"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 2797,
+        "length": 3,
+        "sha256": "635177294be5a7c01ad6c207c36a32f83861cf7fcfd8b4529c8e08974222074e"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_grill_emissive.ktx2",
+    "sha256": "bb90c9fa9ae0666666e18e91155e3c812b25509d54f7f05c28bd3572de1eef86",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 512,
+        "offset": 16256,
+        "length": 12927,
+        "sha256": "74e1ece7bde008b47efdb86d026a16e4be27edb3d8f9535b914200bde9025bf5"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 256,
+        "offset": 12132,
+        "length": 4124,
+        "sha256": "4584b7fc0d728c0b99801678d314d95fe249944492ac317bf32abdffa4e43fcb"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 128,
+        "offset": 10835,
+        "length": 1297,
+        "sha256": "54186d74ca762a69aedcb8da904c9bf95b017969853b1ee8b9a5f7102c985e25"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 64,
+        "offset": 10401,
+        "length": 434,
+        "sha256": "8fbe353f05684b79a684c22783b3ac1b3c86c69dbff39976527cb1adb9bf546a"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 32,
+        "offset": 10269,
+        "length": 132,
+        "sha256": "98c737fdf732f5c2a77137b6ad7c4745546a47c5724371c5b75bf71b666569c0"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 16,
+        "offset": 10227,
+        "length": 42,
+        "sha256": "56ceaeb843b502a66ba453bcf25b4637f3f03dff8396d12bda121c73f55173e5"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 8,
+        "offset": 10217,
+        "length": 10,
+        "sha256": "080f5c1901755569ba6105dbba07a2309d19f3a50748c5ac383ade0a031a3ed1"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 4,
+        "offset": 10213,
+        "length": 4,
+        "sha256": "5bea02b2ccb4bd0b53b6e87fe2886a9a1ddf4fdeb3e8af8bd2ee54e67b739d94"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 2,
+        "offset": 10209,
+        "length": 4,
+        "sha256": "eb2d748c9d1210a22e4b265ab54edce72e2f3adeeba184af63fe95a52e520d41"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 10205,
+        "length": 4,
+        "sha256": "9936f9b94a40fe23005a02ee05a832dea8a5c1dddbc5d6bb06edca4ad6a33e1d"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_hardware_emissive.ktx2",
+    "sha256": "a3e32214faaddc3de6c747e466c279e72b308c8c2618918d28a9e443b78414c5",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 512,
+        "offset": 30992,
+        "length": 28016,
+        "sha256": "ae987a062942d111eb4425e2eaf00482371853af28bb0d84332c03831bea69a8"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 256,
+        "offset": 22162,
+        "length": 8830,
+        "sha256": "ff9b14e616937ffd1cc21481e15f409d2e04d68ed581e71b88a21f4f16ab1bd9"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 128,
+        "offset": 19762,
+        "length": 2400,
+        "sha256": "08cb3e9279613e22c1b72b14e9a59ad75ed2ca260452681b667e28461f7c906b"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 64,
+        "offset": 19141,
+        "length": 621,
+        "sha256": "6b7e3eff2ec16cc266d07374981195b15d83da737061d4f43aa2f7ccda970c19"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 32,
+        "offset": 18984,
+        "length": 157,
+        "sha256": "6bde2edbef163866a037b98d532f78f865c62d6a79ea06214dea66d3a30a969a"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 16,
+        "offset": 18943,
+        "length": 41,
+        "sha256": "4dbee49ff70c26ebd2d66e10820257a1535d5cdd1c4759c152daba98e243230c"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 8,
+        "offset": 18931,
+        "length": 12,
+        "sha256": "42b1c07e36871732ced141939d985867cdfcc04a97411395521e61b0553f9123"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 4,
+        "offset": 18927,
+        "length": 4,
+        "sha256": "d5a51ac93c648bfec8c120e83a516fb2c5ad3272916fbd5f7e8db4c5e395cd4e"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 2,
+        "offset": 18923,
+        "length": 4,
+        "sha256": "8d2524785b891e6231b3f8860de6c4309394bbb35e06f303e64922fa50dd3f3b"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 18919,
+        "length": 4,
+        "sha256": "89f021d09c59a50f101b40c0bffbca6cbcb43ac834f4135c5622457b731b6f71"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_base_emissive.ktx2",
+    "sha256": "a354583d8f7e6605a57797d3d70a1b6032b416380f5782654f8fcaad4ec59658",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 85568,
+        "length": 89253,
+        "sha256": "9a7b2eeefdd2afbdefdb663a814cc358fdba13862ffa983d45370b0eaf832c73"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 58316,
+        "length": 27252,
+        "sha256": "3050b929f86856ab0dbc0133dadce9d27fc097a960c4a07a804a762e3b7b5984"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 50099,
+        "length": 8217,
+        "sha256": "227ac863a980a4c350c353e0e07de4b6f327554348da60bfa4138e2ea5063e81"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 47701,
+        "length": 2398,
+        "sha256": "c010af7634c9d332b290005919022472847cd5c36f4ef3e4dad142c91540dfd8"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 47005,
+        "length": 696,
+        "sha256": "ef9539fe6af9d68527499d00470a9ab2d0f9c6ab714f9f0d9c822fe27b587f05"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 46809,
+        "length": 196,
+        "sha256": "a713b1d557f634f75dabd4b5b46f620dbef7abdf5428fe8852ff9d9ae51a680c"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 46756,
+        "length": 53,
+        "sha256": "c3e977ab1f95696a636838e53cc3a6b48c48797f67afbc55ccdcebb232890708"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 46741,
+        "length": 15,
+        "sha256": "90d1f0355c5a5c54f62bb1a8f3a5c548807a469f81170aaad831a94496fa4305"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 46737,
+        "length": 4,
+        "sha256": "9c54040433fad6d549a1856322c4872465f6b62dad745b089c10100c58f15d99"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 46733,
+        "length": 4,
+        "sha256": "95552e7a4a33cd002a1c0efbf798dde0effafae437c93b3ec2990c52da2cc91b"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 46729,
+        "length": 4,
+        "sha256": "393c7934260620058cebff623b219baac9014a31a3876606d8f09457261341cc"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_base_basecolor.ktx2",
+    "sha256": "0b8d3376f0f1dc58b804756256a3b38ae6279b6aeb22ba24475ee9eaeb867daa",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 118626,
+        "length": 185310,
+        "sha256": "22a7f1d0258a4ba2bc08b2f15c527ffd5d868b1b22654ca994e762f3edee1215"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 66871,
+        "length": 51755,
+        "sha256": "7a3e3f91b94260c5aab458400ee4cd5f14087c6df1139818fb7f53c2641d1d34"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 50760,
+        "length": 16111,
+        "sha256": "d7031b2bbc7f5a686353d2e2cd562b2daf14166f40060de659234a504e041bd8"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 45368,
+        "length": 5392,
+        "sha256": "c4d52ba93fa62d7f97f665bca5afc1050e2ea9b72251ff058511760cedf1caf7"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 43676,
+        "length": 1692,
+        "sha256": "00bb676aa98a34170e656308f22cb40084fcfcf4c1e623ea7f538dc3c0e0796e"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 43148,
+        "length": 528,
+        "sha256": "813de5e5494997f11dccb75673353debde0816dc9ef51d44f0332ce2067eb8d0"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 42994,
+        "length": 154,
+        "sha256": "4e47ca32e1cdef00537c57948025f0ab12ef1b524f7b640cbbab2ee4a6b93321"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 42952,
+        "length": 42,
+        "sha256": "20a2d5d0227618b8e95476d1dbb1b010ebb1f11098456f950a14c3cb6ae8d930"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 42940,
+        "length": 12,
+        "sha256": "2e8430e2f65b252f4400298c2df9f8b893156681bedae69b565730823785ec02"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 42936,
+        "length": 4,
+        "sha256": "ced9a5f8617178da53a3ac9924bba6118090f3d930516b6714299ce988bbe0c7"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 42932,
+        "length": 4,
+        "sha256": "a11c647053f6f5acbc7f6343d48c64ed72e43be443544aeb440c2a45c9f80662"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 42928,
+        "length": 4,
+        "sha256": "d005adff90b68a226c54d71403df40722aa5d2e6c218d30b1a9a902794dee3fa"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_GlassPlasticMat_BaseColor.ktx2",
+    "sha256": "6ed2e12a1f2674bfd0b744feb3581b7527eb711c9e6a03ce6b0ef58431a9668a",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 100537,
+        "length": 211190,
+        "sha256": "e114ae3effc2c0026d5d7551629de38fb79cd30486ebe74b707150472bcb0d5f"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 36493,
+        "length": 64044,
+        "sha256": "15d367e1774f5950b3df483a79c5cc262b981fda1b8a3f03e3f17723c8b25900"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 16901,
+        "length": 19592,
+        "sha256": "79d068e2df148dcb7388db204752d26612250313de8d67112c6f9936004df1d4"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 10845,
+        "length": 6056,
+        "sha256": "ce90884f0174942e7e1469ecd5854140a943b4cf9cf8445b658fbdeb2020d390"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 8953,
+        "length": 1892,
+        "sha256": "590f959e8d52bd2e2d1c68abe939c0376eff16e391b71017b8f7853e104f3b81"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 8376,
+        "length": 577,
+        "sha256": "58a23c4776e9a0936320e6fac0984632a6805463cbad80ccc239c62887e2058a"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 8203,
+        "length": 173,
+        "sha256": "ea0a1ed6f4379e995aecf21afe76cd6c36fbb5ce9453c5ccf57e11c4292e886e"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 8158,
+        "length": 45,
+        "sha256": "55cea8d850a55cf352fc405f6837b80d5a1b35668323cf78a0e9d9b009de8846"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 8146,
+        "length": 12,
+        "sha256": "2663a2dbb968353307409b8bab27ba438fe747ee18e1d47d9231c2ecc61b1910"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 8142,
+        "length": 4,
+        "sha256": "bc8b7d1c811455a4a1c45dea038fdc1eb3a47ab07ffd41ea4a1d96846d2cffa3"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 8139,
+        "length": 3,
+        "sha256": "ce53314e878d3fed092a975458c5477fe422a0a80c95bff510c144c0215872a4"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 8135,
+        "length": 4,
+        "sha256": "d9c75f54d49dc0da06bf29d385c7de60d01e87d3432c2caea8890a4259bbf825"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_RubberWoodMat_BaseColor.ktx2",
+    "sha256": "78ec356c80127ae0e0c4d2d518835ee87aacc4433a33916e494ed218333af98b",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 129317,
+        "length": 312223,
+        "sha256": "4cf7844e0d93ed05f38517c5e1a619f53bbff70d47973d102c79984b1e66c456"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 43738,
+        "length": 85579,
+        "sha256": "d965426dc6262fe91d54e8fd78ded925f5b5e4a329dc966b51f61020be1fe1d2"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 19611,
+        "length": 24127,
+        "sha256": "7112cb90ff0fd0b2996ee19460d60ec19e36a38c5ac5d546569cdab86d4460ca"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 12858,
+        "length": 6753,
+        "sha256": "a53ada03faa9e8ebc2e86cf8fd686318d3f18e92b67b487a1723a0ef957d6422"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 10946,
+        "length": 1912,
+        "sha256": "84be4ff0c21d24752d047649d313f348cb57bdd884c038e188cb8b727590f31e"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 10417,
+        "length": 529,
+        "sha256": "3a8f38bb75901c42c8a3de3a8f899d6274e35743e8dbd5bfc0aa790bdc7d9900"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 10265,
+        "length": 152,
+        "sha256": "25bd19dd6058bf684a4afca7ea3c57ebd9eec462c409587ec7296ffcdfb93b85"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 10222,
+        "length": 43,
+        "sha256": "7902c95052fb48608b2a2c1ee84330d9dbf5668724f0a6d70548df28b189d308"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 10208,
+        "length": 14,
+        "sha256": "1a11445a768d33ae2c558862c67bbdefe568267804d3e37726f8f3cf07928d35"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 10203,
+        "length": 5,
+        "sha256": "2df720afc85c0fc03a0404b2a321f8cf50f65d097f535af7b08c2b752e512ea2"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 10198,
+        "length": 5,
+        "sha256": "db0b2d04932cfd99b3784ab91cca51ae07d2d0ad8c4a289fcd8b72ef218a58e0"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 10193,
+        "length": 5,
+        "sha256": "15d2ae615bcd63e94ec45ac6a096cc47c5d83a7495c16d58495849aebe7e94db"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_MetalPartsMat_BaseColor.ktx2",
+    "sha256": "a449314ab2bb48dee6beb7ab0fff70821b0f60f0c6d7713e94928c84b799c429",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 151126,
+        "length": 323215,
+        "sha256": "d61a0fc13a40ea9d1612ad01dc02c663241f203d3e22f559ada65fd261de1910"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 51868,
+        "length": 99258,
+        "sha256": "444eed1b9a9a90c5b3ad1bdadbc5e84adab7a5b353ee9007aeccdd2b4cf1d5aa"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 22736,
+        "length": 29132,
+        "sha256": "1bc80ad68f27d91e87d675f06720f6913dba5c0595e4cabdf8d6b4f48e87e246"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 14449,
+        "length": 8287,
+        "sha256": "442409c004650ef3fbecb96b652c3921a400f2934de6c88ff6a2195d1e37eb84"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 12140,
+        "length": 2309,
+        "sha256": "47f6b8ccf94594b5bdc93bc1a79960e610f2ff1c188debb3c93de8caaa016ff3"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 11530,
+        "length": 610,
+        "sha256": "df99e0f6d26ac0fde2bd59e48675ce45c7cdc20ec33d473b2fe0576aaf815f8a"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 11354,
+        "length": 176,
+        "sha256": "761548a3d900218add5555331b032ecc2d8596d32d07b779c7a01397c279ab7f"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 11314,
+        "length": 40,
+        "sha256": "9b824afcf403651fded05e72a6a8f9e6ef826c98e26050dd1c2f13e6a39020eb"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 11302,
+        "length": 12,
+        "sha256": "0afac2139e75b0d94f0c0ce109213741d63b9222b4a5a73464ace12721770e6e"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 11297,
+        "length": 5,
+        "sha256": "cf96e115a862c9fc911a9e9d59cb7a4bb6eae9ed953b29ecec9502f7111aa077"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 11293,
+        "length": 4,
+        "sha256": "ba388ae82326c2e99ca21ce149cc61025226a05580fe45aeb5f6fccd0adf7427"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 11288,
+        "length": 5,
+        "sha256": "d24bab1a6480466ceab91c8d6a484a48d26a163d47a85f39799e65ff082c6bd9"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_LeatherPartsMat_BaseColor.ktx2",
+    "sha256": "a2e9a07e50a86550421cb69efdbae096a0530a491a18d072da96bf14e43991e8",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 134822,
+        "length": 358308,
+        "sha256": "886a26fd11b106e64058beb2dbd70f285d6192b91dce5291ef1cf18909ddf8c0"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 42072,
+        "length": 92750,
+        "sha256": "d45437cc19e13c94528506c8124937a9950b9b53f74f40ac2f6815b4bd43d525"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 17902,
+        "length": 24170,
+        "sha256": "01c51b6852f4e9d13a966e91fa39acf2cc7ba2905a08ebc66a0bd5506efd1b93"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 11417,
+        "length": 6485,
+        "sha256": "28d8c14c0bad8d559a973210d5b5b196d0ecd889881ad59735058449ae9300a6"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 9669,
+        "length": 1748,
+        "sha256": "42fc2022ed4a05125f3bd1c12e4fd79ab7cc4d4ab9a34f8bba71c734e26ed794"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 9196,
+        "length": 473,
+        "sha256": "3bb49c87847ee274705ee489e914101f2079454a68966b24451db03df1888be0"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 9062,
+        "length": 134,
+        "sha256": "8aa67689fb8cc38736304775f939bb5728e5c590267770f36360f47950f801fd"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 9028,
+        "length": 34,
+        "sha256": "f299819aacd012e619cbc608d3f0eb707996c4bc2c3f9dea64d7823a37656c43"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 9018,
+        "length": 10,
+        "sha256": "66e4b5c5cdc442b79f70ff50d13bb083fd503bdf289dcfa5d40601411d66a24f"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 9013,
+        "length": 5,
+        "sha256": "c615f28ff8e12f49e29ad8e935ebd31486d87e13e240daece014c884617bb35a"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 9009,
+        "length": 4,
+        "sha256": "b8bad6bceb39da9a7923466c188ed738abced73ee6b990a6016b4873cee59b27"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 9005,
+        "length": 4,
+        "sha256": "0c6bfef7d747000f85d982a9d82a113725a05a7783dd3ec611559af14f7e76f3"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_LensesMat_BaseColor.ktx2",
+    "sha256": "f9f709a21f50974ec7fb3f3098f0968954822e1cde0d35a375bc23acbcd8e5f7",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 34849,
+        "length": 58571,
+        "sha256": "adcedb19840e410421215cacf41ab6b6608d39bf4edb317993c66eeb042737eb"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 16007,
+        "length": 18842,
+        "sha256": "92728a9246cc22d37f84c37dcfe1e43dd4b7bcaad982fa5d174f583060d9cb63"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 10380,
+        "length": 5627,
+        "sha256": "2b14b4ff35b838c5d389fea0f6cb784867ea757d00e92c73f1f87458cfba6f4c"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 8782,
+        "length": 1598,
+        "sha256": "ca9af4e2035544f6b56346e52a1a03890f0043674471100e6f4c40ba275d4c4a"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 8335,
+        "length": 447,
+        "sha256": "ab35bbf58973d7ca061a5b28e24144da44929cd4e9891b58f1c16fb9f1eeb1e2"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 8208,
+        "length": 127,
+        "sha256": "cf0109e11ea73faea475043b5375614963a282456b8ee066bcc310482c032841"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 8177,
+        "length": 31,
+        "sha256": "41fd686d5b9f1cb485f0e8c63908038d37f4c244aa6d665ba57f6caaa0d58c62"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 8169,
+        "length": 8,
+        "sha256": "d97c1f1b406ed4344d500df4591c374cb8a83f634bad891a34277853fa6386a2"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 8165,
+        "length": 4,
+        "sha256": "8fd0316d5b8a0912596f153676436af982b2d25d1939675fb1b05f62dfe67f5f"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 8161,
+        "length": 4,
+        "sha256": "a83bc9d22b75fdc11e7669bdb149bed25dfef98103f7f82862d0212cb8d0b50b"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 8157,
+        "length": 4,
+        "sha256": "eeac65730d6fc334d65a2afa4eea99ac89ed115d808187b6695b73958f8b9c30"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Occlusion.ktx2",
+    "sha256": "905008376f6701af044e11f15cbc35abad7fa92300b3be6e8c9346fa3a4926b0",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 167060,
+        "length": 378383,
+        "sha256": "79107fff052019889fdb094f94faf9ec5834a757987016866fc6a509c8017826"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 52366,
+        "length": 114694,
+        "sha256": "ec4dc56fce5b0a1e872ce752065d1937aaf48527f9cbb551667680ed973d3ab5"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 19343,
+        "length": 33023,
+        "sha256": "19fe30ce01c4df8a94520e907d5aaf58004efa873a84fef8cde1f3cf7f225589"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 10256,
+        "length": 9087,
+        "sha256": "a47790c90eb23540ef77dd73476fc780d7e932fdbbade5fb3b2c6b5149c0e536"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 7899,
+        "length": 2357,
+        "sha256": "fae217d48b63f97f9311df39d09cf9a8ded3da0f17f203c28c3f090c714c2b3d"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 7290,
+        "length": 609,
+        "sha256": "d59eafb672dffcaaa687eb4a2cdb3d07f55606abf86e50c5cc430a8f72696e1a"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 7143,
+        "length": 147,
+        "sha256": "94836c815b0b63ea61256cfbe0dd1767809e6d9832e31a46f9be5eef0f612876"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 7101,
+        "length": 42,
+        "sha256": "5d165ff94a9d7b26dc0f0c321bb37075cee849992a2f0c915a31a88d060580e1"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 7090,
+        "length": 11,
+        "sha256": "d797cd258faa5412056147fb705a3d8d0f7a87ab88814d4857d60cbb40d7e151"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 7086,
+        "length": 4,
+        "sha256": "9eaebbe8e0c2efaaca8d3625a94ae9430a5c5ff5dfdbd6be988292472fbba1af"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 7083,
+        "length": 3,
+        "sha256": "f9e2c5b7d2c170503d2e468e6d4ffa6c3eda19b64a6238d5410c99dbe3cfc051"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 7079,
+        "length": 4,
+        "sha256": "df6ce2d8151e7c0f985891c88422076e2654bd356310ee2396609397c23da76a"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Khronos_C.ktx2",
+    "sha256": "627acc26f726e7539967cd27f7b9ca5f84c327e5408b870243b45a49c600e62e",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 128,
+        "offset": 4716,
+        "length": 2365,
+        "sha256": "069c09c818a0f641c205ee7afca56fc4c371e7698edd137facb9cf7e4440bd34"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 64,
+        "offset": 3913,
+        "length": 803,
+        "sha256": "35764c3a695dea61e6ff9d7fd2248717e52bd17c3a2f647e2577572c616ed69c"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 32,
+        "offset": 3632,
+        "length": 281,
+        "sha256": "8d90ef3cd2897e5b1be9e7d968ff4ded28ff8ac8216ae9437e41512d9804a4dd"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 16,
+        "offset": 3517,
+        "length": 115,
+        "sha256": "b13c6c73efba69f51fee7be18bf00711d6a936908fe3d27116c9fcca1a42f19f"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 8,
+        "offset": 3483,
+        "length": 34,
+        "sha256": "3f1687ff53ad7d2ea5e42c4ebe6056cbd7cd8a8ab05f740c6fd7ff2ac4b00f36"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 4,
+        "offset": 3472,
+        "length": 11,
+        "sha256": "ded3913bf1666de3a8097e5c302c95530f407a4b216b96c6bfa338fe444831c7"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 2,
+        "offset": 3466,
+        "length": 6,
+        "sha256": "0b257233666341b67f0c4dc0a8f449ee146e04013697a6919214eefdc1e98ff6"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 1,
+        "offset": 3463,
+        "length": 3,
+        "sha256": "81d80dff1271aa82286cc3ac31adebd272e1bf587c8d3f39d8265ebcab03f95d"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 1,
+        "offset": 3460,
+        "length": 3,
+        "sha256": "daf27910dfe1644fdb3550fd896cc9b9a0eba1b2a4c48a134d8e42a981012cf5"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 3457,
+        "length": 3,
+        "sha256": "321149f1dbc89411b2d6bd2ca67fc89e628b239e997459902e1dbbdbec5dad21"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Dash_E.ktx2",
+    "sha256": "f9b0811444153459ca28d9211bf8cb6fbe97665071e6257b8c5b56b0edaef525",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 256,
+        "offset": 8908,
+        "length": 6904,
+        "sha256": "ce76cef98b80ce3b45aa3773c1bca5136875ff50399f4cd07f12e559d2322a9e"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 128,
+        "offset": 6165,
+        "length": 2743,
+        "sha256": "78f28fb50cbc5c8db15ced2a953fec826a87c1d3846a90842fd46dde73ca3d0a"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 64,
+        "offset": 5123,
+        "length": 1042,
+        "sha256": "bc24f01265a4a9d6f6e66dd0d352e6c9ba4bc7a31b70e42a4bf7c03a6f91be2e"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 32,
+        "offset": 4743,
+        "length": 380,
+        "sha256": "261e934f5a815d7c219dff7978f318a867813e42ee8fb1c6b16785affafcf74c"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 16,
+        "offset": 4604,
+        "length": 139,
+        "sha256": "6e9b86754e2819c50ae989c8c6dcc1144136f9cd83ed4695c710e2c938c935f8"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 8,
+        "offset": 4561,
+        "length": 43,
+        "sha256": "382183497c8d4918da08f3a72639a28bee1abff00c4b9d9993fff6c04fb368b9"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 4,
+        "offset": 4548,
+        "length": 13,
+        "sha256": "61f3c8736ebaf69cd9142ac87f618aa38d237717d78da88486fd0fc45c5eeed5"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 2,
+        "offset": 4543,
+        "length": 5,
+        "sha256": "b3a7c600808af3852545f57299554f27e07f931306c3ed997473c9b3a73eae36"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 1,
+        "offset": 4540,
+        "length": 3,
+        "sha256": "1f4952fe13d2a0a632e2953d6bd4e2666f607aff3d166168b3173ea4cee77377"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 1,
+        "offset": 4537,
+        "length": 3,
+        "sha256": "16765588b3969440aa20a70d5bd7c65ae1e82e61ce0fa2ef0678b661cfc61632"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 4534,
+        "length": 3,
+        "sha256": "c07918414cdbd546dac071bc0395c30cabf0accacf1f6da151dea3c97dc26949"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Dot_C.ktx2",
+    "sha256": "08968e9d7d9855ae8d201cfaea889e2748fc9049a95838aa18ce689d29c041ca",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 128,
+        "height": 128,
+        "offset": 1135,
+        "length": 239,
+        "sha256": "f84eda501eccd963e318ecaec549194262a654876887cbc1574a004386ec380f"
+      },
+      {
+        "index": 1,
+        "width": 64,
+        "height": 64,
+        "offset": 996,
+        "length": 139,
+        "sha256": "555708b641bc8f32030410b90a03cf270f80166f5a178534cd51041a7308c1c0"
+      },
+      {
+        "index": 2,
+        "width": 32,
+        "height": 32,
+        "offset": 944,
+        "length": 52,
+        "sha256": "1d81dc56050be42d21eeb3b16a8ee735c0ef181f8fddaf46701d3e5b07b83138"
+      },
+      {
+        "index": 3,
+        "width": 16,
+        "height": 16,
+        "offset": 926,
+        "length": 18,
+        "sha256": "cce4d0e1b32f6632a98f2c1923119741619d8444a70985f46a24457dd655810b"
+      },
+      {
+        "index": 4,
+        "width": 8,
+        "height": 8,
+        "offset": 919,
+        "length": 7,
+        "sha256": "afb5269ecc06438ed9670534ce00b764c154f0329597f74bcac1f50637f0c2ca"
+      },
+      {
+        "index": 5,
+        "width": 4,
+        "height": 4,
+        "offset": 916,
+        "length": 3,
+        "sha256": "ecfd929a88c1b4b60dcc1cad0924836afc9aa62278db9fcaf4e7f05fb2db71d8"
+      },
+      {
+        "index": 6,
+        "width": 2,
+        "height": 2,
+        "offset": 914,
+        "length": 2,
+        "sha256": "d7ba260758c92bbc5a28fcfeb320c52735447479a2bafb02d4e4050802edcded"
+      },
+      {
+        "index": 7,
+        "width": 1,
+        "height": 1,
+        "offset": 912,
+        "length": 2,
+        "sha256": "a4ef5f3974b5ccab95306a4022789a7d47fc48635c308220390375e2f2ab453d"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Tireside_C.ktx2",
+    "sha256": "d90617659d164fd126d08061cf962aecd43b6f73990ffa3874094a4f3e022935",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 5207,
+        "length": 2400,
+        "sha256": "7cf00c2b78c56432d80a704e40e375fca0755c3c23a8c6516c8ea7f477138d32"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 4334,
+        "length": 873,
+        "sha256": "5d0bb9e852f649fa2efa66f5a081a3b46a4b9ba5d399acf46db78a3b297e1d49"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 4012,
+        "length": 322,
+        "sha256": "b4ff3b38c7ce9945168ebd8faa047d4a4a7caca878898d5274c0b9b8c36f65cc"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 3882,
+        "length": 130,
+        "sha256": "0dedde7d348f9f56f3be5c14891ad465b50bc7bf883fc25c2f3147b53dc3b9e3"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 3820,
+        "length": 62,
+        "sha256": "207e8dd3b4a039bc1c041622337263538289f4e407ee54868db299008064d3fb"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 3788,
+        "length": 32,
+        "sha256": "6942b8ce441edd9edb2dbd9a9d66112a95dba7a04f811a54983f6d2b082e1c1b"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 3767,
+        "length": 21,
+        "sha256": "e6de2f85d13ea9e1dfe3a480857eecbbed81a28fd8e6ec1b859efc75188e8b8d"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 3759,
+        "length": 8,
+        "sha256": "adfd10bd9452151af7ccd18859e8289d95f9e5ad7d229e9bf6bb88e5614c5cbc"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 3755,
+        "length": 4,
+        "sha256": "674f6d6921e92669a994845d2f609a789bfd5537e716dfac8fdee40c4cfa840c"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 3752,
+        "length": 3,
+        "sha256": "17c8d254240175ca1401ed83fe806f31738f8a89fa9bd30d344ede9d098151aa"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 3749,
+        "length": 3,
+        "sha256": "74c51ec80a82c2014c05782f9f930d07fd04fe9b6508d5b29f50253bb5c66920"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Thickness.ktx2",
+    "sha256": "6cf5fefa01ce9817f207a72536717cc491f0f2534df236f05e92596546d20722",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 512,
+        "offset": 19810,
+        "length": 31711,
+        "sha256": "3676c483e7edfb7901a9683b73725b9cd252c1b78a8ec145789d861ea2b9ebf8"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 256,
+        "offset": 10944,
+        "length": 8866,
+        "sha256": "c423f07f0cb766b8a9c1b144b38b18c17a2b9ae693d8cf48626b1e8ef95af986"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 128,
+        "offset": 8443,
+        "length": 2501,
+        "sha256": "3b9671eb7d61575b42261e2c6bd388eeb17ad48d90df04448c3a967730c2b2a7"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 64,
+        "offset": 7796,
+        "length": 647,
+        "sha256": "85cc0ffaabafbd2b47e3ef26f07e53ce91eb33c9eb6f5358059f1636ce08e779"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 32,
+        "offset": 7635,
+        "length": 161,
+        "sha256": "736d1e0a87d051d43b760b02a4ae4c2659d472bd99bb558007099d4288973cbf"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 16,
+        "offset": 7592,
+        "length": 43,
+        "sha256": "89ac1d5fb2f6f48d251491467c782ed302f6816fbff9a107f930529c981e441b"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 8,
+        "offset": 7582,
+        "length": 10,
+        "sha256": "7b321ed049a36d2cee21fd85de25aa1c1868863693d18070bbc0fafbf446c728"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 4,
+        "offset": 7579,
+        "length": 3,
+        "sha256": "e676fc9153d88245a66c89d90bdd8a834e90f205c26e0608de880dea35a60bf6"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 2,
+        "offset": 7576,
+        "length": 3,
+        "sha256": "ffff1ee7708e4a12a4ecf50644da42e573a1e85d076964de142812d6e6c0dc08"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 7573,
+        "length": 3,
+        "sha256": "9407b9372e42f338cceea102fee16b056f50fdb5bf2aa2e9d54287db072e5ed5"
+      }
+    ]
+  },
+  {
+    "path": "Models/ChronographWatch/glTF-KTX-BasisU/watchface_basecolor.ktx2",
+    "sha256": "2bc14a3c0fa411f6cc82c2ab03b31cb7a49a9543d2afff4bbd3a33b0a0eb5c5c",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 129009,
+        "length": 147957,
+        "sha256": "49d66b7f5c2590fe447d52ebd8ef2bea94278ec72a9a79bbf7c5cfbb7c9caa3b"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 68758,
+        "length": 60251,
+        "sha256": "95a7c5b80acf4d17a09c0ca1f006bd191fc2d425de989ffe86d98d54b85ef93e"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 45902,
+        "length": 22856,
+        "sha256": "0fdcf560953657982be2f0d3da34265c3a26c739927298453ddbabf007d084a4"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 37997,
+        "length": 7905,
+        "sha256": "b786c2ea55d22e6cf0305e92d45d52fd2b69b654d408506fd202217311ea97be"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 35532,
+        "length": 2465,
+        "sha256": "593bd240740bf7f72d3b1cc1c8c79fa0c69398b88552064d205572b2bc8d448a"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 34821,
+        "length": 711,
+        "sha256": "b05e2f4ec6d3d0000690d49035f841bd72e7193eddbf17baaac06e62ad577ca8"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 34631,
+        "length": 190,
+        "sha256": "f95a1178a9da05c138d6479348a97f836486b020b5d6a733f9494c1d91c7903b"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 34581,
+        "length": 50,
+        "sha256": "8dd4fa43b213e1d5d363abd4cafffad6f5fde00789d546e9c54e87c383d3b804"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 34568,
+        "length": 13,
+        "sha256": "60e165b36e031bd9cad3a0a1d072f25d74e35c7d0ea3b34c5eea3a6e9c74e163"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 34564,
+        "length": 4,
+        "sha256": "60f8196b20ac2964e245bf31ce2622ffb76ba2bab17a995b6ad862a3fb90a429"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 34561,
+        "length": 3,
+        "sha256": "837b1416de5e63717cf9205900647bbfbe0eee0a64b3f4be977a4b96a8df7f06"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 34558,
+        "length": 3,
+        "sha256": "0b640d8104ceb98d1a7f1f6a2bdc9312553cbbb84f5942826c24f17c96e82ac2"
+      }
+    ]
+  },
+  {
+    "path": "Models/ChronographWatch/glTF-KTX-BasisU/dgg_basecolor.ktx2",
+    "sha256": "11cbb4edef34160722f9bceec09e3199c7f2b7ed02ebffd0a88f74859180b4a4",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 256,
+        "offset": 5483,
+        "length": 3407,
+        "sha256": "eb39b07a60a1a3549cb55d22431c48c7e5cdcbfaab8c23c6c164edc22e7172d0"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 128,
+        "offset": 4020,
+        "length": 1463,
+        "sha256": "fff3377e24a35857c85e0bc510f0de19ea18fc08afa2c6e3d2bcb71cef80b6d9"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 64,
+        "offset": 3359,
+        "length": 661,
+        "sha256": "04cc0358c3595feab5f88fff483fd8ec6ab9b7f2a1f02176d82d20284af27346"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 32,
+        "offset": 3125,
+        "length": 234,
+        "sha256": "e7164f395a9c130b274e63ebea966eb41ee9695630e7f3624a2f0fd7020a7a47"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 16,
+        "offset": 3057,
+        "length": 68,
+        "sha256": "03a3f620054abac225613b23826fec403f3709b64148f28db54e490859a379de"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 8,
+        "offset": 3035,
+        "length": 22,
+        "sha256": "13030ae02e91ad4108b8e9b4853a5101ab2e9ef729434385582d9c0b3704382f"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 4,
+        "offset": 3029,
+        "length": 6,
+        "sha256": "6a23572088a993d4f93932fc376fe58174533f9e05efc5ada5c7891e6f082bbb"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 2,
+        "offset": 3026,
+        "length": 3,
+        "sha256": "c8b37c035a5c07911b9c616a90664cbafd877d8e7bd0881bb97a81a79fe31567"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 1,
+        "offset": 3023,
+        "length": 3,
+        "sha256": "696c484ea7a8bb11b5bfed9bc0a84dac55d291f4151f9c71be41b7f51b1dac69"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 3020,
+        "length": 3,
+        "sha256": "d97728af64fb173cc11be60d039585471c51e6bf91391db8e1f714fea39785c6"
+      }
+    ]
+  },
+  {
+    "path": "Models/ChronographWatch/glTF-KTX-BasisU/watchface_orm.ktx2",
+    "sha256": "12c30a364a63220b76c048f7fde60be5989126b13a9197ef098f5b8d7df45188",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 210516,
+        "length": 333174,
+        "sha256": "f5ef36ed324e33e28155b2965d7b53b815dad0f4a7de419fccf3619a5244241e"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 97405,
+        "length": 113111,
+        "sha256": "49f671ab29fd463cc03a31b8a0065c893a70ea55c4810f604da7d97b1326e2d4"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 61394,
+        "length": 36011,
+        "sha256": "d8b1c8e0648bc29e1e90bbaa95f00cc405992179a92b9c52515614c2f14bef80"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 50372,
+        "length": 11022,
+        "sha256": "532ec3deacdff182da0caa273e7baaca2d69370c4b8938af7808a82d1ea92953"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 47179,
+        "length": 3193,
+        "sha256": "c41d7c2bcc7129e2f6ba976d0532b8bce84c3d95a4cb9e447fc17af5d0caf5f5"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 46303,
+        "length": 876,
+        "sha256": "b6a4b6bd2eb9fc08d686dc3db3225771612483a172dc813d8e8e376906e44c60"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 46071,
+        "length": 232,
+        "sha256": "ea31d3acbd9ce8d68983ae4632c89e0ccd063e36c6d5b7402f9a9fd9b6b277e8"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 46017,
+        "length": 54,
+        "sha256": "d4ee0198f7b32f4530f25e303d7d73a7683f431dcf57934122104ac88cf96281"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 46003,
+        "length": 14,
+        "sha256": "74fd84fbe778d2830126cdfa15c8854dfeee618b2f67c2a5b3d8ffc59956fa7d"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 45999,
+        "length": 4,
+        "sha256": "6b0268449383c7403469056e2d79647df4d6f9652088a648eca8c8d7f1db39eb"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 45995,
+        "length": 4,
+        "sha256": "d1f43307c5a186633f8a1bf8a91450305348c5cef91fb6be8e547507b18a6973"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 45992,
+        "length": 3,
+        "sha256": "62b7a7c06004f3d0210bb6cf4d1f57d850d135a5bf8a5c05c88ca4bea6de8d49"
+      }
+    ]
+  },
+  {
+    "path": "Models/ChronographWatch/glTF-KTX-BasisU/dgg_rm.ktx2",
+    "sha256": "819c40da00cd13b89f4d2b31d46e02531036169dfc5c4bbc6e6abd5a50565fc1",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 256,
+        "offset": 5328,
+        "length": 3342,
+        "sha256": "0add709f23e92f9a8010879da3852c4f30b8d1eda48472f2af5f7ff5e1567904"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 128,
+        "offset": 3856,
+        "length": 1472,
+        "sha256": "b19fe16b5911ea03486cc21621e8b41a24a4e13bf822300f9a3155a2f8ff3f0c"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 64,
+        "offset": 3204,
+        "length": 652,
+        "sha256": "b7e4101a75fcb366adedab601298b3837301c430059e81a22af8132b465504e2"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 32,
+        "offset": 2950,
+        "length": 254,
+        "sha256": "65348924ace7426daa03da5ede6192ae9ef6121e32eb1b22ca2e3157e0ff302b"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 16,
+        "offset": 2874,
+        "length": 76,
+        "sha256": "39923218b292ac7f45a7cfe5a29eb941d02e0f07f8b5703811dcbae399d65621"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 8,
+        "offset": 2853,
+        "length": 21,
+        "sha256": "7f59e74057833ca538e658bcfa1b069ee9a5ab18c06c844b7335b173096a1ff0"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 4,
+        "offset": 2847,
+        "length": 6,
+        "sha256": "39bd41fdaba53d6a060327a8f9f3f0625d2f96ada64ac2f4119f4d8a258a1016"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 2,
+        "offset": 2844,
+        "length": 3,
+        "sha256": "72ca9497070704917176cb09cf3b73ae074ac72137207b0a88c42955eec74b22"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 1,
+        "offset": 2841,
+        "length": 3,
+        "sha256": "2c9018d35572397ecb8fe7812c9c4f5496b20b57b2a699e1ae4a377e535ae03a"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 2838,
+        "length": 3,
+        "sha256": "1676f3a0d6c4c9aef5e220d010f0540777d5a9c018625fd3ea92fe0860b085b6"
+      }
+    ]
+  },
+  {
+    "path": "Models/ChronographWatch/glTF-KTX-BasisU/band_occlusion.ktx2",
+    "sha256": "21729c684624e002bb4fa604bd308d4f530053bf1574a7a801efaac3725fff55",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 179109,
+        "length": 337270,
+        "sha256": "9b0f1e6aaf2441c85142f0904c02d3733aa8884436f9453afbbe1ae68f6f9214"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 77134,
+        "length": 101975,
+        "sha256": "14f947d02b29ebe1601091385e7357a37054f428fd1a0925511f3f3889303829"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 44852,
+        "length": 32282,
+        "sha256": "1c09faaa1f25974741ec605aaaa40d65bfcb1517016f36c0a965019856cbdba1"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 35088,
+        "length": 9764,
+        "sha256": "c9fe07b6a8d7a309c138d56b6fce1e2c0d7aa1cc40fea680678af8edbfee3f68"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 32325,
+        "length": 2763,
+        "sha256": "db4b571838c8c379588b69321b7a7db2da902b2619c736171491a08802c0ee48"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 31587,
+        "length": 738,
+        "sha256": "1a8148ea06dc14ece5980f70bfad59125f0b65a7d14f996baca28e19b2540a92"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 31399,
+        "length": 188,
+        "sha256": "77801546299180487fcf5f0d26a67579ccc0c90788f4d6e4f9a3d45ff37101fc"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 31351,
+        "length": 48,
+        "sha256": "4efcb2e2b87b753bdab3ad2e5ab8e53bfb4c3c3c99a89c37740d274a6dfef9ff"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 31339,
+        "length": 12,
+        "sha256": "24bb6512d0efc17573ebc29238aef359e32d896acb2a7e85beabafdfcda101ad"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 31335,
+        "length": 4,
+        "sha256": "25f0658f60d952d88bbae1ddb6b13a905b1c82be464191eb58d0c753d2208ef8"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 31332,
+        "length": 3,
+        "sha256": "482bbf65b3ba9aab4cbf32fc0f702d6b64795fa99bcfff1248d1fb7f2f6be2ee"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 31328,
+        "length": 4,
+        "sha256": "806552eca9149886a3c13c336f0982d86ddf0ecc654a108046f3e72b607a47b3"
+      }
+    ]
+  },
+  {
+    "path": "Models/ChronographWatch/glTF-KTX-BasisU/khronos_basecolor.ktx2",
+    "sha256": "594f750d1e3d7db0e39d9732bec1a3c842961ae44940aca7b32ee334f027b57f",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 256,
+        "offset": 7642,
+        "length": 4801,
+        "sha256": "596fd0f7aa0aae85f554699892a0a7e300a54efa6e604e46828a2df7bdd2e67e"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 128,
+        "offset": 5501,
+        "length": 2141,
+        "sha256": "50f2b6602d2aa41f9e40ede7112521da524160065701c84b021a729e1c0552b1"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 64,
+        "offset": 4591,
+        "length": 910,
+        "sha256": "9f4ed6b39380fd922d80a752262b1f0e98e105d0e39926dfb57c6bc8a6e0466f"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 32,
+        "offset": 4282,
+        "length": 309,
+        "sha256": "08c71a91655afc107df85e1de160b9f9972cc19ef13cf464fb9cdd9e002cc90e"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 16,
+        "offset": 4154,
+        "length": 128,
+        "sha256": "e965c7de6b389ee5b56b70ca7acf852d43279cb358a54f3345e346ffef210e33"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 8,
+        "offset": 4113,
+        "length": 41,
+        "sha256": "3c3df27109ff5153dc36048b56be7d5474a5d21484a49f944046f640e49592e9"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 4,
+        "offset": 4102,
+        "length": 11,
+        "sha256": "f50aead700523bdf72c110a7853892200634086e7a781bb6be898c64b802d0bd"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 2,
+        "offset": 4097,
+        "length": 5,
+        "sha256": "2dc03831577f74bd31a5c57cb70c8b2baae92bfff36c5a539f03b0ea21fb3d86"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 1,
+        "offset": 4094,
+        "length": 3,
+        "sha256": "dd3784a9e811ff6e2a020334f84acf243ccf9ab5ed8d96d406358d86374045b4"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 1,
+        "offset": 4091,
+        "length": 3,
+        "sha256": "70b02f0a9f20a1a7c9ac86e7df65efe22eb17e03ef23cf8559198ea7bef09a9c"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 4088,
+        "length": 3,
+        "sha256": "7f73be376815d4998f214b7f32c58c7e736fd1af842d7c4fcd92456a7359ab33"
+      }
+    ]
+  },
+  {
+    "path": "Models/ChronographWatch/glTF-KTX-BasisU/khronos_rm.ktx2",
+    "sha256": "57aedd59644bc5703a4bb26f0e19e82847eb5269358178205e6a011c2f19a439",
+    "codec": "ETC1S",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 256,
+        "offset": 6793,
+        "length": 4761,
+        "sha256": "03d6ab87db9bb47841d84e5d80ddd8e70c5d041a788a02f1af0662009625f98e"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 128,
+        "offset": 4659,
+        "length": 2134,
+        "sha256": "9b34771a767a14e2ad8275413235d89cabd6e64ba7704b2850b70dc269d28161"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 64,
+        "offset": 3775,
+        "length": 884,
+        "sha256": "46b933f3101e5d6c7f09f6c3a2ac5e37b3cd62fc87850bafa0aee6fe3228a76d"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 32,
+        "offset": 3459,
+        "length": 316,
+        "sha256": "fd988f0ddcd7bb6ab796597c3d466e1e5c83b656cfa4d59d901ed39c02294b5b"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 16,
+        "offset": 3339,
+        "length": 120,
+        "sha256": "573a5e38885d977ee8dd68b7e8a1bbd23ad43df24bbd2e65009416f316ad4285"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 8,
+        "offset": 3302,
+        "length": 37,
+        "sha256": "a84066f9978ef698abba520011305452cff010e31cad2a1cf959c7ffa77bc0ff"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 4,
+        "offset": 3291,
+        "length": 11,
+        "sha256": "aa2ae0a0e5a22a4418256c2157e37103ccedefa93ac9c9e434774862ed39494c"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 2,
+        "offset": 3285,
+        "length": 6,
+        "sha256": "b07cd485366006c58396e0b9287abc71cd6b43b314452316e529eb2a81f91f4f"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 1,
+        "offset": 3282,
+        "length": 3,
+        "sha256": "42b5aa6d88865d724adb1b32887589275bccd5a4622d84c9162aadd206d95c2d"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 1,
+        "offset": 3279,
+        "length": 3,
+        "sha256": "85599ee33f912f8f210419e92e81d30134c499582d9e658b9dbdfeb42e5b98a0"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 3276,
+        "length": 3,
+        "sha256": "cad28c061e9520944157e0683feed982630fc209fd43e6ab9b9687a0343d110e"
+      }
+    ]
+  },
+  {
+    "path": "Models/AnisotropyBarnLamp/glTF-KTX-BasisU/AnisotropyBarnLamp_anisotropy.ktx2",
+    "sha256": "4f2ee6ad27b50eb1497c73369d42154234c23d06292d4163cb61c0e65a02c68a",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 332,
+        "length": 1017654,
+        "sha256": "c24defddb430b45136184661e07ca3a1c534d9ab91007decf437bf8058876a9a"
+      }
+    ]
+  },
+  {
+    "path": "Models/AnisotropyBarnLamp/glTF-KTX-BasisU/AnisotropyBarnLamp_basecolor.ktx2",
+    "sha256": "9887c98d487f2415f9221f37c14f185edfded7c9438e83ce75a753ae27a4ae53",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 332,
+        "length": 2126740,
+        "sha256": "5a0d82865484f3b0f70fb488ef7c005bbebb6094583bf54399f8483f80a9baff"
+      }
+    ]
+  },
+  {
+    "path": "Models/AnisotropyBarnLamp/glTF-KTX-BasisU/AnisotropyBarnLamp_normalbump.ktx2",
+    "sha256": "c04db9be21ca5f2d57c86854b9608c240e13b47e7d7329b696b62a79b262f839",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 332,
+        "length": 90882,
+        "sha256": "2aac94991ac11942a5657beb9051e5e18e3f40a229208f0449b7c710e9dbb3fd"
+      }
+    ]
+  },
+  {
+    "path": "Models/AnisotropyBarnLamp/glTF-KTX-BasisU/AnisotropyBarnLamp_occlusionroughnessmetal.ktx2",
+    "sha256": "73a1ba6dfa0fbf1b1edc158b119623acbff894d62ce5ac3edaa20bedfe812383",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 332,
+        "length": 1572563,
+        "sha256": "bc0345fdade94519c96d4bdbb9213fb1041e006d71c946c43ad951a12044ed58"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Dot_N.ktx2",
+    "sha256": "4a10cfb6134015d6897264fa7e52bc08acb41cd77b64f65726cb6716616b679e",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 128,
+        "height": 128,
+        "offset": 2610,
+        "length": 4401,
+        "sha256": "729ae8ec0bd36c8ed96ed528e8c3119ce2dca60b9d9c8f80e72a45f564292164"
+      },
+      {
+        "index": 1,
+        "width": 64,
+        "height": 64,
+        "offset": 1248,
+        "length": 1362,
+        "sha256": "13b75fa97333e47335403c595fe56588d24a34bd54c57814829d6bc4b69e2797"
+      },
+      {
+        "index": 2,
+        "width": 32,
+        "height": 32,
+        "offset": 709,
+        "length": 539,
+        "sha256": "15a43f3e70159ac3e8ef94ce0cc3da80053aea1e55dcfc51c982a31a63ea99bc"
+      },
+      {
+        "index": 3,
+        "width": 16,
+        "height": 16,
+        "offset": 500,
+        "length": 209,
+        "sha256": "19d6fac04e26bb208bffaf204e3215ffa80733d801f3aad4947b60ee2dd78625"
+      },
+      {
+        "index": 4,
+        "width": 8,
+        "height": 8,
+        "offset": 451,
+        "length": 49,
+        "sha256": "8bc083e422f16cded56fede4392be31dcb66b517d6e71db3db994ba1bac9801f"
+      },
+      {
+        "index": 5,
+        "width": 4,
+        "height": 4,
+        "offset": 426,
+        "length": 25,
+        "sha256": "f873322fef7802711631bd1a479ab4f4f7a57a04e66df5d9dc9a929a76da67ca"
+      },
+      {
+        "index": 6,
+        "width": 2,
+        "height": 2,
+        "offset": 401,
+        "length": 25,
+        "sha256": "d7c4eec10af1783fb43ac18c65ef4737ceb75ead47805bfbeed64928903feec7"
+      },
+      {
+        "index": 7,
+        "width": 1,
+        "height": 1,
+        "offset": 376,
+        "length": 25,
+        "sha256": "fb539aa884d71c8a2a6a0745fcb39bb9b042c809fdd22fdb112585bcff4167da"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Hex_N.ktx2",
+    "sha256": "5b1949805e65f218f4bddd0bcce889f45d195db4f8d33eb77244524d134b9ec1",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 64,
+        "height": 32,
+        "offset": 1096,
+        "length": 1762,
+        "sha256": "cc5dc8b2cf77d023e49480e39154cd5d86575e4e5926a10bf7b778f790e67885"
+      },
+      {
+        "index": 1,
+        "width": 32,
+        "height": 16,
+        "offset": 605,
+        "length": 491,
+        "sha256": "51284200ac26457c6e0b3a715969cf44c320467267e719bd63df6d474d4a8439"
+      },
+      {
+        "index": 2,
+        "width": 16,
+        "height": 8,
+        "offset": 468,
+        "length": 137,
+        "sha256": "5090e6b4ca32233b24b71e111602fd6946a71603fdcdd09792f402947f192258"
+      },
+      {
+        "index": 3,
+        "width": 8,
+        "height": 4,
+        "offset": 427,
+        "length": 41,
+        "sha256": "6e95c3da16f08c431006120f14a16e4d167e24d1a0e9539dc5fe36a1a5e019fc"
+      },
+      {
+        "index": 4,
+        "width": 4,
+        "height": 2,
+        "offset": 402,
+        "length": 25,
+        "sha256": "9b2e13de3c221508e5cd644e6591f5c202af1510cd59bee61975fad341ebdafe"
+      },
+      {
+        "index": 5,
+        "width": 2,
+        "height": 1,
+        "offset": 377,
+        "length": 25,
+        "sha256": "e19aac627e6e084f094d21dfbe707ee7ddc3975f58e332f7228931fb8e42560e"
+      },
+      {
+        "index": 6,
+        "width": 1,
+        "height": 1,
+        "offset": 352,
+        "length": 25,
+        "sha256": "6dd0ba6efddd1b476ce491afeaf4683fb087bda6f026b8c4c20882736f120d52"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Mechanical_N.ktx2",
+    "sha256": "341db23ec51698720db958677c27def788e8a7e297c7eb05d9f9677b3fbfd693",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 512,
+        "offset": 66953,
+        "length": 159392,
+        "sha256": "f6fc6991f4930afff8c7be2d8141036197b2896102b673a4564d4a46968c4984"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 256,
+        "offset": 19913,
+        "length": 47040,
+        "sha256": "5b302edc78f06c72ede130c2901d1824b2a471198fd1b8a4b1ac9b63bddf6410"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 128,
+        "offset": 5819,
+        "length": 14094,
+        "sha256": "1235358ca8f77b76c965c460724f17d1234acf831e84c8f34f1bc1d9e6500dbb"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 64,
+        "offset": 1872,
+        "length": 3947,
+        "sha256": "53314491d87e35f52760d4c9bea2001571236d5adcfdddf17b0f35dd9aa8ec36"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 32,
+        "offset": 838,
+        "length": 1034,
+        "sha256": "9a70fb6c7bcb37133ab9e4e0d9a6366ddf6609155e62589b2c5a167965354d18"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 16,
+        "offset": 572,
+        "length": 266,
+        "sha256": "f62b3f91c8ae82ebc3aabd7b4ad8efaff11d31c43ad6d0a51ee0a1127e361e38"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 8,
+        "offset": 499,
+        "length": 73,
+        "sha256": "e08af28174ed23ecb4fac0c85783e5a68885dbca7f9cc4fe45ffc756da5a4f62"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 4,
+        "offset": 474,
+        "length": 25,
+        "sha256": "80b98779d24825c27ea21271f8182d66593b432277a0ac8a219f528ea011cdc4"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 2,
+        "offset": 449,
+        "length": 25,
+        "sha256": "c1d51f1d1b1ddf5aa9efa2fceb1e531e1c1c44b5cf6ca0099ccb2a8d48b319f4"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 424,
+        "length": 25,
+        "sha256": "ea502960c3fc3c167014217a5b06413496a385905092913fca3a40f1c2fd1432"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Mechanical_ORM.ktx2",
+    "sha256": "e38d981fe93ea6d0d95137a968b141e3919938addf4f1236b1fd6fe0e8b006d6",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 512,
+        "offset": 50863,
+        "length": 102889,
+        "sha256": "27223e38015bc3d799ff75f8a990c2ad09902809dafc11165937b59879631e46"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 256,
+        "offset": 16391,
+        "length": 34472,
+        "sha256": "73adc6cd1806e7f4415a53e7eba15f640c19f51d5455062b4c1c159da10ad6cd"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 128,
+        "offset": 5036,
+        "length": 11355,
+        "sha256": "c09ebde7d0b93f8763c82f5606fa34fced15de45e28cae817729050784edbd15"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 64,
+        "offset": 1697,
+        "length": 3339,
+        "sha256": "32ac607174a5296109e45a4b0646adb220b455800880c2a7bc0f7d155d930105"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 32,
+        "offset": 801,
+        "length": 896,
+        "sha256": "cdeaaff3420d16b455a641d26a3cd58903f2f03f58776f81c052b268bc028e4c"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 16,
+        "offset": 562,
+        "length": 239,
+        "sha256": "564053fd31954a13176009c55fd4782133d81a841c568270947a0d1aa47d6269"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 8,
+        "offset": 499,
+        "length": 63,
+        "sha256": "7ffef8381b3737978ef42c3d7db9829e8bbeb4a4486f418d6d90fe06a49b77fc"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 4,
+        "offset": 474,
+        "length": 25,
+        "sha256": "3218fa4035344417a981839928c685e865870086f4487c7e11b90c5ad931592d"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 2,
+        "offset": 449,
+        "length": 25,
+        "sha256": "de3ada9f88ed8ec3f413154a410c76c3bcfd55ff5fc4cca899f9e3d953d68371"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 424,
+        "length": 25,
+        "sha256": "a09d40c706881fe4aabb0ceeea6fc0b3980af004009a7fd007c106d332ef1ee8"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Powdercoat_N.ktx2",
+    "sha256": "518dce1ade4f1d354ffd8d804bb01a899054af909eb70fe6655372e4414d4753",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 128,
+        "height": 128,
+        "offset": 5815,
+        "length": 15883,
+        "sha256": "3aadc975825691208d42ed03517cc1f1d809d43344f9251f290713d1cd1c4f54"
+      },
+      {
+        "index": 1,
+        "width": 64,
+        "height": 64,
+        "offset": 1824,
+        "length": 3991,
+        "sha256": "b5fe8b7f459ff2263c041d4c2002202571d4aa1d0fe5c936e36c2b5a66c6445b"
+      },
+      {
+        "index": 2,
+        "width": 32,
+        "height": 32,
+        "offset": 790,
+        "length": 1034,
+        "sha256": "65d46c80c39c219467fec8ed6f294f8b306b9323a276a98840aa521f07779bc1"
+      },
+      {
+        "index": 3,
+        "width": 16,
+        "height": 16,
+        "offset": 524,
+        "length": 266,
+        "sha256": "43165501b65ff1b9e87798ab8386055a3af1f320065889ba2f6a86a1a964e3f4"
+      },
+      {
+        "index": 4,
+        "width": 8,
+        "height": 8,
+        "offset": 451,
+        "length": 73,
+        "sha256": "1156c881ab193339840c47d27a69e546dda7f99002bfc9e6d10c3f85bf85cd55"
+      },
+      {
+        "index": 5,
+        "width": 4,
+        "height": 4,
+        "offset": 426,
+        "length": 25,
+        "sha256": "5f228e272b335d0136e5a6a6ec93eb119eafb557660ce486f6cf165a5abb820f"
+      },
+      {
+        "index": 6,
+        "width": 2,
+        "height": 2,
+        "offset": 401,
+        "length": 25,
+        "sha256": "3f69565797b69e7e4835874826e01422425f753a5928c4fa56808a857aa2560f"
+      },
+      {
+        "index": 7,
+        "width": 1,
+        "height": 1,
+        "offset": 376,
+        "length": 25,
+        "sha256": "7a0b43a79e9d6eb7142681482c683f70195c4aa00bb851eb9986c1443563798c"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Rib_N.ktx2",
+    "sha256": "7bbd1d7776a087b48d3f7d50395d24840fd00dc5ab2622f8dce5685995df94d3",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 32,
+        "height": 32,
+        "offset": 519,
+        "length": 103,
+        "sha256": "069f668759fb1b5d9940ddf28ed7ebecc6cf9119ff4f502d5f6966ba35a01423"
+      },
+      {
+        "index": 1,
+        "width": 16,
+        "height": 16,
+        "offset": 453,
+        "length": 66,
+        "sha256": "e91faa8440aab5fe23857f154638655a82a3abf8e16a41471ee8222f424e8b0b"
+      },
+      {
+        "index": 2,
+        "width": 8,
+        "height": 8,
+        "offset": 403,
+        "length": 50,
+        "sha256": "b4d0ecc457def9ccd8ca7e6a0df82decc0d2ad5a6c234dcc01f4e028b41d960d"
+      },
+      {
+        "index": 3,
+        "width": 4,
+        "height": 4,
+        "offset": 378,
+        "length": 25,
+        "sha256": "87395abaec21bada8104303130b37e0f2acb5117a0e70168722b26185ad33f61"
+      },
+      {
+        "index": 4,
+        "width": 2,
+        "height": 2,
+        "offset": 353,
+        "length": 25,
+        "sha256": "41f6ba8ca6db03707a2341b6c8e257aaaca4d231a0d52e6ee93653d75e4b3762"
+      },
+      {
+        "index": 5,
+        "width": 1,
+        "height": 1,
+        "offset": 328,
+        "length": 25,
+        "sha256": "470e4e009d0c551c822202fc9257725d5e51e9eb5f9bb75ec35c546447c68266"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Tireside_N.ktx2",
+    "sha256": "a0379569aef88f88e7b43faf17c93469affbd4bfdd9c923e30136e40b4b451c1",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 95690,
+        "length": 221210,
+        "sha256": "1102d11c1ad5f5d018dd3311b2761e470ef5ee5e0d63fdd367f6d62637c17f27"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 30606,
+        "length": 65084,
+        "sha256": "81b0346d535b2172808f695b542c3610d5562478271cdcf5fb01de7dac26e7e3"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 10084,
+        "length": 20522,
+        "sha256": "cf15da1e235e1232a4a35a3d4f2c39c954431bc77aeff61e62b7dd6eb097355b"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 3610,
+        "length": 6474,
+        "sha256": "6f922bee444f7050d30dc04488f09f08e7a8c0e6c502dcbd4c9d04c8a269d584"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 1483,
+        "length": 2127,
+        "sha256": "3d93f4fd3661eb7ffdc6967ba4b0c2754ad764af90818c62fcc284d8d4f12661"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 773,
+        "length": 710,
+        "sha256": "13396410c077beda17df888f51d21173cfffcbbb5473de67a8470e83731d2068"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 568,
+        "length": 205,
+        "sha256": "d95a211c86d132ee09e5058c15139ddd55c83e528fd464e295b86cd32031cbb8"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 523,
+        "length": 45,
+        "sha256": "5a4309294206f8173ba1bec0de57995c0735d29385e7ef36f35025efb5172e77"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 498,
+        "length": 25,
+        "sha256": "16673c51241880bc281c112e1ae44fe6218d45dd6148b5adae60fcd7928f5415"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 473,
+        "length": 25,
+        "sha256": "1a6bdf08b597d9bcb8eb5a2435b55914889e342bdc7591e765592bd9ec4811c0"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 448,
+        "length": 25,
+        "sha256": "7d3637f853b2bd5a74fcb24776369cb407f4588675dcc5a32165bf6994a32c9b"
+      }
+    ]
+  },
+  {
+    "path": "Models/CarConcept/glTF-KTX-BasisU-Draco/Tiretread_N.ktx2",
+    "sha256": "4abedc34a3ecde5d14e232d2b3c8a59c42d55bab60ae854aaf11230dbc981f69",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 128,
+        "offset": 18186,
+        "length": 35702,
+        "sha256": "303ab8cb8a2fce986c144a51360b860bb2d5088028dda0ac827bcd7c5ba85e72"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 64,
+        "offset": 5803,
+        "length": 12383,
+        "sha256": "3d22fc0427eef006384136d2da2210b00eb36ed35f8b4a77a0dac9da5d356490"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 32,
+        "offset": 1913,
+        "length": 3890,
+        "sha256": "108be1a06481423b721bcc95c327661ed475a58c28f227137d607ff2469f1da1"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 16,
+        "offset": 879,
+        "length": 1034,
+        "sha256": "b3ee4296c9a81e3c55b9808b8002f4a63c5e1d6ad476ee61ca0b6f215841958a"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 8,
+        "offset": 613,
+        "length": 266,
+        "sha256": "c670b0b1e59bfc9bb8c72dd6dd705f4d722644c99799afab9ecd622c5263c99f"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 4,
+        "offset": 540,
+        "length": 73,
+        "sha256": "d1536d599aae28ef1de32d9c037efee0f226a38de7aa17edcdc254d6f1f195e9"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 2,
+        "offset": 499,
+        "length": 41,
+        "sha256": "6097393c2c81775057ff2b2e1755e338fe5c07728ff833d10db0b8eb34630fea"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 1,
+        "offset": 474,
+        "length": 25,
+        "sha256": "ca8080b9dcc9fa5afb35851f26724c74ac453afddde433a3153d3cb9f140b1c2"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 1,
+        "offset": 449,
+        "length": 25,
+        "sha256": "173569f52582719903754461b7a9631560f381ce1ce599c7436212147eb5b69d"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 424,
+        "length": 25,
+        "sha256": "6d4b684594f3c48f011987e2d8698eb53763f43fb907e6e80eccd1e25ae4d00b"
+      }
+    ]
+  },
+  {
+    "path": "Models/ChronographWatch/glTF-KTX-BasisU/carbonfiber_normal.ktx2",
+    "sha256": "d9a8c9c8fc23d9518273f2d42ea9169e510593137612c0c197f8cd1ba8a1f2b3",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 256,
+        "height": 256,
+        "offset": 18251,
+        "length": 56460,
+        "sha256": "f3453e3906a6053eef1c09973129de5386de2bb15b787babedb83ae347f15538"
+      },
+      {
+        "index": 1,
+        "width": 128,
+        "height": 128,
+        "offset": 4126,
+        "length": 14125,
+        "sha256": "1fce3b51161d47f1df260ae4cd93e3caa5b60355be542a74f9d39fe61bcbb7d6"
+      },
+      {
+        "index": 2,
+        "width": 64,
+        "height": 64,
+        "offset": 1379,
+        "length": 2747,
+        "sha256": "7c9a3f31bcbc8c61d36077644bfa5ed4fd7f7efbc8ccf0eda63d74cda9c610b1"
+      },
+      {
+        "index": 3,
+        "width": 32,
+        "height": 32,
+        "offset": 695,
+        "length": 684,
+        "sha256": "f7d56af05e1a025a5b23773bcd66214494b0a00a513f87688ca6afa8c68e157a"
+      },
+      {
+        "index": 4,
+        "width": 16,
+        "height": 16,
+        "offset": 543,
+        "length": 152,
+        "sha256": "8c36b63eb8f29f9a311621c3d836e4b4a8d038fc0ce844c04195be34e510b093"
+      },
+      {
+        "index": 5,
+        "width": 8,
+        "height": 8,
+        "offset": 475,
+        "length": 68,
+        "sha256": "7ef18de7536aa55708fd4c663e4efa721fdbc8f747ee31d7db64e2fd5e477d77"
+      },
+      {
+        "index": 6,
+        "width": 4,
+        "height": 4,
+        "offset": 450,
+        "length": 25,
+        "sha256": "2560e5300073980d064d0ecbad37ef76b431a989c644ee8454e2b9aa1cf38659"
+      },
+      {
+        "index": 7,
+        "width": 2,
+        "height": 2,
+        "offset": 425,
+        "length": 25,
+        "sha256": "787bd4145cc4e8359750ff189efed6690bc23cecbb4a949fad82a05d291db707"
+      },
+      {
+        "index": 8,
+        "width": 1,
+        "height": 1,
+        "offset": 400,
+        "length": 25,
+        "sha256": "c0e8ed0b10125a16b46b53ac13f2b579e363f493f7c82c768fef470d060ec53c"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_GlassPlasticMat_Normal.ktx2",
+    "sha256": "0bde000da96cd191c9ac33398898994bb169d2b036e39f29dd1f610d1dd87b7c",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 891089,
+        "length": 1867370,
+        "sha256": "a225214398413ba7476ea308f68180b8976499ecdfedf44a68615d36867a7571"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 253458,
+        "length": 637631,
+        "sha256": "a7372bf9ced7b1612f825ead38d9ac4a8f8ea87fde34a4bb7040ec59654463f2"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 70082,
+        "length": 183376,
+        "sha256": "483a939e6af5f473c0540efc1378269718758c352da09719c01264ff56ea44b3"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 19507,
+        "length": 50575,
+        "sha256": "04c6baeb89d2ff81a9cc3ed98570e0cf324848083a16359282325b7eba8d700a"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 5680,
+        "length": 13827,
+        "sha256": "c988c0e7c61fbf7dad62b29905b068c00621534c7785ce35a4e74fe0dc5d16a6"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 1948,
+        "length": 3732,
+        "sha256": "2b5f5f97473f0fb423d59b44017af2ce63b975df101abeb82c26061ba4b5805d"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 938,
+        "length": 1010,
+        "sha256": "7dc9e62d928247d07190d20dc41a3ccc662d02a9113428a74a7798dd63c3fb6c"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 672,
+        "length": 266,
+        "sha256": "8ae38631581e9432f3a508ed6b42b52e31b9a3b6a1a9b0ac20b54df833b5d332"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 599,
+        "length": 73,
+        "sha256": "88e2705ebf3c6b0e8ad8405a9907b31f078f0f5f0ffaa8acad9f9b2609b5a197"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 574,
+        "length": 25,
+        "sha256": "a0a3c3f395ea9ed1547272ea5ff4695aaef61acbbb91fb061e9e0b5e27d51ae1"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 549,
+        "length": 25,
+        "sha256": "1bb23aef6512e26911c17af4d193a76401eaa6735d24d269cf3c7a05d6a9162d"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 524,
+        "length": 25,
+        "sha256": "7cbea0e7ea8920557eb985040949256e2f46a3d0978a3e239fdb8daf714327de"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_GlassPlasticMat_OcclusionRoughMetal.ktx2",
+    "sha256": "78bc3c654262ae22975274a8d8a6758112ef1e4a1c3ebd6675e18948e9967e4f",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 1086241,
+        "length": 2736222,
+        "sha256": "45194debae96377213ae5a3eb67fe323013cc44dacacf1ed33a86b895f40f8d6"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 291277,
+        "length": 794964,
+        "sha256": "e383d0e5110bdd37c0f9c5c95d27fe04e8c6f434d9c30563057bc9108b1a2227"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 77402,
+        "length": 213875,
+        "sha256": "5bae095dfbdc16328a2a54341de7e2a606f5b318c8362a3d436fe7c468e4c2fc"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 20638,
+        "length": 56764,
+        "sha256": "8fe37dbd4796bb12d30693ddf1307dfe719232753b172ad1320eecaaa8563e27"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 5802,
+        "length": 14836,
+        "sha256": "43bc94d7829b08cf1e9bfed2c14ac5589646e962af7254587be73e18a04b6f29"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 1955,
+        "length": 3847,
+        "sha256": "3c32e9ee933991973802cf0bc9a40424c4779c234d42bbab0cc843abbca8cfc4"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 938,
+        "length": 1017,
+        "sha256": "9bc39d99a5fc08e3735a21f56732cc1d8f23606dffb960f0858744089e1c0b80"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 672,
+        "length": 266,
+        "sha256": "097afcc9a000680bcb5ce72b815af766564216a717366e9d02e5a3e5df137ade"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 599,
+        "length": 73,
+        "sha256": "1c1955a8fa55deda09eea9d30e9df828648697cb35ff7fed100a50a086c22051"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 574,
+        "length": 25,
+        "sha256": "288727af3400eb5e2ea11fbf81138d0c5cd29eb02fbd1c13c0172dc6cf2a9a33"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 549,
+        "length": 25,
+        "sha256": "35036ece1b83bab0298ff7e06df24bc9a0e3a2e9d093f66e9a8621ad4d572d15"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 524,
+        "length": 25,
+        "sha256": "7a7b9414445d29a38b84c79813f246afccfca2f9bdd3e5b7760d585b69a32ddd"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_LeatherPartsMat_Normal.ktx2",
+    "sha256": "b8001bbc10520089675aa621cef422b37dce95f3bb905e8514ad8f5141b70c47",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 1054689,
+        "length": 2760252,
+        "sha256": "c0ea50ce2541dae3f5cbb34f3bc75269275fc4677d9b7201a49deb0430d42501"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 279732,
+        "length": 774957,
+        "sha256": "90e224f01ca24485fa1b94d1966352e602f2a76b2b50cd69a0c231b99ae8646d"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 74540,
+        "length": 205192,
+        "sha256": "950c8571108c49fa1d4f70d7b8db202304aa68e8eca0afb7df470f09141ec355"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 20015,
+        "length": 54525,
+        "sha256": "622e6c6106e6ed98ad2f357334c75d79cdd386fffa29465deb0c58b13010497c"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 5581,
+        "length": 14434,
+        "sha256": "e2f558e880fbf3ea36f37d6259ade9dd7e8a8ded21223230ebcc697809a851b3"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 1886,
+        "length": 3695,
+        "sha256": "16b335106862a396144849cc7d76d8171d51cca5d47c2dce683718c9681ead82"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 924,
+        "length": 962,
+        "sha256": "9540718922ea856bf4b524827f2421abee8b84800033d09d7b16aed8d36967ab"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 672,
+        "length": 252,
+        "sha256": "95e43bb1d3557256769961f25101efe65f6e35a219cc684c1bb47ad77fa86372"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 599,
+        "length": 73,
+        "sha256": "19bdcf1298bbac170b4301a2ffb54d73f00506a7fc81e81e1b7ec91800659d07"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 574,
+        "length": 25,
+        "sha256": "6ddb9f6ab520e907af4c4a55429089914f756cc7302dca492e3cb25e4ef3e1a7"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 549,
+        "length": 25,
+        "sha256": "ab5c8d2e37c1818ecdb010edfef904c47020b2eac3dfebaa6ca39ca371c7363e"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 524,
+        "length": 25,
+        "sha256": "cb350cf1d2a6c0e27d69888a4258a055b547f023d7bdad7ce60390a66f49e6ec"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_LeatherPartsMat_OcclusionRoughMetal.ktx2",
+    "sha256": "afc8dde5b4fc044035b3ea263cae731d54cc53b4af229f790434edfab3d7b043",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 1141230,
+        "length": 3016632,
+        "sha256": "3c52a4e50eb93dcdd436f1972b49cdbdbae2baaf15887908f4849b6986a8a81c"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 298786,
+        "length": 842444,
+        "sha256": "020d4e18d55760af66964b743244f413b766dbf1742d3f6eab596711156abf74"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 77874,
+        "length": 220912,
+        "sha256": "a6cf2856518c9f50bff60f1e3a0cb4411bfdd894c0efe8ee100c61d00b5529a6"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 20541,
+        "length": 57333,
+        "sha256": "d78f42fd63d8657b2375bd44ab90a7da28c164557f5ec631b4463b977ab1dbdc"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 5807,
+        "length": 14734,
+        "sha256": "e23a4653fc1373cc77f595e35a5620116bf7b31c2fb32ea1f8cca6f36ad6e8ef"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 1962,
+        "length": 3845,
+        "sha256": "5c5bee18a03123d3fb136142654aeec86d5a0894bf5db7272bcc34d72ecdc9fd"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 938,
+        "length": 1024,
+        "sha256": "2896fcd05efff5d82259221e8cf5e9b26423c5aee3176d8c284e3bee05eac72e"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 672,
+        "length": 266,
+        "sha256": "7f68db65d7d7adc414f2a3c40b13f9df7d9a95854cda187c9a097650c6060f38"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 599,
+        "length": 73,
+        "sha256": "0c3f95e41a9f3609484a0e09d6c3f6593d47973d799963f76da89200540a863c"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 574,
+        "length": 25,
+        "sha256": "352ebe212a6cae99b44ede98e2c6638783ad29455d783cdd0f32bb2f16886f16"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 549,
+        "length": 25,
+        "sha256": "28435355c57bd4da440b3db993afb9bc8cea93283bf68ca63fb9a145d927bf5a"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 524,
+        "length": 25,
+        "sha256": "474c69ea813084b7211d78668982374114832a6ededf0d1e7ce2409ab23f6f62"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_LensesMat_Normal.ktx2",
+    "sha256": "b240ec01ac1507a1310d765a277055d731ba9cd432cc905715cfba026f6e7fb8",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 1320,
+        "length": 365,
+        "sha256": "04bf3751b53ca9bd427ae863c5acf4ba65e012d24c48c77d6c80a9b933712744"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 970,
+        "length": 350,
+        "sha256": "b767790edd801b2403a5938d7e11b873429b6f6da9713a7e852944a0220e8504"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 769,
+        "length": 201,
+        "sha256": "099e1e5ac55193529a95bfc7082bc559a839a296725b9a09d33489f4de5dd9a2"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 696,
+        "length": 73,
+        "sha256": "535f73dc4948ae1a3454df447126255df3e9307562be9ad8cc759b29dbf0ea68"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 662,
+        "length": 34,
+        "sha256": "db5ef51ba3383e1181a3da11429c93f1acaf8c0e7cd8eaed84e3f9ef1447727d"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 629,
+        "length": 33,
+        "sha256": "7e608e653190b59799ad384d43f0f20c46f3cb50d29460a36064f227f9dccabe"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 601,
+        "length": 28,
+        "sha256": "de7cfc37c46a66129f085969d72645da87b12cd8db08653237a58da7dbf3fe98"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 575,
+        "length": 26,
+        "sha256": "0d2a9cd3770c2052dc581aee74e1ad0dd9899b1be63fb83024bb6541f4e87bbf"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 550,
+        "length": 25,
+        "sha256": "33869922b91375cf2b77363e8858a3aee06bae988641ad07f99e817b272d2c35"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 525,
+        "length": 25,
+        "sha256": "fdbd6ef5f12baf4464f5e024276b6aa1cf4082aa83c091babd3b96f5a86c724d"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 500,
+        "length": 25,
+        "sha256": "dde5bcff31e3b2e6085239af1da9827447d0705e8500092ab6bdf699d819c231"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_LensesMat_OcclusionRoughMetal.ktx2",
+    "sha256": "7ddf10e67bdf7283fa9cd9bc48871566073d680d4c931742a0805c6735c204c6",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 225607,
+        "length": 478290,
+        "sha256": "09664388badda7e16ebe07771717fda8c75225c5d5efa29bb662bcb4163df4dd"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 67417,
+        "length": 158190,
+        "sha256": "4253891dceea1afe727b04a889a07790571477a3aba9534d2dd4fe3c9da7806e"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 19425,
+        "length": 47992,
+        "sha256": "75f9f6b18eca8f17ad289a03a24abd5f1702c68a8c0c7a6ad4c03b615dacfd1e"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 5671,
+        "length": 13754,
+        "sha256": "ea6a4aae62aacb5238f5ecabbbe47938bb32f5e3ef853462a1b8d94d2b6ed294"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 1913,
+        "length": 3758,
+        "sha256": "34194f144179820d460bd3cc9417743fa86ce3e3f81a0906432a7023004605ed"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 914,
+        "length": 999,
+        "sha256": "2c66fe51a4b9cc745f789d6d9d3bf6b8f6357486e5f3399c4d2a48faa2aee438"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 648,
+        "length": 266,
+        "sha256": "4ec6cf48312114362ebe4ddb5bf886e5b656fd15d7773355dbaf447c6a3532d2"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 575,
+        "length": 73,
+        "sha256": "9aac7351e40d2cb1a418b090df031c9bb3833c386a429e09d247da0ab75f6cec"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 550,
+        "length": 25,
+        "sha256": "d33da432cbf3e63923dbdbdf31f1c9663d09c7dbd8aa03b509c93fb7d776e041"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 525,
+        "length": 25,
+        "sha256": "34fc7fe082d8f68fad141f863a83c40a2f564b6a506f529ddac788e1246ac694"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 500,
+        "length": 25,
+        "sha256": "5461087b83fa0819dd80ff14a194d39de1de0cd71611d4c02a5d71c182bd7a96"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_MetalPartsMat_Normal.ktx2",
+    "sha256": "0bcbb79128829cc24918f0a490bdbb04bddc1b5e377461ae4116c4b1af23cdc0",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 1047664,
+        "length": 2508129,
+        "sha256": "c584b454e817c6599ae4c0f627cb0db8eb695398a21608778c7bda679eb12520"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 289088,
+        "length": 758576,
+        "sha256": "0b9f70499f4b0fd210af3554ca12b69a9fa353c2799ee84561145a6baa6a1ef6"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 77480,
+        "length": 211608,
+        "sha256": "fff00f2376d4ccdc0c2e47fa489fbc0ee7f25e472302a63e3d2be155528ca3db"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 20678,
+        "length": 56802,
+        "sha256": "984de8abf6571cb65e8dd6608f901edafb977ed814a94704e677a49261149c47"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 5838,
+        "length": 14840,
+        "sha256": "b9c0218bd9fdfafa6bd5494ef586d83bd5503ed2142e5ab8affbbee297e2da2a"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 1962,
+        "length": 3876,
+        "sha256": "254a8cc71641f929489163b803070fd1094cbc19e3b7a4b5e6ad366ef60a7bc4"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 938,
+        "length": 1024,
+        "sha256": "d60c1854b016477acb09f4b1bd67bae8565b89adde72fcbfc7d24fd9529c9d02"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 672,
+        "length": 266,
+        "sha256": "64d127c09b55eeaa24f29fcfbeef0407f26723467cd9019ba61be2f577e7ef53"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 599,
+        "length": 73,
+        "sha256": "4d341788ab2ea05f251e3d56ec8b730991a85d0b966ab887387e8ab90d8cbab8"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 574,
+        "length": 25,
+        "sha256": "d54e3c85feff6fb5dd04745a4c2beca2c4095c8ab5522d29de92d2505bb83690"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 549,
+        "length": 25,
+        "sha256": "d27754a414e96a8756dd9e62d30d267a1dc16affb563385c7210e76dd7a0c09b"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 524,
+        "length": 25,
+        "sha256": "e77dae905cb9a17943c28871398125d2fc970259d9da6c12bf249362f07b524b"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_MetalPartsMat_OcclusionRoughMetal.ktx2",
+    "sha256": "929107fa88ec2d5dda4cca2fda795b8aca782a6c4b19754671748423b466c617",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 1050710,
+        "length": 2059698,
+        "sha256": "9e26a28460e0cbed338783d1864b8c43d1314aa5a3da4d8379bce53db79fd150"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 292289,
+        "length": 758421,
+        "sha256": "4081ec10d9ee98bb887eb85e80e00c5ffff911ed494c222b68ebf74c121e017d"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 78020,
+        "length": 214269,
+        "sha256": "f0ec0f6ce5508c35a11cf6d595fe1b5e08d6e32c195ad070d8a2255d6d549a53"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 20884,
+        "length": 57136,
+        "sha256": "3acb84fda5e8cb497cbbaab3bba16e56a72a8ca183d926ea996d72b5a7549dbf"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 5919,
+        "length": 14965,
+        "sha256": "97cd17fc7c2cba254563d14da6557cb97411261349d911f9454e9cee41ad3e2f"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 1972,
+        "length": 3947,
+        "sha256": "fc9806ea5d6ed2ad74a0d480940510726dff5b3f4f16882fbd316b463229167a"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 938,
+        "length": 1034,
+        "sha256": "741d01cf0245f20253e78ced3621b82336c3e29bcc329c10ee6ec4b64a55f69b"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 672,
+        "length": 266,
+        "sha256": "67b8fd1f3cddec9ec8d457eb35809fcfa35cc88f1f35f398c40b755610956ce2"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 599,
+        "length": 73,
+        "sha256": "9a6d9a9cf1518a0ebe123afeba7508aefe1449dc2dea2d828e91a12780a4e232"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 574,
+        "length": 25,
+        "sha256": "46441b7a91d4fdaf22f3a4b58427df75a4e13849f3186d5598af3ce5d325c8b3"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 549,
+        "length": 25,
+        "sha256": "2f9e4d2b9f5950de4bddb701f593bb31ceb68d4fe4092954edbd7ab5942d9b6f"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 524,
+        "length": 25,
+        "sha256": "6225150257523a220ea395a3ea47f7e90689ad9cf505ee279d75679c7cd8cd1e"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_RubberWoodMat_Normal.ktx2",
+    "sha256": "a8ddc6f2ef0df6f01fd4d29ae52b3d9f371bb4115437a3238c76558ca6b02465",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 978667,
+        "length": 2491068,
+        "sha256": "3b22038e654a03fd8784d6716f6f56ab509d3c5d649b62173e3c41ca1a7e9cd5"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 260215,
+        "length": 718452,
+        "sha256": "f670ba2d23d766c1441ac65e2fd2dbdca6865a2291bec43c39ae4b5c2ac40205"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 69576,
+        "length": 190639,
+        "sha256": "8e7c3a4a8affc59e0817607ce47e55b1226c3a3398c0cb8af4a6ae135938c4e9"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 18973,
+        "length": 50603,
+        "sha256": "b852cbff0c03eb2d5e23944445082989bf09e76efa9b563568a079d092fefcc2"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 5582,
+        "length": 13391,
+        "sha256": "4987e578a359910a2863b340ca37cc240228d19cced09120834be001d9958163"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 1933,
+        "length": 3649,
+        "sha256": "4a9ad193f13d70586b704e65e606934244f81685edd7fbcd222dc46f93daf27d"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 938,
+        "length": 995,
+        "sha256": "1a195e02cbea564916c6b3f210f227f6325e5ebc22b718c3047e63ed9a419f48"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 672,
+        "length": 266,
+        "sha256": "1a1d5abbfa3c8682a6345c630ab8e06fc6a0f5a1cd62ae333b07e0f15d8961b0"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 599,
+        "length": 73,
+        "sha256": "62d19c3413002207a32430ff6cb05d4604375100f119def71b165876373c50d8"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 574,
+        "length": 25,
+        "sha256": "e3e4a0c4937478735dc352cd9d38d63ee490d9d923235a78956727b312ff50d5"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 549,
+        "length": 25,
+        "sha256": "cd8ac03a4e5897dc25915888677591719537e9d0895d3b70e46c040e3599e963"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 524,
+        "length": 25,
+        "sha256": "3bf34b3ef8144c7d2625430c680709b825285e7b3e9ff02044566059124bbf8d"
+      }
+    ]
+  },
+  {
+    "path": "Models/FlightHelmet/glTF-KTX-BasisU/FlightHelmet_Materials_RubberWoodMat_OcclusionRoughMetal.ktx2",
+    "sha256": "8d64c98f1caf8c9e2c09a63e0a87fe73373590ce4a2ca2898081d73477d2d063",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 2048,
+        "offset": 1055397,
+        "length": 2452166,
+        "sha256": "2d55939729c368afe16b34ac7faf8183236b2efb9976de55f246b5472eafbf18"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 1024,
+        "offset": 288560,
+        "length": 766837,
+        "sha256": "9d7164ee2c515cf1c4e743b81b3ae6e852fbb507249f1f9e0e56c07dfddd38f0"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 512,
+        "offset": 76815,
+        "length": 211745,
+        "sha256": "9a68b08655450c4b7a89eb8457127a09286de29307bd090be17fcd538d45feb6"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 256,
+        "offset": 20399,
+        "length": 56416,
+        "sha256": "6ef246cb2dd4d9b63244700f271895e421d34bbb90a920855fc990a36c975b18"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 128,
+        "offset": 5775,
+        "length": 14624,
+        "sha256": "9d1d02fd92ab52a8d73042efca5d34e01a9bbe5297f68da9b545e3835a98730b"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 64,
+        "offset": 1946,
+        "length": 3829,
+        "sha256": "c9ef545172103da4b0ce3c7d98f9bda5351819459b38dd2eb8449a6c8b8b6a6d"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 32,
+        "offset": 938,
+        "length": 1008,
+        "sha256": "6da05f08d4274eca6a585f2e33d9517d66a6c1e5116bd7543d20f5f9a941ecaa"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 16,
+        "offset": 672,
+        "length": 266,
+        "sha256": "36c13aaa137b6b32f5523bbabeeee06f2ca0fe98b094bea3ccee459beb6c32e8"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 8,
+        "offset": 599,
+        "length": 73,
+        "sha256": "210a1fde3e7fd8c7bf24381e2261c25c82d1d4d614553b5a6f111f5c4e17c273"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 4,
+        "offset": 574,
+        "length": 25,
+        "sha256": "1aa6ed96b027aa1335feda6ef6d0fa09a6ea9f2c390d53ed6dbbf0d37360cb42"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 2,
+        "offset": 549,
+        "length": 25,
+        "sha256": "d2098e02ba25c15ddb724e64ab0179af19dbc26ee707103057bdaedd2dc38aba"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 524,
+        "length": 25,
+        "sha256": "ee45978ec2b2bed06301b52cfb06ce18401770d61ef0f987cbf4a6ac195c5376"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_base_normal.ktx2",
+    "sha256": "ed9e50d14137ee380095ec108050ad828025abd68521bae9ff8598752c0ec8b2",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 68106,
+        "length": 214184,
+        "sha256": "2d20064d4e12196f193a038abb0c853145193841784e06a63b69a5ae723ef040"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 16822,
+        "length": 51284,
+        "sha256": "820c165d2ed5b699248576140f2a8d58cc698fd25534b77ae65b5092bb370451"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 5154,
+        "length": 11668,
+        "sha256": "32f0181d3dbb26fc463e784f79cb708357a7ab6118ed651c184597037480d9c3"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 2173,
+        "length": 2981,
+        "sha256": "1264c51451583002f6eaf3b81f7e602f1c1eea568ec4b94e712831a46cf06b3c"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 1222,
+        "length": 951,
+        "sha256": "d09b03f5739a87e9066a8e9e3316c5f91f8cef770693ac45f192831f49b25f15"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 844,
+        "length": 378,
+        "sha256": "bf70bdbb22e4e19cf4ed6234e319fb5c490c7023d538fbeba32a91c644d6bb41"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 693,
+        "length": 151,
+        "sha256": "77686be45c98cb2cd7ab317dffb9420baae069c7884df70a979e62637c63ae63"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 623,
+        "length": 70,
+        "sha256": "5b388e0ca1be0982cf5a08f7916f9eacb26d436e0ac17051b291dd36a86f3875"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 598,
+        "length": 25,
+        "sha256": "8b9f9f6c58d6f31aa62f7f58ed546787d9c12daca8925969a5f81d46c6d68671"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 573,
+        "length": 25,
+        "sha256": "57ef310fe0a1f6d57e41f9ff201e80542d95d99ebd9b91e142734395b1a25952"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 548,
+        "length": 25,
+        "sha256": "f16e9c35c1babb0793a1bbdf8a0ba43e6af2ac3d1018570f8aa59a1c13945aee"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_base_occlusion-rough-metal.ktx2",
+    "sha256": "b5d9e7021a9f2c7a0403000e8a8c7e4e806a97647f409c76441b7395f638382f",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 263595,
+        "length": 655981,
+        "sha256": "cd688250dca820e2925655b9238df1cf397bca09d7e05667d2721e2cb02f5a7f"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 76058,
+        "length": 187537,
+        "sha256": "5c5c3cb2ea07d5ad32ef9302fa4b6e8346aa1088ea36ce7120eaf9fb1fee60f2"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 21048,
+        "length": 55010,
+        "sha256": "8c1df1a2cb601a1ca3d9919ba72683d13309f6901007e8ef214339613b0795ba"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 5917,
+        "length": 15131,
+        "sha256": "88e8878f39f778287b2cb5355867afaf32d37c8b18ed2c4f7a6a3a766a76806c"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 1996,
+        "length": 3921,
+        "sha256": "58656df1fbb50628b5b153800ba4f2819349fcf57ea30ed81b583595436c996b"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 962,
+        "length": 1034,
+        "sha256": "8bdc22eb3ff6a64dad1e9ef0eea500fd58c899c199055d2ec7a65ff6966b27b3"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 696,
+        "length": 266,
+        "sha256": "aa529ee5da4e3bc0454709a3f31e192a5d2ee123ec5468995911ebbd42e8dae1"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 623,
+        "length": 73,
+        "sha256": "64127188555d9b0339275f6fb0d9c03128f70620554301def3f9ef548fec4e3c"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 598,
+        "length": 25,
+        "sha256": "37cd0a380508b52f3b51a9ba36092b52503921c9d95b948a70d96b043426830c"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 573,
+        "length": 25,
+        "sha256": "3b1a54f528f6d0cea29a35558eb73827c526606fab89f81b637fcd6ac6a4dd15"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 548,
+        "length": 25,
+        "sha256": "38a9e5d26103c5f684a4e5a28cbfdfba5942d4190e6e3c38b6dd42c21ae2051f"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_bulbs_occlusion.ktx2",
+    "sha256": "54c646ddc5bcdbe5bcdeed17c22e47bfde61fba43739c395e656a9defd3807ee",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 256,
+        "height": 256,
+        "offset": 9572,
+        "length": 17404,
+        "sha256": "10faa9f087f778d419074c561a3e01997de3910e709f392c0b614a2b2b28c6d0"
+      },
+      {
+        "index": 1,
+        "width": 128,
+        "height": 128,
+        "offset": 3897,
+        "length": 5675,
+        "sha256": "5e0de76cef6eed481aea238aeff8f6763db8ad61dc21cd1ba288b16138045af4"
+      },
+      {
+        "index": 2,
+        "width": 64,
+        "height": 64,
+        "offset": 1710,
+        "length": 2187,
+        "sha256": "b5387898b474c834aec7ab2a676693e7d88136e4333386558bc48dc1e169173f"
+      },
+      {
+        "index": 3,
+        "width": 32,
+        "height": 32,
+        "offset": 911,
+        "length": 799,
+        "sha256": "b2ee0d85078933d289063a5d4a84abf4bffbda6741568845e67ab31c439833ce"
+      },
+      {
+        "index": 4,
+        "width": 16,
+        "height": 16,
+        "offset": 645,
+        "length": 266,
+        "sha256": "2706c3b04463f3e9dcfe774d5df21f347e9e3267dbca2ee2570ee123ba2d5c2c"
+      },
+      {
+        "index": 5,
+        "width": 8,
+        "height": 8,
+        "offset": 572,
+        "length": 73,
+        "sha256": "b0e9170c1240f0825fcb3d8bb105031c6975b75099a323aab641a7b67fc3d5c0"
+      },
+      {
+        "index": 6,
+        "width": 4,
+        "height": 4,
+        "offset": 547,
+        "length": 25,
+        "sha256": "5f10b39a9dd255887e35d687847de4744637e7cf60e29cf3024d65839894118f"
+      },
+      {
+        "index": 7,
+        "width": 2,
+        "height": 2,
+        "offset": 522,
+        "length": 25,
+        "sha256": "f7f5d28c34f0ccd1677b5b3eeabb50c8c9cad15b756349a4d455f90c69c62193"
+      },
+      {
+        "index": 8,
+        "width": 1,
+        "height": 1,
+        "offset": 500,
+        "length": 22,
+        "sha256": "4545ae852343f314f54e4b90bc0447b56485987f1506147c791b81e7f0eaa521"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_glass_basecolor-alpha.ktx2",
+    "sha256": "c29e86278b417f34d9221f509cb21b30348364905f875db7914fed102f64cdc8",
+    "codec": "UASTC",
+    "alpha": true,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 1024,
+        "offset": 582392,
+        "length": 1196933,
+        "sha256": "f8ef753f5483f435c860410a90ab82d4f78ee020ed50fb047d30eb62bf82553d"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 512,
+        "offset": 161356,
+        "length": 421036,
+        "sha256": "967358b7f8a2868aa8583cc2f36329a6877dbe590bff362d6529c9328d77c95e"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 256,
+        "offset": 42128,
+        "length": 119228,
+        "sha256": "11e4e07262bac824942f26a8bdfcefee2838070c066cec4076373bcf1299dfc9"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 128,
+        "offset": 11207,
+        "length": 30921,
+        "sha256": "5e1f9035df753ce15f67982e08c31ece86f3836f8dcf1ba28a061968274310ac"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 64,
+        "offset": 3267,
+        "length": 7940,
+        "sha256": "09af9490038e15de8343adf520f2135e679568c8891b9817fc2ebe1af44f6432"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 32,
+        "offset": 1332,
+        "length": 1935,
+        "sha256": "c37146722bc84e0dff7856ec2add61a07e22b1e5e24274a525c609829679f632"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 16,
+        "offset": 819,
+        "length": 513,
+        "sha256": "d489ff4d95e982061641c3592c95d3db90b5e9ce67741ddc9055c1bddf11e42a"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 8,
+        "offset": 688,
+        "length": 131,
+        "sha256": "00ff8e8dc4db66f99f043994df098e878e8426eae0c7180ea88e32c61f77c584"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 4,
+        "offset": 647,
+        "length": 41,
+        "sha256": "e993a85dd71517dfe9f03a14cae7c58d9dcc75bc4bf149ca44832f5fc0e30b5d"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 2,
+        "offset": 622,
+        "length": 25,
+        "sha256": "f57a2d74aa92acec202865b5f1f7ee93041cc09bdb54ce8739ab39fc76f788f0"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 1,
+        "offset": 597,
+        "length": 25,
+        "sha256": "765aa3ce009a764b0796673eea549d7d00f110cf559d8fdcc223d45e5616aec9"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 572,
+        "length": 25,
+        "sha256": "bb245b64824d5c75f5d11af768ead0e578deb5742621c3236dcd55881c643181"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_glass_emissive.ktx2",
+    "sha256": "dcf80976e11ac51b2bac8f34a697e9f6392c2b4065e9c053d2dbc024b4a97976",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 512,
+        "offset": 158524,
+        "length": 382875,
+        "sha256": "e3a454870f7543c1dff37c1760ececf5afbae2b9c4794de7cf3d3a1227987923"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 256,
+        "offset": 41729,
+        "length": 116795,
+        "sha256": "9f95b5399847dbc6dbbd950e884941a5ebe6a9344c18a100467d74c8318fffb5"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 128,
+        "offset": 11088,
+        "length": 30641,
+        "sha256": "6256724a0dbb320fdb6fab076888ce690e041afbc98455fb89cd77f243fd7e8a"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 64,
+        "offset": 3334,
+        "length": 7754,
+        "sha256": "a51b36318285127434d4926eea18acf838fa459bae3566c7bf8ee547bb426c91"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 32,
+        "offset": 1316,
+        "length": 2018,
+        "sha256": "7affdb89f57066e722c1f819993fff8987eab527f55f682949ee4af2354035c9"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 16,
+        "offset": 801,
+        "length": 515,
+        "sha256": "b3c8485e345108ca03d3d861956cf303ed29f3a4e218ae978f835dbaa427d94c"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 8,
+        "offset": 664,
+        "length": 137,
+        "sha256": "a083f9298ba2ae99301a4a73a8981d900a2ab9c0647b87e05b14d4cc419f2262"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 4,
+        "offset": 623,
+        "length": 41,
+        "sha256": "05d7f2ad0a9d9eabe808fff4f472b857edf8d9d5038732cb9ca32af4a8dda2f0"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 2,
+        "offset": 598,
+        "length": 25,
+        "sha256": "9c3421ab7932e6ab9d15f23a5baba2d1aa0dee827bf7b04e6a8296b1ca7027ca"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 1,
+        "offset": 573,
+        "length": 25,
+        "sha256": "6d4a0b4e6ac77aa48bdcf2d8b77a9ea3799e582ff32d19dd004db06780001e52"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 548,
+        "length": 25,
+        "sha256": "82073c7c79f2fb726c1fd3a1568d546176d450c0c02dc9101cf316338bade005"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_glass_normal.ktx2",
+    "sha256": "1444cc1ae65d2b3a8b84c7d82dc0d179de7deef8608a7a4e32dc837546392f1d",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 1024,
+        "offset": 503052,
+        "length": 1060327,
+        "sha256": "c8ea3e832fb4b480b2521263ed81f4f8890498ea18a96ebd74156675571ea1d8"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 512,
+        "offset": 154403,
+        "length": 348649,
+        "sha256": "aeab0aa2bbbe3581bb775568836c35cc0168d204cfa001bc3e01b5698250ffae"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 256,
+        "offset": 42097,
+        "length": 112306,
+        "sha256": "97b15c3487d594b24d6af0f82ecbc72524996451a824e2eff742ada27f94674b"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 128,
+        "offset": 11011,
+        "length": 31086,
+        "sha256": "d42aff06c70234ba06c689eed009a95b7999d82b8751be658e9b99b0070359b5"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 64,
+        "offset": 3191,
+        "length": 7820,
+        "sha256": "e63ec04aad7baa4a12a099dbd7ebf9043cd4925ab33ca1932be779c05de014d3"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 32,
+        "offset": 1264,
+        "length": 1927,
+        "sha256": "cef0ccd81a59792c78976216ed7d0ea136b33826f622a65701c85232f671c6dd"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 16,
+        "offset": 795,
+        "length": 469,
+        "sha256": "fa345ccc04f92e4198a5c3f6590c00c3f5b13f77f2208eef689689ab8f15619f"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 8,
+        "offset": 688,
+        "length": 107,
+        "sha256": "2547b93c650f3831ae3269457981066c0fe916a108ed840e5076138182c5987c"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 4,
+        "offset": 647,
+        "length": 41,
+        "sha256": "ef20794bd51261a0dbaafdcdf905dcb7683895a643f738e07ef01e0f950fd5f5"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 2,
+        "offset": 622,
+        "length": 25,
+        "sha256": "76171245b854cb22bba7e796410258e761a50c285a0c227923d0513306f23797"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 1,
+        "offset": 597,
+        "length": 25,
+        "sha256": "79bfa08916350c6bf912d38a6f85375e1468513dfa64add22b2254b8633c4de6"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 572,
+        "length": 25,
+        "sha256": "0e0aca5ed266c42f59a1648182bb425db5372ffa874a1f6276c07f36c14375b4"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_glass_occlusion-rough-metal.ktx2",
+    "sha256": "7d7f1aa17aff14d025320eb6062964bc59764e42f2218e42ec0d4feacd223ced",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 512,
+        "offset": 151452,
+        "length": 352160,
+        "sha256": "5f7e4fc74bdb7a021ae2147e33b95e2c99e3081fb8f23e33f75c4a4905025fc8"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 256,
+        "offset": 40769,
+        "length": 110683,
+        "sha256": "ce83f7902b76e04308159b73a5eacc87b3dd1f7a5ff136df5cc677056b0eb7ad"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 128,
+        "offset": 11064,
+        "length": 29705,
+        "sha256": "4c05eb78b6de91dde37963c7b24c9f082b6fb1fccfd20aa6aabea4c5e02389b1"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 64,
+        "offset": 3309,
+        "length": 7755,
+        "sha256": "987696cc4c064de97f16f9e52b130bc08db1a8929884938ba2a9d5b6b64f27d4"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 32,
+        "offset": 1317,
+        "length": 1992,
+        "sha256": "03ae05210a02591594776180ef8808d4917b69200fc5ffbff279660b76c36eb9"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 16,
+        "offset": 801,
+        "length": 516,
+        "sha256": "3fd56db5680da23c6792d93861b9c827fdfb31f814e412f5fb48f46cce873134"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 8,
+        "offset": 664,
+        "length": 137,
+        "sha256": "6e654e7e9e1ae923aa96c78d065d8436ad369ade5f6c5e91ba505f6d8b169044"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 4,
+        "offset": 623,
+        "length": 41,
+        "sha256": "fda9d85620ba9660eb2e0a31e06f128494c915b96e64edeecf9e7033fa7b9ff0"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 2,
+        "offset": 598,
+        "length": 25,
+        "sha256": "5b966ff313ebf1bee9a848ef34e03d8793519e6ccf363e30f4f71db8d9db9537"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 1,
+        "offset": 573,
+        "length": 25,
+        "sha256": "e190234dd1d5b66c5ff9296fbbb1eec6ef047631d5e4108739b0ac83c067c64d"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 548,
+        "length": 25,
+        "sha256": "e18582d8f592b5f70b84adf072d78d415e3bf855468c558fd74c47409e2b9505"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_glass_transmission-clearcoat.ktx2",
+    "sha256": "c95d1e1501a96630d26d9a5cc44c5cec982168e875c59eadf990c06b690dda28",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 2048,
+        "height": 1024,
+        "offset": 362700,
+        "length": 499506,
+        "sha256": "f500ecab54231db0e7eda2e010b525545f706e35dfbb3748617f994e82d1b1a6"
+      },
+      {
+        "index": 1,
+        "width": 1024,
+        "height": 512,
+        "offset": 120159,
+        "length": 242541,
+        "sha256": "52c7ce59fa3533b3e8ede8bfa4e399c241d197cf0ddb6b09117a5cd2b25adc35"
+      },
+      {
+        "index": 2,
+        "width": 512,
+        "height": 256,
+        "offset": 35548,
+        "length": 84611,
+        "sha256": "8c623321e8b168b47a4a03cdfb97c2b3979deef2abfe312e8b665e9d43ea48b9"
+      },
+      {
+        "index": 3,
+        "width": 256,
+        "height": 128,
+        "offset": 10205,
+        "length": 25343,
+        "sha256": "286feeda1c27ea913c4abda0882cdea9d0fa5d251ca45540adf84c4b474a6243"
+      },
+      {
+        "index": 4,
+        "width": 128,
+        "height": 64,
+        "offset": 3183,
+        "length": 7022,
+        "sha256": "a218636e88d232088cc8816eab0d8e1df20b075dbcd661111b6f663e86d3edb0"
+      },
+      {
+        "index": 5,
+        "width": 64,
+        "height": 32,
+        "offset": 1223,
+        "length": 1960,
+        "sha256": "6134bc0a21645d7cbe9c37bf5884b45c174a64299af7f7384b51ef6e041d57ef"
+      },
+      {
+        "index": 6,
+        "width": 32,
+        "height": 16,
+        "offset": 701,
+        "length": 522,
+        "sha256": "2a5f7fcdfb829f29de9fe9c30d959b522ca44abfe7a4789b18e56892749f57ba"
+      },
+      {
+        "index": 7,
+        "width": 16,
+        "height": 8,
+        "offset": 564,
+        "length": 137,
+        "sha256": "a8cdc675cfb1064472deb77b512cd1723e2b0f8e320c65e120c6e89c67494aeb"
+      },
+      {
+        "index": 8,
+        "width": 8,
+        "height": 4,
+        "offset": 523,
+        "length": 41,
+        "sha256": "ab4371f9c175d9f309cbcaa15b914af6e98b9d9103a19bdea20c1afcc0406860"
+      },
+      {
+        "index": 9,
+        "width": 4,
+        "height": 2,
+        "offset": 498,
+        "length": 25,
+        "sha256": "8d9c2170ac6ec1ee8da354561e80cd71c3d6598e45d707b28cd19535a5762c49"
+      },
+      {
+        "index": 10,
+        "width": 2,
+        "height": 1,
+        "offset": 473,
+        "length": 25,
+        "sha256": "1eaadeea2d4c793b83e18f732d7d0d2997485e09fc16742182808ecf53fecc8b"
+      },
+      {
+        "index": 11,
+        "width": 1,
+        "height": 1,
+        "offset": 448,
+        "length": 25,
+        "sha256": "3ac72ae419cc9e9898a01995c472b1441665ed73cba3a948581fe681331ebaf2"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_grill_normal.ktx2",
+    "sha256": "9123bdcb18e8bc04be404dc6cb72b90b33f715306b58035084d22e1b066c4c26",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 228447,
+        "length": 552020,
+        "sha256": "19d6bee132ae6860b17a45162f305ae43c41e322a1d65aef5c92571c874279ea"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 65667,
+        "length": 162780,
+        "sha256": "24b098f6f2d37cbfd5c6b6eac9fcc273df62c6145c52bf4734ba21d63ac190ae"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 18819,
+        "length": 46848,
+        "sha256": "e05a95f7f3c74140150e5efd889af1dc07974faedcdbbb7ec81039f8752e7d5c"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 5603,
+        "length": 13216,
+        "sha256": "03042c4ae8b7163bdd9fb100f9d43663584f906820a34ca97fa55fce854ae989"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 1918,
+        "length": 3685,
+        "sha256": "09bf5ed1d86518d2d1c9ca69d1214745b435f66eb53fcce078ae2588109758a2"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 948,
+        "length": 970,
+        "sha256": "fc0b5ba6c053b9f430f9930ab93445635b73068afdf72d04c0f60a287840ce64"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 696,
+        "length": 252,
+        "sha256": "74caf70931a6efab1fc881f252ebe51b30e6483e0d45464888f28fce8fdab04f"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 623,
+        "length": 73,
+        "sha256": "75f67888b48ef85c596b7433ec39fa0d1a22761e84a605f3f3bd140ef90aa466"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 598,
+        "length": 25,
+        "sha256": "4462b93a2e3c287f54ee551a42bc566caaee5998eb53566f9eaa667e05fa3f78"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 573,
+        "length": 25,
+        "sha256": "3db14040c957c8538e0140f261ce979851e75f39f3e2d544a1b5d7102ec14a03"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 548,
+        "length": 25,
+        "sha256": "3377348a3b3e025b476ce54de1dc97f7ca7d3b2c634864c00cae910d5352c10c"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_grill_occlusion-rough-metal.ktx2",
+    "sha256": "99c46448580ad86a5cf503437bb530f90391abdb3a736d18dd789f24efc0d8ab",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 1024,
+        "height": 1024,
+        "offset": 172243,
+        "length": 418568,
+        "sha256": "d90f945189d5c1a6244dd445e4709be5aec3812a620ff0360a9ef19588999c54"
+      },
+      {
+        "index": 1,
+        "width": 512,
+        "height": 512,
+        "offset": 55530,
+        "length": 116713,
+        "sha256": "382e5ef42960a3bcfeeded845b9b82197df3c4db6d72f95ec9396b336ac6a808"
+      },
+      {
+        "index": 2,
+        "width": 256,
+        "height": 256,
+        "offset": 18379,
+        "length": 37151,
+        "sha256": "18f6f7747ce3b17fd462b77c8a69d9fce07430b6dbc75dfaab564cccd30830c8"
+      },
+      {
+        "index": 3,
+        "width": 128,
+        "height": 128,
+        "offset": 5709,
+        "length": 12670,
+        "sha256": "98a0521503606b24dda76b48a6ced58cd0965e2a8d5f9590cf56d4fffb26a23a"
+      },
+      {
+        "index": 4,
+        "width": 64,
+        "height": 64,
+        "offset": 1963,
+        "length": 3746,
+        "sha256": "7174673e1f4809b4b5fbd49fb503df8f8251b74c1f6d1263937517ebfe588c8c"
+      },
+      {
+        "index": 5,
+        "width": 32,
+        "height": 32,
+        "offset": 962,
+        "length": 1001,
+        "sha256": "3afac86cd91e19c15a8c3a19eac6b7e242878b3c7376adc502a17b77e5867e5d"
+      },
+      {
+        "index": 6,
+        "width": 16,
+        "height": 16,
+        "offset": 696,
+        "length": 266,
+        "sha256": "f1a8dda5b99fcb1ebf7c0b2bf388a682604feeb0f63e776fb2fd631bc68bb11b"
+      },
+      {
+        "index": 7,
+        "width": 8,
+        "height": 8,
+        "offset": 623,
+        "length": 73,
+        "sha256": "12934cade0a4dccefda66d8829f597a62969650e1f30f4f36923e38484bcefc9"
+      },
+      {
+        "index": 8,
+        "width": 4,
+        "height": 4,
+        "offset": 598,
+        "length": 25,
+        "sha256": "59eba26ef9b74e5272bf9a41ac5b9bcefa53aaa78adf075a9ab652aa0cf64e7e"
+      },
+      {
+        "index": 9,
+        "width": 2,
+        "height": 2,
+        "offset": 573,
+        "length": 25,
+        "sha256": "5d45ed4561a93feef15012ac73916c2527cbdc5ef1fe7ac218943aa47c6dbb6d"
+      },
+      {
+        "index": 10,
+        "width": 1,
+        "height": 1,
+        "offset": 548,
+        "length": 25,
+        "sha256": "c62bf5e673e1d69212b7cbf7cd52af0b0b1e7e9601c85e6c6b74f4391d0f1105"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_hardware_normal.ktx2",
+    "sha256": "b89f5e1e15949442af898f0af5670ac993d903ee8a99aee3cb3bd4792525fa7e",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 512,
+        "offset": 29007,
+        "length": 83116,
+        "sha256": "c82654f1003bdfc645441ab728da0451d69948f8fd1c30ca4e9cc8186c07f4fe"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 256,
+        "offset": 7672,
+        "length": 21335,
+        "sha256": "ff415e0b38a1554eb1e457a17f942421394abab0cb0e481eff4baa67655bc987"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 128,
+        "offset": 2695,
+        "length": 4977,
+        "sha256": "b166d9b0bfde6635c2fa66b2a6795c8b521077bcb1f5044cc2d4a7ddf2ad565a"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 64,
+        "offset": 1333,
+        "length": 1362,
+        "sha256": "ba6d626fe55edd7fe5f34733bb2c951c50f574b606c3339af02f68f63485faec"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 32,
+        "offset": 851,
+        "length": 482,
+        "sha256": "af3e24e3b663530fd40654949f3317fd3baad3cdba3ff55644b426ce2acd4e07"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 16,
+        "offset": 672,
+        "length": 179,
+        "sha256": "4a63a08e98934fb6bbbf422b1a413b84ed32d9d1d4e1aec16eaf807c04a205d5"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 8,
+        "offset": 599,
+        "length": 73,
+        "sha256": "5a68b1302a91a9a3aed319bbfc79449c911afe5531c99583d2729aae526846ec"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 4,
+        "offset": 574,
+        "length": 25,
+        "sha256": "8202d6f53991615278b4cc349f4f5df63f7fd7d949e5815dc9c8ea09623f7c5c"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 2,
+        "offset": 549,
+        "length": 25,
+        "sha256": "6e7a3b2fcffc89a7bc2cda2eddcbcb4fdfabbaa0b7c9131b6c27e79b2e11d1a8"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 524,
+        "length": 25,
+        "sha256": "f16e9c35c1babb0793a1bbdf8a0ba43e6af2ac3d1018570f8aa59a1c13945aee"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_hardware_occlusion-rough-metal.ktx2",
+    "sha256": "c296f1794f96c79dbfa05211dd0a77d962d02e05277c0adee0fadc0d6948d045",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 512,
+        "height": 512,
+        "offset": 66540,
+        "length": 143766,
+        "sha256": "c0ed40e8832c5058b308204e7e49294880b7f9c3e64e2a6a148678e125f16c10"
+      },
+      {
+        "index": 1,
+        "width": 256,
+        "height": 256,
+        "offset": 19023,
+        "length": 47517,
+        "sha256": "35caa8607196caea11e9dec548b35c09701e98d64f028a604933d2bdcb00a818"
+      },
+      {
+        "index": 2,
+        "width": 128,
+        "height": 128,
+        "offset": 5467,
+        "length": 13556,
+        "sha256": "016f3d85f69a9ba7bdc740f36c20a2dca97d45f585f0f270a56037ed94ee0546"
+      },
+      {
+        "index": 3,
+        "width": 64,
+        "height": 64,
+        "offset": 1919,
+        "length": 3548,
+        "sha256": "11627abfeba6446fc5814184d7c822f3cf7884dccf7599276dfa3d5a2053068d"
+      },
+      {
+        "index": 4,
+        "width": 32,
+        "height": 32,
+        "offset": 938,
+        "length": 981,
+        "sha256": "e52eafa27aa0588328db8508fee01d8d9f3213e7ab71ea37d8067b2527ad4823"
+      },
+      {
+        "index": 5,
+        "width": 16,
+        "height": 16,
+        "offset": 672,
+        "length": 266,
+        "sha256": "8713491d4bdb696a5c889169c8e26267c876fc696099492272416560c05f3ddf"
+      },
+      {
+        "index": 6,
+        "width": 8,
+        "height": 8,
+        "offset": 599,
+        "length": 73,
+        "sha256": "e93aae0f8a3c281a7fc9c78a90a12457cf5d70e0f12443689b0736a9388ae4f6"
+      },
+      {
+        "index": 7,
+        "width": 4,
+        "height": 4,
+        "offset": 574,
+        "length": 25,
+        "sha256": "94b971c2e618e2c5082182fd6f4a197fdf881c6809df2108d1b61f2012f4fc55"
+      },
+      {
+        "index": 8,
+        "width": 2,
+        "height": 2,
+        "offset": 549,
+        "length": 25,
+        "sha256": "a666f2f2876ab602b9f0545d21d4ec536aa7414c0fa427483ddf109f6ab08ece"
+      },
+      {
+        "index": 9,
+        "width": 1,
+        "height": 1,
+        "offset": 524,
+        "length": 25,
+        "sha256": "b064b6656e9a11677fb44f62feffff4634b811b1391570f018e4af9c0e8ac2be"
+      }
+    ]
+  },
+  {
+    "path": "Models/StainedGlassLamp/glTF-KTX-BasisU/StainedGlassLamp_steel_occlusion.ktx2",
+    "sha256": "a391ac6160d7d07a7922e16541a5d6eb4aab39282e3e7c96a01a66a1d203af26",
+    "codec": "UASTC",
+    "alpha": false,
+    "levels": [
+      {
+        "index": 0,
+        "width": 256,
+        "height": 256,
+        "offset": 15306,
+        "length": 29641,
+        "sha256": "9266121b12e90de679d41549e14cc3172eee93a78f8e43dc3efaa948574e146c"
+      },
+      {
+        "index": 1,
+        "width": 128,
+        "height": 128,
+        "offset": 5164,
+        "length": 10142,
+        "sha256": "625efb901e001bf135cfbb17742f9be51ede9d017d2f4855d4a8afdca2c70eb4"
+      },
+      {
+        "index": 2,
+        "width": 64,
+        "height": 64,
+        "offset": 1864,
+        "length": 3300,
+        "sha256": "7e38454e9a265702e4ad14e2a7250580e421494067ae569a5d91e981f63a4da6"
+      },
+      {
+        "index": 3,
+        "width": 32,
+        "height": 32,
+        "offset": 895,
+        "length": 969,
+        "sha256": "db24aa035d407f8c8dd20f94f4f60a0f8e04f1e962c3feec5aeee94cb7932011"
+      },
+      {
+        "index": 4,
+        "width": 16,
+        "height": 16,
+        "offset": 648,
+        "length": 247,
+        "sha256": "8c601e737d9549a7ee4a70585a305a0dcf50acd67ff23e32bef472cfafbde2a9"
+      },
+      {
+        "index": 5,
+        "width": 8,
+        "height": 8,
+        "offset": 575,
+        "length": 73,
+        "sha256": "3e9189ba4865b48f733f2f8014c17ae83b53fe64386edca7c0d2223133a9e45c"
+      },
+      {
+        "index": 6,
+        "width": 4,
+        "height": 4,
+        "offset": 550,
+        "length": 25,
+        "sha256": "517e01e3a2be72b1cbf10f592cd2ef095edee757a5642de629ed9b4a60b43c47"
+      },
+      {
+        "index": 7,
+        "width": 2,
+        "height": 2,
+        "offset": 525,
+        "length": 25,
+        "sha256": "72adff7c81d4108a0a24411e92d005527894b803f56f2485c82f8bbd2d9c314f"
+      },
+      {
+        "index": 8,
+        "width": 1,
+        "height": 1,
+        "offset": 500,
+        "length": 25,
+        "sha256": "045df05813ca45dd76e97d7ab41664d7fa8e4bb5eda9173ee46d3f5258b456d2"
+      }
+    ]
+  }
+]

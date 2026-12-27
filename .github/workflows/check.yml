@@ -43,6 +43,7 @@ jobs:
           moon build --target js --release --frozen --deny-warn
           node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs
           node examples/lab/replay.mjs
+          node docs/results/check.mjs
       - name: Check an independent consumer of the published glTF loader
         run: node examples/moongltf/check.mjs
       - name: Check generated interfaces and source archive
