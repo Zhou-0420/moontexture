@@ -15,15 +15,38 @@ These are two captures from the same camera in Amazon Lumberyard Bistro. The ori
 
 **What if all methods have the same mips?** [Replay 96 budget decisions without a GPU](examples/budget/README.md). At 32 MiB our standard demo produced lower mean RGB error than a shared scale in 11 of 12 views and tied once. At 128 MiB it made fewer uploads but had slightly higher mean error.
 
+## Install from Mooncakes
+
+From an existing MoonBit project, add [MoonTexture 0.6.0](https://mooncakes.io/docs/Zhou-0420/moontexture@0.6.0).
+
+```sh
+moon add Zhou-0420/moontexture@0.6.0
+```
+
+Import `"Zhou-0420/moontexture" @mt` in the consuming package's `moon.pkg`. A reader with a complete file can select a level before decoding it.
+
+```moonbit
+///|
+pub fn preview(file : Bytes) -> @mt.Image raise @mt.TextureError {
+  let texture = @mt.inspect(file)
+  let level = texture.preview(256)
+  @mt.decode(file, level.index, max_bytes=256 * 256 * 4)
+}
+```
+
+The limit applies to the decoded RGBA8 image. If the file lacks a suitable mip, handle the error or raise the limit. For partial files, start with the [range reader](docs/en/GUIDE.md#read-a-mip-from-a-range-source).
+
 ## Run a preview
 
-This is a **0.6.0 preview**. Start in the repository root. The first MoonBit build resolves dependencies.
+From the repository root, try the embedded texture. The first MoonBit build resolves dependencies.
 
 ```sh
 moon run src/cmd/preview --target js
 ```
 
 The program requests an 8 × 8 preview from an embedded 622-byte file. The first request reads 378 bytes in three calls. The second returns identical pixels with zero source reads.
+
+To run a separate glTF consumer against **both published libraries**, use `node examples/moongltf/check.mjs --registry`. It checks the dependency sources, runs seven tests and validates 11 decoded texture levels. [Repeat with three real models](examples/moongltf/README.md#repeat-the-three-model-comparison).
 
 ## See the trade-off in a browser
 

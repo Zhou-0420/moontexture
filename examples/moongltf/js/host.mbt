@@ -8,9 +8,7 @@ pub struct Handle {
 ///|
 #export_name("openDocument")
 pub fn open_document(text : String, bin : Bytes) -> Handle {
-  let doc = Some(@adapter.open(text, bin_chunk=bin)) catch {
-    _ => None
-  }
+  let doc = Some(@adapter.open(text, bin_chunk=bin)) catch { _ => None }
   { doc, }
 }
 
@@ -31,11 +29,13 @@ pub fn base_color(
   known_file : Bytes,
 ) -> Bytes {
   guard h.doc is Some(d) else { return b"" }
-  let color = d.base_color(
-    material,
-    max_side~,
-    resolve=name => if name == uri { Some(known_file) } else { None },
-  ) catch {
+  let color = d.base_color(material, max_side~, resolve=name => {
+    if name == uri {
+      Some(known_file)
+    } else {
+      None
+    }
+  }) catch {
     _ => return b""
   }
   match color {

@@ -12,6 +12,14 @@ node examples/moongltf/check.mjs
 
 Expect seven MoonBit tests, then a byte-for-byte digest check of 11 ETC1S levels using the [grille fixture](../lab/README.md). Add `--all` to run the seven tests on JS, Wasm, Wasm GC and native. The final fixture check uses the compiled JS host.
 
+## Verify the released libraries
+
+```sh
+node examples/moongltf/check.mjs --registry --all
+```
+
+This mode copies only the consumer to a temporary project. It checks `moon tree --json` for the registry source and the versions of MoonTexture, moongltf and moonjson in [moon.mod](moon.mod). An existing MoonBit cache can supply the downloads. The client has no local workspace override. Run this check alongside the checkout test to catch differences between the released module and the working tree.
+
 ## Follow one texture
 
 1. [adapter.mbt](adapter.mbt) parses the JSON with `@gltf.load_json` and reads `textures[]` separately because the 0.2.2 model exposes materials and images but omits that table.
@@ -27,6 +35,7 @@ Use a local checkout of [glTF-Sample-Assets at 6927e3f](https://github.com/Khron
 
 ```sh
 node examples/moongltf/check.mjs --all --models /path/to/glTF-Sample-Assets
+node examples/moongltf/check.mjs --registry --all --models /path/to/glTF-Sample-Assets
 ```
 
 The test supplies each model's .bin file as the primary buffer and removes just that buffer's URI before parsing. It matches all 15 textured base-color material slots to the ten distinct source images in [models.json](models.json). It compares 29 outputs with reference RGBA digests, including repeated material bindings. These are 29 comparisons across three models.

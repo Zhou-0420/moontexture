@@ -1,5 +1,5 @@
 // MIT · Zhou-0420. Test an application against the registry version of
-// moongltf. Only MoonTexture itself comes from the current checkout.
+// moongltf. Pass --registry to resolve MoonTexture from Mooncakes too.
 import assert from 'node:assert/strict'
 import { cpSync, mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -7,24 +7,38 @@ import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { createHash } from 'node:crypto'
 import { execFileSync } from 'node:child_process'
+import { parseArgs } from 'node:util'
 
 const dir = dirname(fileURLToPath(import.meta.url))
 const root = resolve(dir, '../..')
-const args = process.argv.slice(2)
-const all = args[0] === '--all'
-if (all) args.shift()
-if (args.length && (args[0] !== '--models' || args.length !== 2))
-  throw Error('Usage: node examples/moongltf/check.mjs [--all] [--models /path/to/glTF-Sample-Assets]')
-const samples = args[1] && resolve(args[1])
+const { values: { all, registry, models: checkout } } = parseArgs({ options: {
+  all: { type: 'boolean' }, registry: { type: 'boolean' }, models: { type: 'string' }
+} })
+const samples = checkout && resolve(checkout)
 const sha = data => createHash('sha256').update(data).digest('hex')
 const json = path => JSON.parse(readFileSync(path, 'utf8'))
 const bytes = path => new Uint8Array(readFileSync(path))
 const temp = resolve(tmpdir())
 const work = mkdtempSync(join(temp, 'moontexture-example-'))
-const moon = (...params) => execFileSync('moon', params, {
-  cwd: work, stdio: 'inherit', windowsHide: true,
+const command = {
+  cwd: work, windowsHide: true,
   env: { ...process.env, MOON_REGISTRY_API: process.env.MOON_REGISTRY_API || '1' }
-})
+}
+const moon = (...params) => execFileSync('moon', params, { ...command, stdio: 'inherit' })
+
+function verifySources() {
+  const tree = JSON.parse(execFileSync('moon', ['tree', '--json'], command))
+  const deps = readFileSync(join(dir, 'moon.mod'), 'utf8')
+  for (const name of ['Zhou-0420/moontexture', 'moonbitstack/moongltf', 'moonbitstack/moonjson']) {
+    const matches = tree.modules.filter(m => m.name === name)
+    assert.equal(matches.length, 1, name)
+    const [dep] = matches
+    assert.equal(dep.source.kind, 'registry', name)
+    const spec = name + '@' + dep.version
+    assert.ok(deps.includes('"' + spec + '"'), 'Unexpected version of ' + spec)
+    console.log('Registry dependency verified:', spec)
+  }
+}
 
 function demo(gltf) {
   // This external image URI is just a key in an explicit asset map.
@@ -88,19 +102,24 @@ function models(gltf, checkout) {
 }
 
 try {
-  for (const part of ['src', 'moon.mod', 'LICENSE'])
-    cpSync(join(root, part), join(work, 'texture', part), { recursive: true })
+  const client = registry ? work : join(work, 'client')
+  const scope = registry ? [] : ['client']
+  if (!registry) {
+    for (const part of ['src', 'moon.mod', 'LICENSE'])
+      cpSync(join(root, part), join(work, 'texture', part), { recursive: true })
+    writeFileSync(join(work, 'moon.work'), 'members = ["./texture", "./client"]\n')
+  }
   for (const part of ['moon.mod', 'moon.pkg', 'adapter.mbt', 'adapter_wbtest.mbt', 'js/moon.pkg', 'js/host.mbt'])
-    cpSync(join(dir, part), join(work, 'client', part))
-  writeFileSync(join(work, 'moon.work'), 'members = ["./texture", "./client"]\n')
-  moon('check', 'client', '--target', 'js', '--deny-warn')
-  moon('fmt', 'client', '--check')
+    cpSync(join(dir, part), join(client, part))
+  moon('check', ...scope, '--target', 'js', '--deny-warn')
+  if (registry) verifySources()
+  moon('fmt', ...scope, '--check')
   for (const target of all ? ['js', 'wasm', 'wasm-gc', 'native'] : ['js']) {
     console.log('moongltf example on', target)
-    moon('test', 'client', '--target', target, '--frozen', '--deny-warn')
+    moon('test', ...scope, '--target', target, '--frozen', '--deny-warn')
   }
-  moon('build', 'client/js', '--target', 'js', '--release', '--frozen', '--deny-warn')
-  const file = join(work, '_build/js/release/build/demo/moontexture_gltf/js/js.js')
+  moon('build', registry ? 'js' : 'client/js', '--target', 'js', '--release', '--frozen', '--deny-warn')
+  const file = join(work, '_build/js/release/build', registry ? '' : 'demo/moontexture_gltf', 'js/js.js')
   const api = await import(pathToFileURL(file).href)
   demo(api)
   if (samples) models(api, samples)
