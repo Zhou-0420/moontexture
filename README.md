@@ -13,6 +13,8 @@ MoonTexture is a MoonBit library for reading KTX2 textures. It decodes UASTC LDR
 
 These are two captures from the same camera in Amazon Lumberyard Bistro. The original files each have one level. We prepared smaller levels offline, then let MoonTexture choose one per texture at runtime. The limit counts selected pixels. Total GPU memory also includes geometry, framebuffers and driver allocations. [Scene credits and detail comparison](showcase/README.md) · [Saved results](docs/results/quality.csv)
 
+**What if all methods have the same mips?** [Replay 96 budget decisions without a GPU](examples/budget/README.md). At 32 MiB our standard demo produced lower mean RGB error than a shared scale in 11 of 12 views and tied once. At 128 MiB it made fewer uploads but had slightly higher mean error.
+
 ## Run a preview
 
 This is a **local 0.5.0 release candidate**. Start in the repository root. The first MoonBit build resolves dependencies.

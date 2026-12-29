@@ -20,6 +20,10 @@ try {
     if ($LASTEXITCODE){throw 'Async loader tests failed'}
     & node docs/results/check.mjs
     if ($LASTEXITCODE){throw 'Measurement check failed'}
+    if (Test-Path -LiteralPath 'examples/budget/replay.mjs') {
+      & node examples/budget/replay.mjs
+      if ($LASTEXITCODE){throw 'Texture budget replay failed'}
+    }
     if (Test-Path -LiteralPath 'examples/lab/replay.mjs') {
       & node examples/lab/replay.mjs
       if ($LASTEXITCODE){throw 'Pixel comparison failed'}
