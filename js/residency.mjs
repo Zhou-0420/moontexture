@@ -164,10 +164,15 @@ export class TextureResidency {
   }
   // A call describes the entire visible set, including all shared instances.
   // New views supersede old reads. Identical in-flight plans share one promise.
-  update(views, { signal } = {}) {
+  // movingEdge > 0 defers detail while the camera moves. An explicit zero
+  // restores full demand without hysteresis. Omit for normal operation.
+  update(views, { signal, movingEdge } = {}) {
     try {
       if (this.#locked) throw Error('mutation during GPU commit')
       checkSignal(signal)
+      if (movingEdge !== undefined) int(movingEdge, 0, 4096, 'invalid moving edge')
+      if (movingEdge && typeof this.#decoder.planPreview !== 'function')
+        throw TypeError('moving previews require a decoder with planPreview')
       const list = normalize(views)
       const req = new Int32Array(list.length * 6)
       for (const [i, { key:k, pixels, priority }] of list.entries()) {
@@ -176,7 +181,9 @@ export class TextureResidency {
         req[j] = k.width; req[j+1] = k.height; req[j+2] = k.levels
         req[j+3] = pixels; req[j+4] = same(prev,k) ? prev.index : -1; req[j+5] = priority
       }
-      const plan = this.#decoder.planResidency(req, this.#limit, this.#batch, this.#band)
+      const plan = movingEdge
+        ? this.#decoder.planPreview(req, this.#limit, this.#batch, movingEdge)
+        : this.#decoder.planResidency(req, this.#limit, this.#batch, movingEdge === 0 ? 0 : this.#band)
       if (plan.length !== 4 + 2 * list.length) throw Error('invalid residency plan')
       const targets = new Map(), shrink = [], first = [], improve = []
       const missing = [], limited = []
@@ -192,7 +199,7 @@ export class TextureResidency {
           else if (old.index < index) shrink.push(job)
         } else {
           let start = index
-          if (this.#preview) {
+          if (this.#preview && !movingEdge) {
             while (start + 1 < k.levels && (Math.max(k.width, k.height) >> start) > this.#preview) start++
           }
           if (start !== index) {

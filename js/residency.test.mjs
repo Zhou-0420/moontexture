@@ -11,6 +11,35 @@ const bytes = Uint8Array.from(hex.match(/\\x[\da-f]{2}/gi),s=>parseInt(s.slice(2
 const file = new Blob([bytes])
 const view = (id,pixels,rev='1') => ({ source:blobSource(id,rev,file), width:32,height:32,levels:6,pixels })
 const abort = {name:'AbortError'}
+test('motion requests one preview per new texture and converges at rest',async()=>{
+  const {r,log}=setup({preview:4})
+  const views=[view('a',32),view('b',16)]
+  const a=await r.update(views,{movingEdge:9})
+  assert.deepEqual(log,[['a',2,'1'],['b',2,'1']])
+  assert.deepEqual(a.limited,['a','b'])
+  assert.equal(a.uploadBytes,512)
+  assert.equal((await r.update(views,{movingEdge:8})).uploaded,0)
+  await r.update(views,{movingEdge:0})
+  assert.equal(r.get('a').index,0)
+  assert.equal(r.get('b').index,1)
+  assert.equal((await r.update(views,{movingEdge:8})).uploaded,0)
+  r.clear()
+})
+test('explicit settle ignores hysteresis and invalid edges preserve good state',async()=>{
+  const {r}=setup({hysteresis:35})
+  await r.update([view('a',8)])
+  await r.update([view('a',9)])
+  assert.equal(r.get('a').index,2)
+  await r.update([view('a',9)],{movingEdge:0})
+  assert.equal(r.get('a').index,1)
+  for(const n of [-1,4097,0.25,null,NaN,Infinity,'32']) {
+    await assert.rejects(r.update([],{movingEdge:n}),RangeError)
+    assert.equal(r.get('a').index,1)
+  }
+  for(const n of [-1,0,4097])assert.equal(d.planPreview(new Int32Array(6),4096,4096,n).length,0)
+  assert.equal(d.planPreview(new Int32Array(4),4096,4096,128).length,0)
+  r.clear()
+})
 function setup(opts={}) {
   const loader = new TextureLoader(d), table = new Map(), log=[]
   let high = 0

@@ -25,6 +25,12 @@ pub fn choose_texture() -> @residency.Plan raise @residency.PlanError {
 - `desired` 给出计入切换余量后的期望层。`indices` 给出预算内实际选择，顺序与输入相同。先按重要程度及屏幕面积尝试装下最小层，再按重要程度、面积、像素成本和当前层逐级提高。分数相同按输入顺序。它是确定性的贪心算法。`-1` 表示释放或跳过，切勿将它当作层号传给解码器。
 - `skipped` 是预算连最小层也容纳不了的可见项数，`limited` 是已有图但低于目标清晰度的项数，`changed` 是与当前层不同的项数。非法参数会抛出 `InvalidOptions`、`InvalidDemand(从零开始的下标)` 或 `InvalidProjection`。
 
+## 镜头移动时先保证覆盖
+
+移动中可调用 `@residency.plan_preview(demands, max_bytes=budget, moving_edge=256)`。对于新贴图，尽量选择长边不超过 256 像素的已有层级。优先让画面里的物体都有贴图，再用剩余空间保留仍然可见的高清贴图。原文件层级不足时，最小层可能超过目标边长。需要严格限制每次处理的大小时设置 `max_level_bytes`，没有满足上限的层级时会跳过。预览返回的 `desired` 仍是完整需求。
+
+停止移动后使用 `@residency.plan(demands, max_bytes=budget, hysteresis=0)`，让最后的选图结果与走过的路径无关。浏览器的 `TextureResidency` 实例可以先调用 `await manager.update(views, { movingEdge: 256 })`，停下后调用 `await manager.update(views, { movingEdge: 0 })`。移动过程中对新图只做一次预览上传。省略参数保持原行为。请同时更新编译后的解码器和 JS 适配器。单独查看静态画面时宜直接加载目标清晰度，每次都先预览会增加工作量。
+
 ## 浏览器接入
 
 在支持 ES 模块、Worker 和 WebGL 2 的页面中使用。先构建 JS release，将生成的 `js.js` 改名为 `decoder.mjs`，与 `js/` 里的 `loader.mjs`、`worker.mjs`、`residency.mjs`、`webgl.mjs` 放到同一 HTTP 目录。下例也保存在试用包的 `example.mjs`。使用独立 Worker，避免和其他加载请求共用消息通道。

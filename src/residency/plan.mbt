@@ -127,6 +127,17 @@ pub fn plan(
   max_level_bytes~ : Int32 = 67108864,
   hysteresis~ : Int32 = 12,
 ) -> Plan raise PlanError {
+  allocate(demands, max_bytes, max_level_bytes, hysteresis, 0)
+}
+
+///|
+fn allocate(
+  demands : Array[Demand],
+  max_bytes : Int32,
+  max_level_bytes : Int32,
+  hysteresis : Int32,
+  moving_edge : Int32,
+) -> Plan raise PlanError {
   let count = demands.length()
   guard count <= 4096 &&
     max_bytes >= 0 &&
@@ -157,7 +168,12 @@ pub fn plan(
       d.priority <= 255 else {
       raise InvalidDemand(slot)
     }
-    let target = choose(d, hysteresis)
+    let mut target = choose(d, hysteresis)
+    if moving_edge > 0 && target >= 0 {
+      while target + 1 < d.levels && edge(d, target) > moving_edge {
+        target += 1
+      }
+    }
     desired[slot] = target
     if target != d.current {
       direct_changes += 1

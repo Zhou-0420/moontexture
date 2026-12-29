@@ -97,6 +97,14 @@ Submit each visible texture once, merging duplicate instances by maximum demand.
 
 A returned index of `-1` means skip or release. Draw a fallback if a visible item was skipped. A limited item has an image below the desired resolution. Count the selected pixels separately from geometry, driver memory, framebuffers and CPU caches. Validate text, cutout edges and repeating materials with your own camera. See the [planner interface](../../src/residency/pkg.generated.mbti).
 
+### While the camera is moving
+
+When new levels are unlikely to stay on screen, call `@residency.plan_preview(demands, max_bytes=budget, moving_edge=256)`. This favors coverage. It stops at a level no wider or taller than 256 texels, or the smallest available level if the chain ends early. It may retain an existing sharper texture if that costs no upload and fits the remaining budget. A short chain can exceed the preview edge. Set `max_level_bytes` for a hard per-level bound. A texture with no usable level may be skipped.
+
+After motion stops, call `@residency.plan(demands, max_bytes=budget, hysteresis=0)` to reach the same visible levels regardless of earlier views. A preview's `desired` indices still describe the full request. Use the existing `plan` defaults for a camera that jitters slightly but rarely travels.
+
+The JS equivalent on a `TextureResidency` instance is `await manager.update(views, { movingEdge: 256 })`, then `await manager.update(views, { movingEdge: 0 })` at rest. A positive edge bypasses the usual two-pass upload for new images. Omitting the option keeps the original behavior, including the configured hysteresis. Update the JS decoder and adapter together. An isolated still view should go straight to the settled request. Uploading an intermediate image before every still can increase total work.
+
 ## Serve JS modules
 
 Build with `moon build --target js --release`. Copy `_build/js/release/build/js/js.js` to your web directory as `decoder.mjs`. Copy `loader.mjs` from `js/` alongside it. For a render worker also copy `worker.mjs`, `residency.mjs` and `webgl.mjs`. Serve them as JavaScript modules over HTTP. Keep all files from the same build.

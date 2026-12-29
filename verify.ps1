@@ -23,6 +23,8 @@ try {
     if (Test-Path -LiteralPath 'examples/budget/replay.mjs') {
       & node examples/budget/replay.mjs
       if ($LASTEXITCODE){throw 'Texture budget replay failed'}
+      & node examples/budget/motion.mjs
+      if ($LASTEXITCODE){throw 'Motion replay failed'}
     }
     if (Test-Path -LiteralPath 'examples/lab/replay.mjs') {
       & node examples/lab/replay.mjs

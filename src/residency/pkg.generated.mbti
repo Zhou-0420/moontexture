@@ -8,6 +8,8 @@ import {
 // Values
 pub fn plan(Array[Demand], max_bytes~ : Int32, max_level_bytes? : Int32, hysteresis? : Int32) -> Plan raise PlanError
 
+pub fn plan_preview(Array[Demand], max_bytes~ : Int32, moving_edge? : Int32, max_level_bytes? : Int32) -> Plan raise PlanError
+
 pub fn projected(Double, Double, Double, density? : Double) -> Int32 raise PlanError
 
 // Errors

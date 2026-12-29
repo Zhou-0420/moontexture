@@ -39,6 +39,8 @@ pub fn lru_cache(Int32, Int32, Int32) -> @cache.Cache
 
 pub fn pixels(ResultImage) -> Bytes
 
+pub fn plan_preview(FixedArray[Int32], Int32, Int32, Int32) -> FixedArray[Int32]
+
 pub fn plan_residency(FixedArray[Int32], Int32, Int32, Int32) -> FixedArray[Int32]
 
 pub fn prefetch_size(Ticket, Int32, Int32, Int32) -> Int32

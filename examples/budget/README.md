@@ -27,6 +27,18 @@ We prepared smaller levels offline. Every policy uses the same 207 available tex
 
 At 32 MiB, standard had lower mean absolute RGB error than scale in 11 views and tied once. It read 5.9% more data. At 128 MiB, standard had **higher** mean error than scale (2.049 vs 2.017) but needed 211 fewer uploads. The simplest uniform policy read the fewest bytes at both limits. Choose based on the bottleneck. An upload count does not measure frame time.
 
+## How much does a stop cost?
+
+Run `node examples/budget/motion.mjs` after the same build. It compares settling every view directly with requesting a 256-texel preview in motion and settling only at designated stops. Both paths use 4 MiB standby and zero hysteresis at rest. A check compares the exact visible indices at every stop. Each request finishes before the next one begins, so these are logical GPU upload bytes including previews. They do not predict elapsed time or network traffic.
+
+| Route and stop interval | 32 MiB direct → preview + settle | 128 MiB direct → preview + settle |
+| --- | ---: | ---: |
+| Forward, every fourth view | 300.22 → 150.03 MiB | 887.34 → 255.15 MiB |
+| Reverse, every third view | 299.78 → 177.32 MiB | 885.84 → 329.02 MiB |
+| Forward, every view | 300.22 → 375.08 MiB | 887.34 → 902.84 MiB |
+
+The intermediate views may be less detailed. With a 128 MiB budget, 269 of 1,090 visible texture requests on the forward route were below full demand before settling, compared with 14 on the direct path. Going straight to the final levels is cheaper for isolated still views.
+
 ## What the files contain
 
 [View trace](bistro.json) lists square texture widths in stable slot order. Each has a full chain down to 1×1. Each view lists visible triples of slot, requested long edge in texels and priority. Requests use 1.48× projected demand rounded up, with a small floor for items only found in a full-resolution visibility pass. The trace has no images, geometry, or paths to the original data.
