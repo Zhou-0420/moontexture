@@ -17,6 +17,8 @@ do
 done
 moon build --target js --release --frozen --deny-warn
 node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs js/camera.test.mjs
+node examples/budget/replay.mjs
+node examples/budget/motion.mjs
 node examples/lab/replay.mjs
 node examples/moongltf/check.mjs
 node docs/results/check.mjs
@@ -26,7 +28,9 @@ moon package --frozen --list
 python3 examples/package_check.py
 ```
 
-In PowerShell, run `./verify.ps1 -WithJS` then `python examples/package_check.py`. The second command checks documentation links in the archive and builds the English and Chinese MoonBit examples as an external consumer. Keep assertions enabled. The local source archive may warn about an unset repository field before a remote is configured.
+In PowerShell, run `./verify.ps1 -WithJS` then `python examples/package_check.py`. The second command checks documentation links, compiles the English and Chinese examples as an external consumer on four targets, then rebuilds the isolated archive for the JS tests. Keep assertions enabled.
+
+After a version is available on Mooncakes, repeat with `python examples/package_check.py --registry` in a checkout of that version. The consumer has no local workspace override. It checks the selected source and version with `moon tree --json` and compares every packaged file with the installed copy. The test creates an empty project and can reuse MoonBit's system cache. A successful archive check does not establish registry availability.
 
 ## Scope a change
 

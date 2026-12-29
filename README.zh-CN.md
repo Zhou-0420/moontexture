@@ -4,7 +4,7 @@
 
 MoonTexture 可以从一张 KTX2 纹理里先读小图，镜头靠近时再解出细节。它把解码后的像素和压缩数据分开缓存，让开发者自己决定内存优先用来省解码，还是省重复读取。
 
-**0.5.0 本地候选版**　`Zhou-0420/moontexture` 尚未发布到 Mooncakes。支持 JS、Wasm、Wasm GC 和 Native。核心解码、缓存和视距选层都使用 MoonBit，无需外部转码程序。浏览器端另有可选的异步加载器、Worker 和 WebGL 2 适配器。
+**0.6.0**　[源码与示例](https://github.com/Zhou-0420/moontexture)提供完整工作区。支持 JS、Wasm、Wasm GC 和 Native。核心解码、缓存和视距选层都使用 MoonBit，无需外部转码程序。浏览器端另有可选的异步加载器、Worker 和 WebGL 2 适配器。
 
 [文件与分段读取](docs/API.md) · [加载与缓存](docs/CACHE.md) · [联网预读与重试](docs/NETWORK.md) · [按视距选层与显存预算](docs/RESIDENCY.md) · [验证](docs/TESTING.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 
@@ -25,7 +25,7 @@ members = ["./MoonTexture", "./app"]
 ```moonbit
 // app/moon.mod
 name = "demo/reader"
-import { "Zhou-0420/moontexture@0.5.0", }
+import { "Zhou-0420/moontexture@0.6.0", }
 ```
 
 ```moonbit
@@ -66,6 +66,10 @@ pub fn load_original(
 - 每边最大 4096 像素。默认最多 64 MiB 的单层 RGBA 输出。元数据前缀上限为 1 MiB，单层编码数据上限为 24 MiB。像素缓存默认 32 MiB，单独限制元数据数量。大图可按次解码而不驻留。
 - `Zhou-0420/moontexture/uastc` 只处理原始 UASTC LDR 图块，只依赖 MoonBit 标准库。KTX2 容器路径依赖 MipRelay 0.6.0。
 - 暂不覆盖 UASTC HDR、ETC1S 双通道 RRR+GGG、外部码表、视频、数组、立方体、非 rd 方向和通道重排。无编码、颜色空间转换、预乘或 GPU 压缩格式转码。预算按一张贴图保留一层 RGBA8 计算，不限制驱动和整个进程的内存。缓存仅在内存中保留本次运行用到的元数据、像素与可选压缩数据，普通 PNG、JPEG 可交给现有引擎处理。
+
+## 从 0.5.0 升级
+
+原有调用方式继续有效。镜头快速移动时可用 `@residency.plan_preview`，停下后再恢复细节。浏览器项目可选 [CameraStream 自动调节](docs/RESIDENCY.md#自动判断移动和停稳)。移动时少传高清图可能使一部分物体暂时模糊，单张静态图直接按目标清晰度加载就好。
 
 ## 从 0.4.0 升级
 

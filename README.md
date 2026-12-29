@@ -17,7 +17,7 @@ These are two captures from the same camera in Amazon Lumberyard Bistro. The ori
 
 ## Run a preview
 
-This is a **local 0.5.0 release candidate**. Start in the repository root. The first MoonBit build resolves dependencies.
+This is a **0.6.0 preview**. Start in the repository root. The first MoonBit build resolves dependencies.
 
 ```sh
 moon run src/cmd/preview --target js

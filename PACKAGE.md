@@ -4,7 +4,7 @@
 
 Read one mip of a KTX2 texture in MoonBit. Decode UASTC LDR or static ETC1S to RGBA8, keep frequently used pixels and optionally cache encoded levels to save repeat reads. The library targets JS, Wasm, Wasm GC and native. Browser adapters add a worker and WebGL 2 uploads.
 
-**0.5.0 · local candidate.** Use this source tree until a registry release is available. The decoder requires no native transcoder or external process. [MipRelay](https://github.com/JQ-ai-nb/miprelay/tree/1f310531686582b4da52b5aeb24d652166d375ed) handles KTX2 indexing and outer decompression.
+**0.6.0** · [Source and runnable examples](https://github.com/Zhou-0420/moontexture). The workspace instructions below work with a local copy of the module. The decoder requires no native transcoder or external process. [MipRelay](https://github.com/JQ-ai-nb/miprelay/tree/1f310531686582b4da52b5aeb24d652166d375ed) handles KTX2 indexing and outer decompression.
 
 ## Run the preview
 
@@ -21,7 +21,7 @@ members = ["./MoonTexture", "./app"]
 ```moonbit
 // app/moon.mod
 name = "demo/reader"
-import { "Zhou-0420/moontexture@0.5.0", }
+import { "Zhou-0420/moontexture@0.6.0", }
 ```
 
 ```moonbit

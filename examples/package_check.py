@@ -1,4 +1,6 @@
-"""Verify the module ZIP through the published documentation. Run after moon package."""
+"""Test a local ZIP or compare a fresh registry consumer to that exact ZIP."""
+import argparse
+import json
 import re
 import subprocess
 import tempfile
@@ -14,7 +16,8 @@ def snippets(path):
 
 def extract(archive, library):
     required = {'moon.mod', 'PACKAGE.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md',
-                'src/js/bridge.mbt', 'js/worker.mjs', 'docs/en/GUIDE.md'}
+                'src/js/bridge.mbt', 'js/worker.mjs', 'docs/en/GUIDE.md',
+                'src/residency/motion.mbt', 'js/camera.mjs', 'js/camera.test.mjs'}
     seen = set()
     with zipfile.ZipFile(archive) as z:
         for item in z.infolist():
@@ -35,6 +38,7 @@ def extract(archive, library):
     assert not required.difference(map(str, seen))
     assert PurePosixPath('README.md') not in seen
     assert 'readme = "PACKAGE.md"' in (library / 'moon.mod').read_text('utf-8')
+    assert 'repository = "https://github.com/Zhou-0420/moontexture"' in (library / 'moon.mod').read_text('utf-8')
     for path in library.rglob('*.md'):
         for ref in re.findall(r'\]\(([^)]+)\)', path.read_text('utf-8')):
             url = ref.split('#', 1)[0]
@@ -42,7 +46,21 @@ def extract(archive, library):
                 assert (path.parent / url).is_file(), (path.name, url)
 
 
-def exercise(folder):
+def verify_registry(app, lib, version):
+    tree = json.loads(subprocess.check_output(['moon', 'tree', '--json'], cwd=app))
+    modules = [m for m in tree['modules'] if m['name'] == 'Zhou-0420/moontexture']
+    assert len(modules) == 1, modules
+    found = modules[0]
+    assert found['source']['kind'] == 'registry', found
+    assert found['version'] == version, found
+    installed = app / '.mooncakes' / 'Zhou-0420' / 'moontexture'
+    files = [p.relative_to(lib) for p in lib.rglob('*') if p.is_file()]
+    for name in files:
+        assert (installed / name).read_bytes() == (lib / name).read_bytes(), str(name)
+    print(f'Matched {len(files)} archive files in registry dependency {version}', flush=True)
+
+
+def exercise(folder, registry):
     app = folder / 'app'
     lib = folder / 'MoonTexture'
     app.mkdir()
@@ -56,7 +74,9 @@ def exercise(folder):
                      for name in ['API', 'NETWORK', 'CACHE', 'RESIDENCY']]
     pkg = pkg.replace('import {', 'import {\n  "Zhou-0420/moontexture/residency",')
     sample = re.search(r'let sample : Bytes = (b".*")', (lib / 'src/cmd/preview/main.mbt').read_text('utf-8'))[1]
-    (folder / 'moon.work').write_text('members = ["./app", "./MoonTexture"]\n', encoding='utf-8')
+    assert 'Zhou-0420/moontexture@' + version + '"' in mod
+    if not registry:
+        (folder / 'moon.work').write_text('members = ["./app", "./MoonTexture"]\n', encoding='utf-8')
     (app / 'moon.mod').write_text(mod, encoding='utf-8')
     (app / 'moon.pkg').write_text(pkg, encoding='utf-8')
     (app / 'main.mbt').write_text('\n///|\n'.join([main, *parts]), encoding='utf-8')
@@ -94,15 +114,55 @@ test "read the preview using the documented public API" {
   assert_eq(shared.stats().decodes, 1)
   assert_true(@mt.decode(file, 5).pixels == b"\\x80\\x82\\xfa\\xff")
 }
+
+///|
+test "camera motion keeps an existing sharp image and refines the new one at rest" {
+  let item : @residency.Demand = {
+    width: 1024, height: 1024, levels: 11,
+    pixels: 512, current: -1, priority: 1,
+  }
+  let moving = @residency.plan_preview(
+    [{ ..item, current: 1 }, item], max_bytes=2097152, moving_edge=128,
+  )
+  assert_true(moving.indices == [1, 3])
+  assert_eq(moving.bytes, 1114112)
+  let stopped = @residency.plan(
+    [{ ..item, current: 1 }, { ..item, current: 3 }],
+    max_bytes=2097152, hysteresis=0,
+  )
+  assert_true(stopped.indices == [1, 1])
+  assert_eq(stopped.bytes, 2097152)
+}
 ''', encoding='utf-8')
     for target in ('js', 'wasm', 'wasm-gc', 'native'):
         options = [] if target == 'js' else ['--frozen']
         print('Documentation consumer on ' + target, flush=True)
-        subprocess.run(['moon', 'test', 'app', '--target', target, '--deny-warn', *options], cwd=folder, check=True)
+        command = ['moon', 'test'] + ([] if registry else ['app'])
+        subprocess.run([*command, '--target', target, '--deny-warn', *options],
+                       cwd=app if registry else folder, check=True)
+        if registry and target == 'js':
+            verify_registry(app, lib, version)
+
+
+def verify_adapters(folder):
+    # Build in isolation so no compiled JS, local workspace or Git-only
+    # example can accidentally satisfy a missing dependency in the package.
+    version = re.search(r'^version\s*=\s*"([^"]+)"', (ROOT / 'moon.mod').read_text('utf-8'), re.M)[1]
+    extract(ROOT / '_build' / 'publish' / ('Zhou-0420-moontexture-' + version + '.zip'), folder)
+    subprocess.run(['moon', 'build', '--target', 'js', '--release', '--deny-warn'], cwd=folder, check=True)
+    tests = sorted(str(p.relative_to(folder)) for p in (folder / 'js').glob('*.test.mjs'))
+    assert len(tests) >= 4
+    subprocess.run(['node', '--test', *tests], cwd=folder, check=True)
 
 
 if __name__ == '__main__':
     if not __debug__:
         raise RuntimeError('Run without -O to keep assertions enabled')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--registry', action='store_true',
+                        help='Require the exact module from Mooncakes in a new consumer project')
+    args = parser.parse_args()
     with tempfile.TemporaryDirectory(prefix='moontexture-') as temp:
-        exercise(Path(temp).resolve())
+        exercise(Path(temp).resolve(), args.registry)
+    with tempfile.TemporaryDirectory(prefix='moontexture-js-') as temp:
+        verify_adapters(Path(temp).resolve())

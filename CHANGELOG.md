@@ -4,7 +4,13 @@
 
 These entries track local development. The first five prototypes predate the first Git commit.
 
-## 0.5.0 · Unreleased
+## 0.6.0
+
+- Use `residency.plan_preview` to limit newly requested detail while retaining sharper resident levels in spare space. Request zero hysteresis at rest for a reproducible final view.
+- The JS residency adapter accepts `movingEdge`. The optional `CameraStream` handles camera events, slow reads, cancellation and automatic refinement. Rebuild the JS module together with its adapters.
+- The Git checkout includes a 12-view budget replay and a motion comparison. The isolated archive test now builds the JS package and exercises a four-target consumer, including camera motion.
+
+## 0.5.0 · Preview
 
 - Plan the initial read with `Texture::prefetch_size` and per-level hints from `js/hints.mjs`.
 - Set a separate cache budget for encoded levels with `max_encoded_bytes`. Use `resize_encoded` and `restore` to change capacity or reuse validated bytes. Five `encoded_` counters record this work.
