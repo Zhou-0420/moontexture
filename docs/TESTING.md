@@ -1,6 +1,6 @@
 # 验证范围
 
-Windows、MoonBit 1.0 RC3、Node.js 24.21.0。执行根目录的 `./verify.ps1` 可在本地检查、测试四个后端、构建 ESM、生成接口文件及源码包。传 `-WithJS` 还会运行 `node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs`。首次构建需要解析 MoonBit 依赖，内置测试无需额外下载贴图或参考解码器。
+Windows、MoonBit 1.0 RC3、Node.js 24.21.0。执行根目录的 `./verify.ps1` 可在本地检查、测试四个后端、构建 ESM、生成接口文件及源码包。传 `-WithJS` 还会运行 `node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs js/camera.test.mjs`。首次构建需要解析 MoonBit 依赖，内置测试无需额外下载贴图或参考解码器。
 
 - UASTC 原始图块为每种模式准备一个由独立实现核对过的向量。覆盖非整块边缘、非法尺寸、截断、坏图块坐标。CarConcept 的 Rib_N 用于比较整文件和按区间读取，并检查损坏的 Zstd 数据。
 - ETC1S 的 RGB 和独立透明度测试使用 StainedGlassLamp 的灯架、格栅前缀与选定图层。另有共享码表、截断、预算和错误编码的测试。

@@ -39,6 +39,21 @@ Run `node examples/budget/motion.mjs` after the same build. It compares settling
 
 The intermediate views may be less detailed. With a 128 MiB budget, 269 of 1,090 visible texture requests on the forward route were below full demand before settling, compared with 14 on the direct path. Going straight to the final levels is cheaper for isolated still views.
 
+The [WebGL stop test](stops.csv) recorded uploads and frame errors on the same twelve views. In the forward runs, the replay also checks each upload byte count against that recording. After settling, the archived full-frame errors matched direct loading at all 24 individual stops and all six every-fourth stops. In the 128 MiB every-fourth run the mean error over all twelve final frames of the route was 3.027, up from 1.969, since eight views stayed at preview detail. This is the price of temporarily deferring detail.
+
+## When changes arrive faster than reads
+
+[CameraStream](../../js/camera.mjs) keeps a running preview and the newest waiting demand for the same ordered texture inventory. A new asset version interrupts the old one. Run `node --test js/camera.test.mjs` to exercise prioritization, cancellation, recovery, quiet time and 120 demand changes during one delayed read.
+
+In a separate [local HTTP test](streaming.csv), the input was 31 views, 110 ms apart, traversing views 4 to 9 and back three times. We sampled how many textures the incoming view already had immediately before each change, excluding the first empty view. The denominator is 1,590 visible requests over 30 changes. This measures count, not screen area, sharpness or frame rate. Each upload was checked against a reference digest in a Node consumer. No GPU was timed.
+
+| Median of three runs | First upload | Already present | Final wait after last change | Texture bodies served |
+| --- | ---: | ---: | ---: | ---: |
+| Replace each request immediately | 2.71 s | 11.6% | 1.23 s | 6.48 MiB |
+| Queue the latest demand | 0.96 s | 63.8% | 1.17 s | 7.67 MiB |
+
+Both paths had 32 MiB of texture space, 4 MiB of standby within that budget and a simulated 40 Mbit/s loopback server with 35–45 ms delay. Replacement requested 256-texel previews and settled directly on the last view. The queued path used explicit motion events, automatic preview sizing and a 180 ms quiet interval including the last view. All six runs finished on the same visible mip indices. The combined policy delivered more previews and served 18.3% more bytes. These timings describe a particular trace and machine. They are not an isolated estimate of queueing alone. The archived network experiment requires assets outside this checkout.
+
 ## What the files contain
 
 [View trace](bistro.json) lists square texture widths in stable slot order. Each has a full chain down to 1×1. Each view lists visible triples of slot, requested long edge in texels and priority. Requests use 1.48× projected demand rounded up, with a small floor for items only found in a full-resolution visibility pass. The trace has no images, geometry, or paths to the original data.

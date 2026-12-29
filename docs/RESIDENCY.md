@@ -31,6 +31,14 @@ pub fn choose_texture() -> @residency.Plan raise @residency.PlanError {
 
 停止移动后使用 `@residency.plan(demands, max_bytes=budget, hysteresis=0)`，让最后的选图结果与走过的路径无关。浏览器的 `TextureResidency` 实例可以先调用 `await manager.update(views, { movingEdge: 256 })`，停下后调用 `await manager.update(views, { movingEdge: 0 })`。移动过程中对新图只做一次预览上传。省略参数保持原行为。请同时更新编译后的解码器和 JS 适配器。单独查看静态画面时宜直接加载目标清晰度，每次都先预览会增加工作量。
 
+## 自动判断移动和停稳
+
+把 `js/camera.mjs` 与其他适配器一起复制。创建一次 `new CameraStream(manager)`，让它独占一个 `TextureResidency`。每次相机变化时发送完整视图，连续移动期间不必等上一次读取完成。见[使用示例](en/GUIDE.md#let-a-camera-choose-when-to-settle)。
+
+第一次查看直接按最终需求加载。180 毫秒内有连续变化时，新图优先尝试长边 256 像素的预览。停止输入且预览完成后恢复细节。带上传的更新耗时达到 120 毫秒时，下次移动目标降到 128，连续两次有上传且耗时小于 60 毫秒后恢复。它测到的耗时包含解码、上传和宿主回调，不可当作网速。若已经知道用户在拖动或只查看静态画面，可给 `update` 传入 `{motion:'moving'}` 或 `{motion:'still'}`。
+
+纹理顺序和版本固定时，保留正在处理的一次预览和最新的一份需求，避免慢网下频繁取消导致一直没有图片。隐藏项的 `pixels` 设为零，远程读取配置超时，来源描述不可原地修改。旧调用可能收到 `AbortError`，新调用的最终结果以 `final` 为准。关闭时调用 `stream.close()`。
+
 ## 浏览器接入
 
 在支持 ES 模块、Worker 和 WebGL 2 的页面中使用。先构建 JS release，将生成的 `js.js` 改名为 `decoder.mjs`，与 `js/` 里的 `loader.mjs`、`worker.mjs`、`residency.mjs`、`webgl.mjs` 放到同一 HTTP 目录。下例也保存在试用包的 `example.mjs`。使用独立 Worker，避免和其他加载请求共用消息通道。

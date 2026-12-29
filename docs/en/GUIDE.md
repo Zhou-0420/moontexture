@@ -105,6 +105,31 @@ After motion stops, call `@residency.plan(demands, max_bytes=budget, hysteresis=
 
 The JS equivalent on a `TextureResidency` instance is `await manager.update(views, { movingEdge: 256 })`, then `await manager.update(views, { movingEdge: 0 })` at rest. A positive edge bypasses the usual two-pass upload for new images. Omitting the option keeps the original behavior, including the configured hysteresis. Update the JS decoder and adapter together. An isolated still view should go straight to the settled request. Uploading an intermediate image before every still can increase total work.
 
+### Let a camera choose when to settle
+
+For an event-driven viewer, copy `js/camera.mjs` with the other adapters. Wrap a fresh `TextureResidency` instance once. Send a complete snapshot on camera changes. Do not block input on the returned promise.
+
+```js
+import { CameraStream } from './camera.mjs'
+
+export function follow(manager, draw, report) {
+  const stream = new CameraStream(manager)
+  const onPreview = () => draw()
+  return {
+    move(views, motion = 'auto') {
+      stream.update(views, { motion, onPreview }).then(() => draw()).catch(error => {
+        if (error.name !== 'AbortError') report(error)
+      })
+    },
+    close() { stream.close() }
+  }
+}
+```
+
+The first event after a pause goes straight to full demand. Events less than 180 ms apart use a 256-texel moving target, then settle after the last event and the active preview. Pass `motion: 'moving'` for a known drag or `'still'` for an isolated jump. The moving target falls to 128 after an update with uploads taking at least 120 ms. Two nonempty updates under 60 ms restore it. This includes decoding, upload and host callbacks, so a slow device can trigger the same behavior as a slow connection. Override with `settleMs`, `movingEdge`, `reducedEdge` or `slowMs`.
+
+Keep the same ordered texture inventory and set invisible entries to zero pixels. The current preview can then complete while newer demands replace one waiting snapshot. This avoids continuously restarting slow reads. A changed texture revision or cancellation signal cannot wait behind that preview. Keep sources immutable and set timeouts on remote reads. Identical pending calls with the same options share a promise. Superseded calls reject with `AbortError`. The winning call resolves to `{ preview, final }`. Preview may be absent. Use `stream.cancel()` to interrupt pending work without freeing committed levels. After `stream.close()`, make a fresh manager and stream.
+
 ## Serve JS modules
 
 Build with `moon build --target js --release`. Copy `_build/js/release/build/js/js.js` to your web directory as `decoder.mjs`. Copy `loader.mjs` from `js/` alongside it. For a render worker also copy `worker.mjs`, `residency.mjs` and `webgl.mjs`. Serve them as JavaScript modules over HTTP. Keep all files from the same build.

@@ -16,7 +16,7 @@ do
   moon run src/cmd/preview --target "$target" --frozen --deny-warn
 done
 moon build --target js --release --frozen --deny-warn
-node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs
+node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs js/camera.test.mjs
 node examples/lab/replay.mjs
 node examples/moongltf/check.mjs
 node docs/results/check.mjs

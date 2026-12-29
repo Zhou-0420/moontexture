@@ -16,7 +16,7 @@ try {
   & moon build --target js --release --frozen --deny-warn
   if ($LASTEXITCODE){throw 'JS build failed'}
   if ($WithJS) {
-    & node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs
+    & node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs js/camera.test.mjs
     if ($LASTEXITCODE){throw 'Async loader tests failed'}
     & node docs/results/check.mjs
     if ($LASTEXITCODE){throw 'Measurement check failed'}

@@ -44,6 +44,7 @@ Open the printed loopback URL. Switch samples and choose a resolution. Click **L
 | Decode one image in a MoonBit program | [Local workspace and two functions](PACKAGE.md) |
 | Read a slice from disk or a server | [Range reads and validation](docs/en/GUIDE.md#read-a-mip-from-a-range-source) |
 | Limit memory as a camera moves | [Residency and WebGL 2](docs/en/GUIDE.md#fit-a-view-into-memory) |
+| Show previews while moving and refine after a pause | [CameraStream](docs/en/GUIDE.md#let-a-camera-choose-when-to-settle) · [Stop and network costs](examples/budget/README.md#how-much-does-a-stop-cost) |
 | Follow a glTF material to a KTX2 image | [Downstream example using unmodified moongltf 0.2.2](examples/moongltf/README.md) |
 | Check pixel output on five public models | [604 levels and two independent scripts](examples/corpus/README.md) |
 | Inspect route timings or network overhead | [Raw data, calculations and limits](docs/en/BENCHMARKS.md) |
