@@ -6,6 +6,12 @@ MoonTexture is a MoonBit library for reading KTX2 textures. It decodes UASTC LDR
 
 [简体中文](README.zh-CN.md) · [Use in a project](PACKAGE.md) · [Integration guide](docs/en/GUIDE.md) · [Measurements](docs/en/BENCHMARKS.md) · [Changes](CHANGELOG.md)
 
+**Stable 0.6.0** · [Verify the library](#verify-060) · [Mooncakes](https://mooncakes.io/docs/Zhou-0420/moontexture@0.6.0) · [CI](https://github.com/Zhou-0420/moontexture/actions/workflows/check.yml?query=branch%3Amain)
+
+**Preview 0.7.0-rc.1** · [Rotate the lamp](https://zhou-0420.github.io/moontexture/?lang=en) · [Try your own GLB locally](https://github.com/Zhou-0420/moontexture/releases/tag/v0.7.0-rc.1) · [Give feedback](https://github.com/Zhou-0420/moontexture/issues/2)
+
+Select **128**, then **Load again**. The default cache should reuse all eight maps. Switch it off and repeat. The page uses an embedded model and the candidate's moongltf 0.3.0 example. The commands below use stable 0.6.0.
+
 | Original files under a 128 MiB limit | Prepared mips under the same limit |
 | --- | --- |
 | ![Bistro street with missing surfaces when only full textures fit](showcase/capped-0.png) | ![Same view with visible surfaces filled by selecting smaller mips](showcase/detail-0.png) |
@@ -59,6 +65,24 @@ node examples/lab/serve.mjs
 ```
 
 Open the printed loopback URL. Switch samples and choose a resolution. Click **Load again** to see whether the loader reused pixels, decoded cached bytes or read the source. Each sample has 11 levels with independent pixel digests. [How the replay works](examples/lab/README.md)
+
+## Verify 0.6.0
+
+Use a checkout of `main`, MoonBit (`moonc` 1.0.0-rc3 as tested) and Node 24. Run from the repository root. The first build needs registry access. CI sets `MOON_REGISTRY_API=1`.
+
+```sh
+moon check --target js --deny-warn
+moon test --target js --deny-warn
+moon build --target js --release --deny-warn
+node examples/lab/replay.mjs
+node examples/budget/motion.mjs
+node examples/budget/replay.mjs
+node examples/moongltf/check.mjs --registry
+```
+
+- **Pixels and cache.** The lab compares all 11 levels of each of two ETC1S textures with reference hashes. [Core tests](src) also cover UASTC LDR, truncated inputs and cache limits.
+- **Motion and memory.** The motion replay checks how the planner restores detail at rest. The budget replay checks 96 decisions against recorded views at 32 and 128 MiB. The limit applies to texture payloads. Timings labelled “Archived” come from earlier runs.
+- **Downstream use.** The last command resolves MoonTexture 0.6.0 and moongltf 0.2.2 from Mooncakes in a separate project and checks 11 base-color levels. [CI steps](.github/workflows/check.yml) also run core tests and the preview on JS, Wasm, Wasm GC and native.
 
 ## Pick an entry point
 
