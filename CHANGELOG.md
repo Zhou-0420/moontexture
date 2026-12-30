@@ -4,10 +4,11 @@
 
 These entries track local development. The first five prototypes predate the first Git commit.
 
-## Unreleased
+## 0.7.0-rc.1 · local release candidate
 
 - Add opt-in deferred ETC1S tables via `index_prefix`, `Cache::index`, `deferEtc1s` and a worker catalog request. Eager opening remains available and is still the default. Rebuild the JS decoder together with the adapters.
 - Adjust the default reuse policy for large first-touch levels and age protected images by decoded volume as well as access count. Strict LRU is unchanged.
+- Add a separate example for unmodified moongltf 0.3.0 and moonimage 0.5.0. It consumes an existing document, selects five material map roles, handles GLB and external images, hands core images back to the host and checks pixel and encoded cache reuse. The example adds no library dependency. The 0.2.2 example stays available for compatibility.
 - Extend the corpus and lab checks with deferred decoding, low-budget admissions and a replay of catalog and focus workloads.
 
 ## 0.6.0

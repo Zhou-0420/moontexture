@@ -4,11 +4,15 @@
 
 MoonTexture 可以从一张 KTX2 纹理里先读小图，镜头靠近时再解出细节。它把解码后的像素和压缩数据分开缓存，让开发者自己决定内存优先用来省解码，还是省重复读取。
 
-**0.6.0**　[源码与示例](https://github.com/Zhou-0420/moontexture)提供完整工作区。支持 JS、Wasm、Wasm GC 和 Native。核心解码、缓存和视距选层都使用 MoonBit，无需外部转码程序。浏览器端另有可选的异步加载器、Worker 和 WebGL 2 适配器。
+**0.7.0-rc.1 本地候选版**　已发布的稳定基线为 [0.6.0](https://mooncakes.io/docs/Zhou-0420/moontexture@0.6.0)。文中的工作区示例使用本地模块。支持 JS、Wasm、Wasm GC 和 Native。核心解码、缓存和视距选层都使用 MoonBit，无需外部转码程序。浏览器端另有可选的异步加载器、Worker 和 WebGL 2 适配器。
 
 [文件与分段读取](docs/API.md) · [加载与缓存](docs/CACHE.md) · [联网预读与重试](docs/NETWORK.md) · [按视距选层与显存预算](docs/RESIDENCY.md) · [验证](docs/TESTING.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 
 如果文件带有预先生成的低分辨率图层，可以先显示小图，再按镜头需要补齐细节。只有一层的文件仍能读取，但无法仅靠运行时选层节省这一层的解码开销。
+
+在只需列出纹理信息的场景，可以用 `index_prefix` 或 `Cache::index` 延后展开 ETC1S 解码表。索引成功后，损坏的码表仍可能在第一次解码时失败。需要尽早检查码表时请使用 `open_prefix` 或 `prepare`。更新 JS 适配器时请同时重新构建解码模块。
+
+完整源码里的 `node examples/moongltf03/check.mjs` 会在一个新工作区试用 moongltf 0.3.0 的 glTF 与 GLB 接入。该示例独立于核心包，解压 Mooncakes 模块时不包含它。
 
 ## 先运行一个例子
 
@@ -25,7 +29,7 @@ members = ["./MoonTexture", "./app"]
 ```moonbit
 // app/moon.mod
 name = "demo/reader"
-import { "Zhou-0420/moontexture@0.6.0", }
+import { "Zhou-0420/moontexture@0.7.0-rc.1", }
 ```
 
 ```moonbit

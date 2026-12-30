@@ -74,6 +74,7 @@ def exercise(folder, registry):
                      for name in ['API', 'NETWORK', 'CACHE', 'RESIDENCY']]
     pkg = pkg.replace('import {', 'import {\n  "Zhou-0420/moontexture/residency",')
     sample = re.search(r'let sample : Bytes = (b".*")', (lib / 'src/cmd/preview/main.mbt').read_text('utf-8'))[1]
+    prefix = re.search(r'let rgb : Bytes = (b".*")', (lib / 'src/etc1s_wbtest.mbt').read_text('utf-8'))[1]
     assert 'Zhou-0420/moontexture@' + version + '"' in mod
     if not registry:
         (folder / 'moon.work').write_text('members = ["./app", "./MoonTexture"]\n', encoding='utf-8')
@@ -113,6 +114,29 @@ test "read the preview using the documented public API" {
   assert_eq(shared.stats().hits, 1)
   assert_eq(shared.stats().decodes, 1)
   assert_true(@mt.decode(file, 5).pixels == b"\\x80\\x82\\xfa\\xff")
+}
+
+///|
+test "index and load an ETC1S mip from the extracted module" {
+  // StainedGlassLamp, Eric Chadwick and Wayfair LLC, CC BY 4.0.
+  let prefix = ''' + prefix + '''
+  let key : @cache.Asset = { id: "small", revision: "a", size: 17224UL }
+  let store = @cache.Cache::new(max_bytes=4)
+  let f = store.index(key, prefix[:])
+  assert_true(store.pending_bytes() > 0UL)
+  assert_eq(store.stats().decodes, 0)
+  let level = f.texture.preview(1)
+  let mip = b"\\xaf\\xef\\x6a"
+  let image = store.load(key, level.index, (off, count) => {
+    if off == level.offset && count == mip.length() { mip } else { b"" }
+  })
+  let eager = @mt.open_prefix(prefix[:], key.size)
+  assert_true(image.pixels == eager.decode_level(level.index, mip[:]).pixels)
+  assert_eq(store.pending_bytes(), 0UL)
+  let warm = store.load(key, level.index, (_, _) => b"")
+  assert_true(warm.pixels == image.pixels)
+  assert_eq(store.stats().decodes, 1)
+  assert_eq(store.stats().hits, 1)
 }
 
 ///|

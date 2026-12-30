@@ -2,6 +2,8 @@
 
 This downstream example decodes a glTF base-color texture through [KHR_texture_basisu](https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Khronos/KHR_texture_basisu). It uses the **unmodified** [moongltf 0.2.2](https://mooncakes.io/docs/moonbitstack/moongltf@0.2.2) release. The projects have no upstream integration agreement. The example is separate from the MoonTexture module so neither library needs a new dependency.
 
+For a host already using the [0.3.0 API](../moongltf03/README.md), use the separate typed bridge. This compatibility example retains the 0.6.0 registry baseline. The new consumer adds GLB, multiple material roles and cache reuse without a second JSON parse.
+
 ## Run from the repository root
 
 Use Node 24 and the MoonBit toolchain. The script creates a disposable local workspace, copies MoonTexture source into it and resolves the other dependencies through Mooncakes. The first run needs access to the registry.

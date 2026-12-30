@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src data: 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MoonTexture · Stained Glass Lamp</title>
+<!-- CSS -->
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><svg width="33" height="33" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path fill="#A4EBDD" d="M16 2 31 10 16 18 1 10Z"/><path fill="#59B6AC" d="m1 16 4-2 11 6 11-6 4 2-15 8Z"/><path fill="#376F77" d="m1 22 4-2 11 6 11-6 4 2-15 8Z"/></svg>MoonTexture <span id="version"></span></div>
+  <div class="pair"><span class="offline" data-t="offline">本地试用</span><button id="lang" type="button">EN</button></div>
+</header>
+<div class="grid">
+  <section class="studio" id="studio">
+    <div class="top">
+      <div><div class="tag">GLB &nbsp; / &nbsp; KHR_texture_basisu</div><h1 data-t="title">彩玻台灯</h1></div>
+      <div class="seg view"><button id="model" data-t="model" aria-pressed="true">模型</button><button id="raw" data-t="raw" aria-pressed="false">贴图</button></div>
+    </div>
+    <div class="stage">
+      <div class="floor"></div>
+      <canvas id="mesh" width="840" height="820" tabindex="0" aria-label="Drag or press arrow keys to rotate the lamp"></canvas>
+      <div class="swatch" id="swatch" hidden><canvas id="map"></canvas></div>
+      <div id="loading" role="status">MoonTexture · Loading…</div>
+    </div>
+    <div class="bottom">
+      <small id="hint" data-t="hint">拖动或用方向键旋转</small>
+      <button id="zoom" data-t="zoom">拉近灯罩</button>
+      <select id="which" aria-label="Texture" hidden></select>
+      <button id="save" hidden>↓ PNG</button>
+    </div>
+  </section>
+  <aside>
+    <div class="control">
+      <div class="tag">01 &nbsp; / &nbsp; MIP LEVEL</div>
+      <h2 data-t="quality">贴图最长边</h2>
+      <div id="quality" class="seg">
+        <button data-side="32">32</button><button data-side="128">128</button><button data-side="512" aria-pressed="true">512</button><button data-side="2048" data-t="full">原图</button>
+      </div>
+      <p data-t="levels">切换 8 张贴图的清晰度，观察灯罩和格栅的细节。</p>
+      <div class="cacheRow">
+        <label for="budget" data-t="cache">缓存方案</label>
+        <select id="budget">
+          <option value="1" data-t="hybrid">混合 · 3 MiB</option>
+          <option value="2" data-t="pixels">仅像素 · 3 MiB</option>
+          <option value="0" data-t="none">不缓存</option>
+        </select>
+      </div>
+      <button id="again" class="mainBtn" data-t="again">再加载一次</button>
+    </div>
+    <div class="results">
+      <div class="tag">02 &nbsp; / &nbsp; <span data-t="thisLoad">本次加载</span><span id="verify" role="status"></span></div>
+      <div class="counters">
+        <div><b id="reads">–</b><span data-t="reads">取出文件</span></div>
+        <div><b id="decodes">–</b><span data-t="decodes">实际解码</span></div>
+        <div><b id="hits">–</b><span data-t="hits">复用像素</span></div>
+        <div><b id="restores">–</b><span data-t="restores">复用压缩</span></div>
+      </div>
+      <div class="bytes"><span data-t="pixelBar">已解码像素</span><output id="pixelValue"></output></div>
+      <div class="bar"><div id="pixelBar"></div></div>
+      <div class="bytes"><span data-t="encodedBar">压缩图层</span><output id="encodedValue"></output></div>
+      <div class="bar"><div id="encodedBar"></div></div>
+      <p id="explain" aria-live="polite"></p>
+    </div>
+  </aside>
+</div>
+<div class="subline"><span id="scene"></span><span>moongltf 0.3.0 &nbsp; × &nbsp; moonimage 0.5.0</span></div>
+<details><summary data-t="guide">如何看结果</summary>
+  <p data-t="how"></p><p data-t="limits"></p><p data-t="rendering"></p>
+</details>
+<footer>
+  <span>StainedGlassLamp · Eric Chadwick · © 2021 Wayfair, LLC · CC BY 4.0</span>
+  <details><summary data-t="credits">来源与许可</summary><pre><!-- CREDITS --></pre></details>
+</footer>
+<noscript>JavaScript is required to run the local MoonBit decoder.</noscript>
+</main>
+<!-- MODULE -->
+</body>
+</html>

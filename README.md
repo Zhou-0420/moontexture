@@ -15,7 +15,17 @@ These are two captures from the same camera in Amazon Lumberyard Bistro. The ori
 
 **What if all methods have the same mips?** [Replay 96 budget decisions without a GPU](examples/budget/README.md). At 32 MiB our standard demo produced lower mean RGB error than a shared scale in 11 of 12 views and tied once. At 128 MiB it made fewer uploads but had slightly higher mean error.
 
-## Install from Mooncakes
+## Try 0.7.0-rc.1 locally
+
+This checkout is a **release candidate**. Use the [local workspace](PACKAGE.md) for deferred ETC1S decoding. The separate [moongltf 0.3.0 bridge](examples/moongltf03/README.md) uses the loader’s typed texture table and accepts an existing document. With Node 24 and MoonBit, run the following from this checkout. Use a new path for the output folder.
+
+```sh
+node examples/moongltf03/check.mjs --out trial-output
+```
+
+Open either PNG to inspect a selected level. `checks.json` records four cache traces. A GLB with two test materials is included in the output. Compiling the bridge resolves its own dependencies and leaves MoonTexture’s dependencies unchanged.
+
+## Install the published baseline from Mooncakes
 
 From an existing MoonBit project, add [MoonTexture 0.6.0](https://mooncakes.io/docs/Zhou-0420/moontexture@0.6.0).
 
@@ -68,7 +78,7 @@ Open the printed loopback URL. Switch samples and choose a resolution. Click **L
 | Read a slice from disk or a server | [Range reads and validation](docs/en/GUIDE.md#read-a-mip-from-a-range-source) |
 | Limit memory as a camera moves | [Residency and WebGL 2](docs/en/GUIDE.md#fit-a-view-into-memory) |
 | Show previews while moving and refine after a pause | [CameraStream](docs/en/GUIDE.md#let-a-camera-choose-when-to-settle) · [Stop and network costs](examples/budget/README.md#how-much-does-a-stop-cost) |
-| Follow a glTF material to a KTX2 image | [Downstream example using unmodified moongltf 0.2.2](examples/moongltf/README.md) |
+| Follow glTF and GLB materials to cached KTX2 levels | [moongltf 0.3.0 bridge](examples/moongltf03/README.md) · [0.2.2 compatibility example](examples/moongltf/README.md) |
 | Check pixel output on five public models | [604 levels and two independent scripts](examples/corpus/README.md) |
 | Inspect route timings or network overhead | [Raw data, calculations and limits](docs/en/BENCHMARKS.md) |
 

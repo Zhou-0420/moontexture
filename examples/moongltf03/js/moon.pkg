@@ -1,0 +1,13 @@
+import {
+  "demo/basisu_bridge" @bridge,
+  "moonbitstack/moongltf" @gltf,
+  "moonbitstack/moonimage/png",
+}
+
+supported_targets = "js"
+
+pkgtype(kind: "foreign_library")
+
+options(
+  link: { "js": { "format": "esm" } },
+)

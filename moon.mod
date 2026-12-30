@@ -1,6 +1,6 @@
 name = "Zhou-0420/moontexture"
 
-version = "0.6.0"
+version = "0.7.0-rc.1"
 
 description = "Pure MoonBit KTX2 loader with ETC1S, UASTC LDR, bounded read-ahead, mip selection, a reusable pixel cache and view-dependent GPU residency planning."
 
