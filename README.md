@@ -4,7 +4,7 @@
 
 MoonTexture is a MoonBit library for reading KTX2 textures. It decodes UASTC LDR and static ETC1S into RGBA8. An engine can request a single mip, reuse compressed bytes or pixels, and choose which levels fit in memory.
 
-[简体中文](README.zh-CN.md) · [Use in a project](PACKAGE.md) · [Integration guide](docs/en/GUIDE.md) · [Measurements](docs/en/BENCHMARKS.md) · [Changes](CHANGELOG.md)
+[简体中文](README.zh-CN.md) · [中文快速验证](examples/VERIFY.zh-CN.md) · [在线演示](https://zhou-0420.github.io/moontexture/) · [Use in a project](PACKAGE.md) · [Integration guide](docs/en/GUIDE.md) · [Measurements](docs/en/BENCHMARKS.md) · [Changes](CHANGELOG.md)
 
 **Stable 0.6.0** · [Verify the library](#verify-060) · [Mooncakes](https://mooncakes.io/docs/Zhou-0420/moontexture@0.6.0) · [CI](https://github.com/Zhou-0420/moontexture/actions/workflows/check.yml?query=branch%3Amain)
 
@@ -80,7 +80,7 @@ node examples/budget/replay.mjs
 node examples/moongltf/check.mjs --registry
 ```
 
-- **Pixels and cache.** The lab compares all 11 levels of each of two ETC1S textures with reference hashes. [Core tests](src) also cover UASTC LDR, truncated inputs and cache limits.
+- **Pixels and cache.** The lab compares all 11 levels of both the UASTC LDR glass and the ETC1S grille with reference hashes. [Core tests](src) also cover truncated inputs and cache limits.
 - **Motion and memory.** The motion replay checks how the planner restores detail at rest. The budget replay checks 96 decisions against recorded views at 32 and 128 MiB. The limit applies to texture payloads. Timings labelled “Archived” come from earlier runs.
 - **Downstream use.** The last command resolves MoonTexture 0.6.0 and moongltf 0.2.2 from Mooncakes in a separate project and checks 11 base-color levels. [CI steps](.github/workflows/check.yml) also run core tests and the preview on JS, Wasm, Wasm GC and native.
 
