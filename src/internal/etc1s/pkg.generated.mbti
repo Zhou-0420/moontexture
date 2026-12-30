@@ -6,7 +6,7 @@ import {
 }
 
 // Values
-pub fn prepare(@standard.Container, BytesView) -> Decoder raise Fault
+pub fn prepare(@standard.Container, BytesView, deferred~ : Bool) -> Decoder raise Fault
 
 // Errors
 pub suberror Fault {
@@ -17,6 +17,7 @@ pub suberror Fault {
 
 // Types and methods
 type Decoder
+pub fn Decoder::pending_bytes(Self) -> Int32
 pub fn Decoder::pixels(Self, Int32, BytesView) -> Bytes raise Fault
 
 // Type aliases

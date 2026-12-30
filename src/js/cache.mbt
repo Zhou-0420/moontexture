@@ -123,6 +123,27 @@ pub fn file_info(h : Handle) -> String {
 }
 
 ///|
+#export_name("cacheIndex")
+pub fn register_deferred(
+  c : @cache.Cache,
+  id : String,
+  rev : String,
+  size : Int32,
+  data : Bytes,
+) -> Handle {
+  let f = c.index(key(id, rev, size), data[:]) catch {
+    e => return { file: None, error: tag(e), }
+  }
+  { file: Some(f), error: "", }
+}
+
+///|
+#export_name("cachePendingBytes")
+pub fn pending_bytes(c : @cache.Cache) -> Double {
+  c.pending_bytes().to_double()
+}
+
+///|
 #export_name("cacheFill")
 pub fn fill(
   c : @cache.Cache,

@@ -59,6 +59,8 @@ export async function preview(id, url, etag, meta, signal) {
 
 ## 接入渲染 Worker
 
+图库预览可选用 `worker.mjs?maxPlans=64&deferEtc1s=1`，向空闲 Worker 发送 `{ type: 'inspect', id, items }`。一次传入 1 至 256 个与加载请求同格式的源，成功返回 `{ type: 'metadata', id, infos, stats }`，索引顺序与输入相同。等待返回后再开始分层加载。与其他请求相同，新任务会中止未完成的任务。索引仅延迟 ETC1S 码表展开，仍需读取元数据前缀。[内存与错误处理](CACHE.md)
+
 按[视距示例](RESIDENCY.md)创建 `TextureResidency` 时，可用以下方式创建专用 Worker，并在第一次更新前设置两个互相独立的缓存。向 `textures.update` 传完整可见列表，下面函数仅构造其中一项。
 
 ```js

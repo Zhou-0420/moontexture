@@ -5,6 +5,9 @@ let sample : Bytes = b"\xab\x4b\x54\x58\x20\x32\x30\xbb\x0d\x0a\x1a\x0a\x00\x00\
 ///|
 test "metadata, smallest and largest mip" {
   let t = inspect(sample)
+  let indexed = index_prefix(sample[:328], 622UL)
+  assert_eq(indexed.pending_bytes(), 0)
+  assert_eq(indexed.level(0).offset, t.level(0).offset)
   assert_eq(t.info.width, 32)
   assert_eq(t.info.height, 32)
   assert_eq(t.info.levels, 6)

@@ -93,21 +93,14 @@ fn window(input : BytesView, span : @standard.Span) -> Reader raise Fault {
 
 ///|
 fn palettes(
-  prefix : BytesView,
-  g : @standard.BasisGlobal,
+  colors : Reader,
+  selectors : Reader,
+  h : Reader,
+  endpoint_count : Int32,
+  selector_count : Int32,
 ) -> Palette raise Fault {
-  guard g.endpoint_count != 0U && g.selector_count != 0U else {
-    raise Unsupported("empty or external palettes")
-  }
-  let rgb = endpoints(
-    window(prefix, g.endpoints),
-    g.endpoint_count.reinterpret_as_int(),
-  )
-  let patterns = patterns(
-    window(prefix, g.selectors),
-    g.selector_count.reinterpret_as_int(),
-  )
-  let h = window(prefix, g.tables)
+  let rgb = endpoints(colors, endpoint_count)
+  let patterns = patterns(selectors, selector_count)
   let predictor = h.table()
   let delta = h.table()
   let selector = h.table()

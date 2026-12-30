@@ -53,4 +53,24 @@ for (const [key, ref] of Object.entries(samples)) {
   console.log(key, ref.codec)
   console.table([...pixels, ...encoded])
   console.log('Verified all', hint.levels, 'RGBA levels on every pass.')
+  if(key==='grille'){
+    // This image is 1024 square. Eight 128-wide thumbnails occupy 512 KiB.
+    // One 512-wide image would evict every thumbnail at this budget.
+    for(const policy of ['reuse','lru']){
+      const loader=new TextureLoader(decoder,{maxBytes:1<<20,policy,deferEtc1s:true})
+      const sources=Array.from({length:8},(_,i)=>({...source,id:'thumb-'+i}))
+      for(const thumb of sources)assert.equal(hash((await loader.load(thumb,3)).pixels),ref.levels[3])
+      assert.equal(loader.stats().bytes,1<<19)
+      assert.equal(hash((await loader.load(source,1)).pixels),ref.levels[1])
+      const reuse=policy==='reuse'
+      assert.equal(loader.stats().admission_skips,reuse?1:0)
+      assert.equal(loader.stats().images,reuse?8:1)
+      assert.equal((await loader.load(sources[0],3)).hit,reuse)
+      assert.equal(hash((await loader.load(source,1)).pixels),ref.levels[1])
+      assert.equal((await loader.load(source,1)).hit,true)
+      assert.equal(loader.stats().bytes,1<<20)
+      assert.equal(loader.stats().pendingTableBytes,0)
+    }
+    console.log('Verified low-budget preview retention, second-touch admission and strict LRU.')
+  }
 }

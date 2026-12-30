@@ -24,6 +24,10 @@ for (const sample of samples) {
   assert.equal(info.alpha, sample.alpha)
   const n = d.prefixSize(file.subarray(0, 80), file.length)
   const plan = d.prepare(file.slice(0, n), file.length)
+  const cache = d.createCache(1, 1, 1)
+  const deferred = d.cacheIndex(cache, sample.path, sample.sha256, file.length, file.slice(0,n))
+  assert.equal(d.cachePendingBytes(cache)>0, sample.codec==='ETC1S')
+  assert.equal(d.cacheInfo(deferred), d.info(plan))
   const indexed = JSON.parse(d.info(plan))
   assert.equal(indexed.prefix, n)
   assert.equal(indexed.levels.length, sample.levels.length)
@@ -39,6 +43,10 @@ for (const sample of samples) {
     assert.equal(d.error(result), '')
     const label = sample.path + ' level ' + index
     assert.equal(hash(d.pixels(result)), sha256, 'Slice mismatch for ' + label)
+    const indexedImage=d.cacheFill(cache, deferred, index, payload, bytes)
+    assert.equal(d.error(indexedImage),'')
+    assert.equal(hash(d.pixels(indexedImage)),sha256,'Deferred mismatch for '+label)
+    assert.equal(d.cachePendingBytes(cache),0)
     assert.equal(hash(d.decode(file, index)), sha256, 'Full decode mismatch for ' + label)
     if (sample.codec === 'UASTC') {
       const raw = d.readBlocks(file, index)

@@ -106,6 +106,36 @@ pub fn open_prefix(
   prefix : BytesView,
   file_size : UInt64,
 ) -> Texture raise TextureError {
+  parse_prefix(prefix, file_size, deferred=false)
+}
+
+///|
+/// For browsing many candidates, defer ETC1S codebook expansion until the
+/// first decode. Invalid codebook contents are reported at that point.
+/// Use open_prefix for eager verification. UASTC behavior is unchanged.
+pub fn index_prefix(
+  prefix : BytesView,
+  file_size : UInt64,
+) -> Texture raise TextureError {
+  parse_prefix(prefix, file_size, deferred=true)
+}
+
+///|
+/// Retained, unexpanded ETC1S streams only. Excludes expanded tables,
+/// container metadata and mip data. Zero does not imply a successful decode.
+pub fn Texture::pending_bytes(self : Texture) -> Int32 {
+  match self.etc {
+    Some(d) => d.pending_bytes()
+    None => 0
+  }
+}
+
+///|
+fn parse_prefix(
+  prefix : BytesView,
+  file_size : UInt64,
+  deferred~ : Bool,
+) -> Texture raise TextureError {
   let container = @standard.open_prefix(
     prefix,
     file_size,
@@ -144,7 +174,7 @@ pub fn open_prefix(
     raise Unsupported("animation")
   }
   let etc = if d.color_model == 163U {
-    let decoder = @etc1s.prepare(container, prefix[:h.prelude_size]) catch {
+    let decoder = @etc1s.prepare(container, prefix[:h.prelude_size], deferred~) catch {
       e => raise basis_error(e)
     }
     Some(decoder)

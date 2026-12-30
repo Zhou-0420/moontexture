@@ -8,6 +8,8 @@ import {
 // Values
 pub fn decode(Bytes, Int32, max_bytes? : Int32) -> Image raise TextureError
 
+pub fn index_prefix(BytesView, UInt64) -> Texture raise TextureError
+
 pub fn inspect(Bytes) -> Texture raise TextureError
 
 pub fn open_prefix(BytesView, UInt64) -> Texture raise TextureError
@@ -72,6 +74,7 @@ pub struct Texture {
 }
 pub fn Texture::decode_level(Self, Int32, BytesView, max_bytes? : Int32) -> Image raise TextureError
 pub fn Texture::level(Self, Int32) -> Level raise TextureError
+pub fn Texture::pending_bytes(Self) -> Int32
 pub fn Texture::prefetch_size(Self, Int32, max_bytes? : Int32, max_extra? : Int32) -> Int32 raise TextureError
 pub fn Texture::preview(Self, Int32) -> Level raise TextureError
 

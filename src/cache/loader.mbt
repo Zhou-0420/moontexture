@@ -68,6 +68,7 @@ struct Cache {
   max_plans : Int32
   max_images : Int32
   mut remaining : Int32
+  mut churn : UInt64
   mut capacity : Int32
   mut frequent_bytes : Int32
   mut admission_skips : Int32
@@ -99,6 +100,7 @@ pub fn Cache::new(
     max_plans: max_plans.max(0),
     max_images: max_images.max(0),
     remaining: max_images.max(64).min(256),
+    churn: 0UL,
     capacity: max_bytes.max(0),
     bytes: 0,
     frequent_bytes: 0,
@@ -141,18 +143,20 @@ pub fn Cache::stats(self : Cache) -> Stats {
 }
 
 ///|
-/// Age successful accesses, not elapsed wall time. Demote in ascending order
-/// to move each resident by at most one tier. No timer or public clock needed.
-fn Cache::tick(self : Cache) -> Unit {
+/// Retire old hot pixels after two cache volumes of new decodes. A 1 MiB
+/// floor avoids aging on every tiny preview. Keep admission history and
+/// metadata on the longer access clock so a second touch still counts.
+fn Cache::tick(self : Cache, decoded : Int32) -> Unit {
   if self.policy == Lru {
     return
   }
   self.remaining -= 1
-  if self.remaining > 0 {
+  self.churn += decoded.to_uint64()
+  let age_all = self.remaining == 0
+  if !age_all && self.churn < self.capacity.max(524288).to_uint64() * 2UL {
     return
   }
-  self.remaining = self.max_images.max(64).min(256)
-  self.history.clear()
+  self.churn = 0UL
   self.frequent_bytes = 0
   for i in 1..<=2 {
     let from = self.tiers[i]
@@ -162,6 +166,11 @@ fn Cache::tick(self : Cache) -> Unit {
     }
     from.clear()
   }
+  if !age_all {
+    return
+  }
+  self.remaining = self.max_images.max(64).min(256)
+  self.history.clear()
   for a, f in self.active_plans {
     self.plans[a] = f
   }
@@ -206,6 +215,9 @@ fn Cache::evict(self : Cache, remember : Bool) -> Unit {
 ///|
 /// Release less frequently used entries first. A resize cannot create a hit.
 pub fn Cache::resize(self : Cache, max_bytes : Int32) -> Unit {
+  if self.capacity != max_bytes.max(0) {
+    self.churn = 0UL
+  }
   self.capacity = max_bytes.max(0)
   while self.bytes > self.capacity {
     self.evict(false)
@@ -256,6 +268,7 @@ pub fn Cache::clear(self : Cache) -> Unit {
   self.active_plans.clear()
   self.history.clear()
   self.remaining = self.max_images.max(64).min(256)
+  self.churn = 0UL
   self.bytes = 0
   self.frequent_bytes = 0
 }
@@ -290,6 +303,41 @@ pub fn Cache::prepare(
 ) -> File raise @mt.TextureError {
   validate(asset)
   let file = { asset, texture: @mt.open_prefix(prefix, asset.size), }
+  self.register(file)
+}
+
+///|
+/// Register a structurally checked prefix without expanding ETC1S tables.
+/// Use an immutable revision. Corrupt tables fail on first decode and stay
+/// failed for the life of that plan. Use prepare for eager validation.
+pub fn Cache::index(
+  self : Cache,
+  asset : Asset,
+  prefix : BytesView,
+) -> File raise @mt.TextureError {
+  validate(asset)
+  // Do not downgrade a previously validated plan or discard its tables.
+  if self.find(asset) is Some(existing) {
+    return existing
+  }
+  self.register({ asset, texture: @mt.index_prefix(prefix, asset.size), })
+}
+
+///|
+/// Sum only the compact table streams in cached plans. O(number of plans).
+pub fn Cache::pending_bytes(self : Cache) -> UInt64 {
+  let mut n = 0UL
+  for store in [self.plans, self.active_plans] {
+    for _, f in store {
+      n += f.texture.pending_bytes().to_uint64()
+    }
+  }
+  n
+}
+
+///|
+fn Cache::register(self : Cache, file : File) -> File {
+  let asset = file.asset
   if self.max_plans > 0 && (self.capacity > 0 || self.encoded.capacity > 0) {
     self.plans.remove(asset)
     self.active_plans.remove(asset)
@@ -338,7 +386,7 @@ pub fn Cache::get(
       if i == 2 {
         self.frequent_bytes -= img.pixels.length()
       }
-      self.tick()
+      self.tick(0)
       let dest = if self.policy == Reuse { (i + 1).min(2) } else { 0 }
       self.tiers[dest][k] = img
       if dest == 2 {
@@ -372,6 +420,20 @@ pub fn Cache::fill(
 }
 
 ///|
+/// Avoid displacing a page of smaller images on one cold request. A large
+/// candidate consumes half the cache, or at least an eighth AND eight mean
+/// slots at the current entry count. Never penalize a free fit or tiny mip.
+fn Cache::crowds_out(self : Cache, n : Int32) -> Bool {
+  if n < 65536 || self.bytes <= self.capacity - n {
+    return false
+  }
+  let size = n.to_uint64()
+  let cap = self.capacity.to_uint64()
+  size * 2UL >= cap ||
+  (size * 8UL >= cap && size * self.count().to_uint64() >= cap * 8UL)
+}
+
+///|
 fn Cache::admit(self : Cache, k : Key, img : @mt.Image) -> @mt.Image {
   self.decodes += 1
   let n = img.pixels.length()
@@ -379,7 +441,7 @@ fn Cache::admit(self : Cache, k : Key, img : @mt.Image) -> @mt.Image {
     self.bypasses += 1
     return img
   }
-  self.tick()
+  self.tick(n)
   let mut dest = if self.history.remove_and_get(k) is Some(past) {
     (past + 1).min(2)
   } else {
@@ -402,7 +464,8 @@ fn Cache::admit(self : Cache, k : Key, img : @mt.Image) -> @mt.Image {
     self.policy == Reuse &&
     (
       self.frequent_bytes > self.capacity - n ||
-      self.tiers[2].length() >= self.max_images
+      self.tiers[2].length() >= self.max_images ||
+      self.crowds_out(n)
     ) {
     self.remember(k, 0)
     self.admission_skips += 1

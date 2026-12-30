@@ -8,7 +8,8 @@ const params = new URL(self.location.href).searchParams
 const policy = params.get('policy') || 'reuse'
 const maxPlans = Number(params.get('maxPlans') ?? 16)
 const maxEncodedBytes = Number(params.get('maxEncodedBytes') ?? 0)
-const loader = new TextureLoader(decoder, { policy, maxPlans, maxEncodedBytes })
+const deferEtc1s = params.get('deferEtc1s') === '1'
+const loader = new TextureLoader(decoder, { policy, maxPlans, maxEncodedBytes, deferEtc1s })
 let running
 function stop() {
   if (running) {
@@ -34,11 +35,18 @@ self.onmessage = async ({ data: msg }) => {
     if (type === 'resize') { loader.resize(msg.maxBytes); return }
     if (type === 'resizeEncoded') { loader.resizeEncoded(msg.maxBytes); return }
     if (type === 'stats') { self.postMessage({ type, id, stats: loader.stats() }); return }
-    if (type !== 'start' && type !== 'levels') throw Error('unknown worker request')
+    if (!['start', 'levels', 'inspect'].includes(type)) throw Error('unknown worker request')
     stop()
     const ctrl = new AbortController(), current = { ctrl, id, step: 0 }
     running = current
     try {
+      if (type === 'inspect') {
+        if (!Array.isArray(msg.items) || !msg.items.length || msg.items.length > 256)
+          throw RangeError('invalid inspect batch')
+        const infos = await Promise.all(msg.items.map(x => loader.inspect(unpack(x), {signal:ctrl.signal})))
+        if (running === current) self.postMessage({type:'metadata', id, infos, stats:loader.stats()})
+        return
+      }
       // Exact mip reads for the optional view-dependent residency manager.
       if (type === 'levels') {
         if (!Array.isArray(msg.items) || !msg.items.length || msg.items.length > 256)
@@ -68,7 +76,7 @@ self.onmessage = async ({ data: msg }) => {
     } catch (err) {
       if (!ctrl.signal.aborted) throw err
     } finally {
-      if (type === 'levels') ctrl.abort()
+      if (type !== 'start') ctrl.abort()
       if (current === running) running = undefined
     }
   } catch (err) {
