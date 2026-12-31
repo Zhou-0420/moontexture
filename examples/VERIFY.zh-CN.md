@@ -6,6 +6,10 @@ MoonTexture 可以从一张 KTX2 纹理里先读小图，镜头靠近时再解�
 
 **稳定版 0.6.0** · [运行与复现](#复现稳定版) · [Mooncakes](https://mooncakes.io/docs/Zhou-0420/moontexture@0.6.0) · [主分支自动检查](https://github.com/Zhou-0420/moontexture/actions/workflows/check.yml?query=branch%3Amain)
 
+**同样的内存，应该存压缩数据还是像素？** 在仓库根目录用 MoonBit 和 Node 24 运行 `node examples/materials/check.mjs`。首次需要联网安装已发布的包。这个[双材质示例](materials/README.md)用 moongltf 0.4.0 读取材质，MipRelay 0.6.1 处理容器，MoonTexture 0.6.0 选清晰度、解码并缓存。三个库都从 Mooncakes 安装，无需修改上游。
+
+先看彩玻，再看格栅，然后回到彩玻。同为 96 KiB 缓存，存压缩数据时回看无需重读，但要解码两次。存像素时需重读 30,641 字节，只解码一次。像素缓存放宽到 512 KiB 后，回看两项都为零。脚本核对 50 次输出，覆盖 6 个不同的纹理层及材质顺序调换。统计的是内存中文件的读取回调，未测网络或帧率。
+
 **候选版 0.7.0-rc.1** · [在线旋转彩玻台灯](https://zhou-0420.github.io/moontexture/) · [本地试用自己的 GLB](https://github.com/Zhou-0420/moontexture/releases/tag/v0.7.0-rc.1) · [试用反馈](https://github.com/Zhou-0420/moontexture/issues/2)
 
 在演示页选 128，等校验完成后点「再加载一次」。默认缓存下应复用 8 张贴图，取图和解码均为 0。改成「不缓存」再试。网页内嵌了模型，使用候选版的 moongltf 0.3.0 示例。下文命令针对稳定版。

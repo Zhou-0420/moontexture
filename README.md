@@ -8,6 +8,8 @@ MoonTexture is a MoonBit library for reading KTX2 textures. It decodes UASTC LDR
 
 **Stable 0.6.0** · [Verify the library](#verify-060) · [Mooncakes](https://mooncakes.io/docs/Zhou-0420/moontexture@0.6.0) · [CI](https://github.com/Zhou-0420/moontexture/actions/workflows/check.yml?query=branch%3Amain)
 
+**Try the released packages together.** Run `node examples/materials/check.mjs` with MoonBit and Node 24. [Two materials, one memory limit](examples/materials/README.md) uses moongltf 0.4.0 and MipRelay 0.6.1. At the same 96 KiB cache size, see why keeping compressed data saves reads while keeping pixels saves decoding. Each result is checked against reference pixels.
+
 **Preview 0.7.0-rc.1** · [Rotate the lamp](https://zhou-0420.github.io/moontexture/?lang=en) · [Try your own GLB locally](https://github.com/Zhou-0420/moontexture/releases/tag/v0.7.0-rc.1) · [Give feedback](https://github.com/Zhou-0420/moontexture/issues/2)
 
 Select **128**, then **Load again**. The default cache should reuse all eight maps. Switch it off and repeat. The page uses an embedded model and the candidate's moongltf 0.3.0 example. The commands below use stable 0.6.0.
