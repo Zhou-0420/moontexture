@@ -9,10 +9,51 @@ priv struct Slices {
 }
 
 ///|
-/// Per-file read-only state. Do not retain a view of the source buffer.
+/// Keep compact, owned table streams until the first valid pixel request.
+/// All other structural checks still run while opening the container.
+priv enum Tables {
+  Packed(Bytes, Bytes, Bytes, Int32, Int32)
+  Expanded(Palette)
+  Invalid(Fault)
+}
+
+///|
 struct Decoder {
   layers : Array[Slices]
-  palette : Palette
+  mut tables : Tables
+}
+
+///|
+pub fn Decoder::pending_bytes(self : Decoder) -> Int32 {
+  match self.tables {
+    Packed(a, b, c, _, _) => a.length() + b.length() + c.length()
+    _ => 0
+  }
+}
+
+///|
+/// Synchronous within one decoder. Each worker owns its own instance.
+/// A table failure is tied to this immutable prefix, never to a mip.
+fn Decoder::expand(self : Decoder) -> Palette raise Fault {
+  match self.tables {
+    Expanded(p) => p
+    Invalid(e) => raise e
+    Packed(a, b, c, n, m) => {
+      let result = Ok(palettes(reader(a[:]), reader(b[:]), reader(c[:]), n, m)) catch {
+        e => Err(e)
+      }
+      match result {
+        Ok(p) => {
+          self.tables = Expanded(p)
+          p
+        }
+        Err(e) => {
+          self.tables = Invalid(e)
+          raise e
+        }
+      }
+    }
+  }
 }
 
 ///|
@@ -34,6 +75,7 @@ fn relative(
 pub fn prepare(
   c : @standard.Container,
   prefix : BytesView,
+  deferred~ : Bool,
 ) -> Decoder raise Fault {
   let h = c.header
   let d = c.descriptor
@@ -82,7 +124,22 @@ pub fn prepare(
       alpha: a,
     })
   }
-  { layers, palette: palettes(prefix, g), }
+  guard g.endpoint_count != 0U && g.selector_count != 0U else {
+    raise Unsupported("empty or external palettes")
+  }
+  let a = window(prefix, g.endpoints)
+  let b = window(prefix, g.selectors)
+  let h = window(prefix, g.tables)
+  let n = g.endpoint_count.reinterpret_as_int()
+  let m = g.selector_count.reinterpret_as_int()
+  // Each stream is a proper subrange after the KTX header, so to_owned
+  // copies just that span even for a caller's transferable JS subarray.
+  let tables = if deferred {
+    Packed(a.bytes.to_owned(), b.bytes.to_owned(), h.bytes.to_owned(), n, m)
+  } else {
+    Expanded(palettes(a, b, h, n, m))
+  }
+  { layers, tables, }
 }
 
 ///|
@@ -94,10 +151,11 @@ pub fn Decoder::pixels(
   guard self.layers.get(index) is Some(l) && data.length() == l.length else {
     raise Bad("invalid mip payload")
   }
+  let palette = self.expand()
   let bytes : FixedArray[Byte] = FixedArray::make(4 * l.width * l.height, 255)
-  paint(data[l.rgb.0:l.rgb.1], self.palette, l.width, l.height, bytes, false)
+  paint(data[l.rgb.0:l.rgb.1], palette, l.width, l.height, bytes, false)
   if l.alpha is Some(a) {
-    paint(data[a.0:a.1], self.palette, l.width, l.height, bytes, true)
+    paint(data[a.0:a.1], palette, l.width, l.height, bytes, true)
   }
   bytes.unsafe_reinterpret_as_bytes()
 }

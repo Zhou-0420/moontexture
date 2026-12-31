@@ -21,6 +21,7 @@ node examples/budget/replay.mjs
 node examples/budget/motion.mjs
 node examples/lab/replay.mjs
 node examples/moongltf/check.mjs
+node examples/moongltf03/check.mjs --all
 node docs/results/check.mjs
 moon info --frozen
 git diff --exit-code -- src

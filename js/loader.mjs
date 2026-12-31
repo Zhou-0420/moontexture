@@ -144,14 +144,20 @@ export class TextureLoader {
   #d
   #c
   #pool
+  #deferEtc1s
   #encoded = 0
   #jobs = new Map()
   #runs = new Set()
   #metrics = { reads: 0, readBytes: 0, joined: 0, decodeMs: 0,
     aheadBytes: 0, coveredBytes: 0, readsSaved: 0 }
-  constructor(decoder, { maxBytes = 32 * MiB, maxEncodedBytes = 0, maxImages = 256, maxPlans = 16, concurrency = 4, policy = 'reuse' } = {}) {
+  constructor(decoder, { maxBytes = 32 * MiB, maxEncodedBytes = 0, maxImages = 256, maxPlans = 16, concurrency = 4,
+    policy = 'reuse', deferEtc1s = false } = {}) {
     this.#pool = new ReadPool(concurrency)
     this.#d = decoder
+    if (typeof deferEtc1s !== 'boolean') throw new TypeError('deferEtc1s must be boolean')
+    if (deferEtc1s && (!decoder.cacheIndex || !decoder.cachePendingBytes))
+      throw new TypeError('deferred ETC1S requires a matching decoder build')
+    this.#deferEtc1s = deferEtc1s
     if (!['reuse', 'lru'].includes(policy)) throw new RangeError('invalid cache policy')
     const create = policy === 'lru' ? decoder.createLruCache : decoder.createCache
     this.#c = create(budget(maxBytes),
@@ -159,7 +165,8 @@ export class TextureLoader {
     if (maxEncodedBytes !== 0) this.resizeEncoded(maxEncodedBytes)
   }
   stats() {
-    return { ...JSON.parse(this.#d.cacheStats(this.#c)), ...this.#metrics, pending: this.#jobs.size }
+    return { ...JSON.parse(this.#d.cacheStats(this.#c)), ...this.#metrics, pending: this.#jobs.size,
+      pendingTableBytes: this.#deferEtc1s ? this.#d.cachePendingBytes(this.#c) : 0 }
   }
   resize(n) { this.#d.cacheResize(this.#c, budget(n)) }
   resizeEncoded(n) {
@@ -266,7 +273,7 @@ export class TextureLoader {
           if (first.length > n) prefix = first
         }
         active(inner)
-        ticket = d.cachePrepare(c, ...key, bytes)
+        ticket = this.#deferEtc1s ? d.cacheIndex(c, ...key, bytes) : d.cachePrepare(c, ...key, bytes)
         info = JSON.parse(d.cacheInfo(ticket))
       }
       if (info.error || !info.levels?.length) throw Error(info.error || 'invalid metadata')

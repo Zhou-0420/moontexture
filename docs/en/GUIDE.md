@@ -78,6 +78,14 @@ The key is a unique asset ID, immutable revision and byte size. Replacing bytes 
 
 Inspect `stats()` for pixel and encoded hits, decodes and evictions. Measure a cold route and a return visit separately. A larger encoded cache can slow a CPU-bound application. See the [cache interface](../../src/cache/pkg.generated.mbti).
 
+### Browse before expanding ETC1S tables
+
+Use `@mt.index_prefix(prefix, size)` or `cache.index(asset, prefix)` for a catalog that shows only a subset of its textures. The latter reuses an existing plan for the same immutable asset. Both check the container and slice boundaries immediately. They keep copies of the three packed streams and expand them once, on the first decode that passes the size and payload checks. Table errors are reported then and remembered for that plan. Change the revision when any source byte changes. For eager validation or when all images are needed, keep using `open_prefix` or `cache.prepare`.
+
+In JS, create `new TextureLoader(decoder, { deferEtc1s: true, maxPlans: 64 })`. Call `inspect` on the candidate sources, then `load` on the visible subset. A worker can use `?deferEtc1s=1&maxPlans=64` and accept an `inspect` message with a unique id and 1–256 source items. Wait for a `metadata` reply with ordered `infos` before sending the next request. Only unexpanded streams in retained plans count toward `pendingTableBytes` or `cache.pending_bytes()`. Expanded tables have separate costs. Stay within the plan count and use one owner per cache.
+
+When space is tight, the default reuse policy may return a first-touch level without storing it. This protects smaller entries. A cold level of at least 64 KiB must need an eviction and consume at least half the pixel budget, or at least an eighth and eight times the budget per current image. Its next request while remembered can enter. Newly decoded levels that fit age older entries after two cache volumes, with a 1 MiB minimum. The existing access-based aging cycle also resets this counter. Strict LRU remains available for workloads that immediately revisit most large images.
+
 ## Fit a view into memory
 
 A 1024 × 1024 image needs 4 MiB of RGBA8. If it covers about 200 pixels on screen, a 256 × 256 level may suffice. The example selects level 2 and uses 262,144 bytes.

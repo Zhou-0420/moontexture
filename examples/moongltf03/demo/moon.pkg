@@ -1,0 +1,9 @@
+import {
+  "demo/basisu_bridge" @bridge,
+  "moonbitstack/moongltf" @gltf,
+  "moonbitstack/moonimage/png",
+}
+
+supported_targets = "js + native + wasm + wasm-gc"
+
+pkgtype(kind: "executable")

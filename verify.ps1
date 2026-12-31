@@ -34,6 +34,10 @@ try {
       & node examples/moongltf/check.mjs
       if ($LASTEXITCODE){throw 'Downstream glTF check failed'}
     }
+    if (Test-Path -LiteralPath 'examples/moongltf03/check.mjs') {
+      & node examples/moongltf03/check.mjs --all
+      if ($LASTEXITCODE){throw 'Material bridge check failed'}
+    }
   }
   & moon info --frozen
   if ($LASTEXITCODE){throw 'Could not generate interface'}

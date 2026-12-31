@@ -37,6 +37,8 @@ pub fn lookup(@cache.Cache, String, String, Int32, Int32, Int32) -> ResultImage
 
 pub fn lru_cache(Int32, Int32, Int32) -> @cache.Cache
 
+pub fn pending_bytes(@cache.Cache) -> Double
+
 pub fn pixels(ResultImage) -> Bytes
 
 pub fn plan_preview(FixedArray[Int32], Int32, Int32, Int32) -> FixedArray[Int32]
@@ -48,6 +50,8 @@ pub fn prefetch_size(Ticket, Int32, Int32, Int32) -> Int32
 pub fn prepare(Bytes, Int32) -> Ticket
 
 pub fn register(@cache.Cache, String, String, Int32, Bytes) -> Handle
+
+pub fn register_deferred(@cache.Cache, String, String, Int32, Bytes) -> Handle
 
 pub fn resize(@cache.Cache, Int32) -> Unit
 

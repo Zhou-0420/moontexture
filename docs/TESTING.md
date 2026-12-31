@@ -1,5 +1,11 @@
 # 验证范围
 
+0.7.0-rc.1 的完整源码保留 moongltf 0.2.2 兼容测试，另有 `node examples/moongltf03/check.mjs --all`。新示例直接使用 moongltf 0.3.0 和 moonimage 0.5.0。每个编译目标运行 15 项接入测试和一次独立调用。JS 再检查两个文件的 22 个图层，在 glTF 和 GLB 两种封装中共对照 44 次。
+
+使用本地三模型素材时，每种封装实际涉及 67 个材质用途、36 张图、372 个独立图层。计入多个材质复用同一图片，分别得到 704 次严格通过和 3 次显式兼容通过。后者为 AnisotropyBarnLamp 三处带 BT.709 原色标记的线性数据贴图，默认路径会拒绝。18 张彩玻灯小图的回放另计，循环使用 16 个解码计划时后续两轮均无需取图。这里统计的是从宿主取得完整 KTX2 的次数，不能折算成公网带宽。
+
+核心模块包不含上游示例和整套模型。用 `python examples/package_check.py` 从源码仓库验证本地模块压缩包，包括独立调用方按需展开 ETC1S 码表和命中像素缓存。使用预发布候选时，从本地工作区解析版本。
+
 Windows、MoonBit 1.0 RC3、Node.js 24.21.0。执行根目录的 `./verify.ps1` 可在本地检查、测试四个后端、构建 ESM、生成接口文件及源码包。传 `-WithJS` 还会运行 `node --test js/loader.test.mjs js/residency.test.mjs js/prefetch.test.mjs js/camera.test.mjs`。首次构建需要解析 MoonBit 依赖，内置测试无需额外下载贴图或参考解码器。
 
 - UASTC 原始图块为每种模式准备一个由独立实现核对过的向量。覆盖非整块边缘、非法尺寸、截断、坏图块坐标。CarConcept 的 Rib_N 用于比较整文件和按区间读取，并检查损坏的 Zstd 数据。

@@ -406,6 +406,51 @@ test "cache invariants under mixed revision, tier, resize and invalidation traff
 }
 
 ///|
+test "byte aging demotes one tier without dropping a live plan or history" {
+  let c = Cache::new(max_bytes=524288, max_images=8)
+  let hot = asset("hot")
+  for _ in 0..<3 {
+    ignore(c.load(hot, 5, fixture))
+  }
+  assert_eq(c.stats().frequent_bytes, 4)
+  let k : Key = { asset: asset("other"), level: 5, }
+  c.remember(k, 0)
+  c.tick(524288)
+  c.tick(524283)
+  assert_eq(c.stats().frequent_bytes, 4)
+  c.tick(1)
+  assert_eq(c.stats().frequent_bytes, 0)
+  assert_eq(c.stats().protected_images, 1)
+  assert_eq(c.stats().history, 1)
+  assert_true(c.find(hot) is Some(_))
+  c.tick(524288)
+  c.tick(524288)
+  assert_eq(c.stats().protected_images, 0)
+  assert_eq(c.stats().bytes, 4)
+  assert_eq(c.stats().history, 1)
+  c.tick(524288)
+  c.resize(1048576)
+  assert_eq(c.churn, 0UL)
+  c.tick(1048576)
+  c.clear()
+  assert_eq(c.churn, 0UL)
+}
+
+///|
+test "admission compares bytes without signed overflow and permits a free fit" {
+  let c = Cache::new(max_bytes=2147483647)
+  assert_false(c.crowds_out(67108864))
+  assert_false(c.crowds_out(2147483647))
+  ignore(c.load(asset("small"), 5, fixture))
+  assert_true(c.crowds_out(2147483647))
+  c.resize(1048576)
+  assert_false(c.crowds_out(524288))
+  assert_true(c.crowds_out(1048576))
+  c.resize(2048)
+  assert_false(c.crowds_out(2048))
+}
+
+///|
 test "default history retains only the last 64 evictions, even with 256 slots" {
   let c = Cache::new(max_bytes=4)
   for j in 0..<100 {

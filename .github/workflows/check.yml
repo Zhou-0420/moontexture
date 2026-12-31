@@ -48,7 +48,9 @@ jobs:
           node docs/results/check.mjs
       - name: Check an independent consumer of the published glTF loader
         run: node examples/moongltf/check.mjs
-      - name: Run the same consumer with both libraries from Mooncakes
+      - name: Check the 0.3.0 material bridge against this checkout
+        run: node examples/moongltf03/check.mjs --all
+      - name: Run the 0.2.2 consumer with both libraries from Mooncakes
         run: node examples/moongltf/check.mjs --registry
       - name: Check generated interfaces and source archive
         run: |
